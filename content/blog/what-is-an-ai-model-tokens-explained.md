@@ -73,4 +73,4 @@ What's one thing you assumed AI already knew about your business? Tell me, I rea
 
 [Button: Ask me on WhatsApp]
 
-*Tomorrow, Day 3: why AI chatbots hallucinate, and why a confident wrong answer is the most dangerous one.*
+*Next, [Day 3: AI hallucination examples](/blog/ai-hallucination-examples), and why a confident wrong answer is the most dangerous one.*
