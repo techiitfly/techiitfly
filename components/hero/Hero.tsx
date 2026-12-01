@@ -770,7 +770,11 @@ export default function Hero() {
             transform: none !important;
           }
           :global(.hero-mobile-card) {
-            transform: translate(10px, 15px) !important;
+            right: 4px !important;
+            transform: translate(0px, 14px) !important;
+          }
+          :global(.hero-arrow-next) {
+            right: 4px !important;
           }
           :global(.hero-behind-card) {
             display: none !important;

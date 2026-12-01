@@ -407,6 +407,35 @@ export default function ChatWidget() {
     return () => obs.disconnect();
   }, []);
 
+  // Click/tap anywhere outside the chat panel or mascot closes the chat (desktop, tablet, mobile)
+  useEffect(() => {
+    if (typeof window === "undefined" || !isChatOpen) return;
+
+    const handleOutsideClick = (e: MouseEvent) => {
+      const host = document.querySelector<HTMLElement>("[data-chat-widget]");
+      const sr = host?.shadowRoot;
+      const panel = sr?.querySelector<HTMLElement>(".panel");
+      if (!panel || !panel.classList.contains("open")) return;
+
+      const path = typeof e.composedPath === "function" ? e.composedPath() : [];
+      const clickedInsidePanel = path.includes(panel);
+      const clickedMascot = wrapperRef.current
+        ? path.includes(wrapperRef.current) ||
+          (e.target instanceof Node && wrapperRef.current.contains(e.target))
+        : false;
+
+      if (!clickedInsidePanel && !clickedMascot) {
+        const shadowBubble = sr?.querySelector<HTMLElement>("button.bubble");
+        shadowBubble?.click();
+      }
+    };
+
+    document.addEventListener("click", handleOutsideClick, true);
+    return () => {
+      document.removeEventListener("click", handleOutsideClick, true);
+    };
+  }, [isChatOpen]);
+
   // Re-sync Shadow DOM when route, persona, or bottom offset changes
   useEffect(() => {
     if (isWidgetReady) {
@@ -1062,15 +1091,34 @@ export default function ChatWidget() {
 
         @media (max-width: 640px) {
           .techiitfly-mascot-wrapper {
-            --patrol-x: -56px;
-            --climb-y: -110px;
+            --patrol-x: -54px;
+            --climb-y: -102px;
             bottom: 84px;
-            right: 10px;
+            right: 16px;
+          }
+
+          .mascot-patrol-track {
+            animation: spiderPatrolClimbMobile 13s ease-in-out infinite;
+          }
+
+          @keyframes spiderPatrolClimbMobile {
+            0% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
+            6% { transform: translate(-16px, -3px) rotate(-6deg) scale(1); }
+            22% { transform: translate(var(--patrol-x), 0px) rotate(0deg) scale(1); }
+            28% { transform: translate(var(--patrol-x), -4px) rotate(5deg) scale(1.03); }
+            44% { transform: translate(0px, 0px) rotate(6deg) scale(1); }
+            50% { transform: translate(-8px, -4px) rotate(-90deg) scale(1); }
+            68% { transform: translate(-8px, var(--climb-y)) rotate(-90deg) scale(1); }
+            74% { transform: translate(-10px, var(--climb-y)) rotate(-78deg) scale(1.04); }
+            87% { transform: translate(-18px, calc(var(--climb-y) * 0.45)) rotate(-240deg) scale(1.06); }
+            94% { transform: translate(0px, 3px) rotate(-360deg) scale(1.06, 0.94); }
+            100% { transform: translate(0px, 0px) rotate(-360deg) scale(1); }
           }
 
           .wall-climb-trail {
+            right: 8px;
             bottom: 118px;
-            height: 110px;
+            height: 102px;
           }
 
           .techiitfly-mascot-wrapper.chat-is-open {
@@ -1083,7 +1131,7 @@ export default function ChatWidget() {
           }
 
           .mascot-speech-bubble {
-            width: calc(100vw - 74px);
+            width: calc(100vw - 78px);
             max-width: 265px;
             margin-right: 46px;
             padding: 11px 12px 10px;

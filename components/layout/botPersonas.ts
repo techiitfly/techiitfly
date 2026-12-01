@@ -278,12 +278,17 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
     }
 
     :host([data-theme="light"]) {
-      --tf-bg: #fcf9f4;
+      --tf-bg: #fcfaf6;
       --tf-surface: #ffffff;
-      --tf-surface-2: #f4eee4;
-      --tf-head-bg: ${persona.headGrad};
+      --tf-surface-2: #f4efe6;
+      --tf-head-bg: linear-gradient(135deg, #ffffff 0%, #fcf6ea 58%, #f6ebd6 100%);
+      --tf-head-text: #161512;
+      --tf-head-sub: #5f574b;
+      --tf-head-btn-bg: rgba(22, 21, 18, 0.055);
+      --tf-head-btn-border: rgba(22, 21, 18, 0.1);
+      --tf-head-btn-color: #2f2a23;
       --tf-border: ${persona.accentGlow};
-      --tf-border-subtle: #e6dfd4;
+      --tf-border-subtle: rgba(26, 24, 20, 0.09);
       --tf-text: #161512;
       --tf-muted: #6b6357;
       --tf-accent: ${persona.accentDark};
@@ -291,12 +296,13 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       --tf-accent-grad: linear-gradient(135deg, ${persona.accent} 0%, ${persona.accentDark} 100%);
       --tf-accent-dim: ${persona.accentDim};
       --tf-user-text: #ffffff;
-      --tf-grid-dot: ${persona.accentDim};
+      --tf-grid-dot: rgba(26, 24, 20, 0.06);
       --tf-msgs-bg:
-        radial-gradient(circle at 90% 8%, ${persona.accentDim}, transparent 45%),
+        radial-gradient(circle at 90% 8%, ${persona.accentDim}, transparent 42%),
+        radial-gradient(circle at 8% 85%, ${persona.accentDim}, transparent 40%),
         radial-gradient(var(--tf-grid-dot) 1px, transparent 1px) 0 0 / 18px 18px,
-        #faf6ef;
-      --tf-shadow: 0 24px 60px -12px rgba(26, 24, 20, 0.24), 0 0 32px ${persona.accentDim};
+        #faf6ee;
+      --tf-shadow: 0 24px 64px -10px rgba(26, 24, 20, 0.22), 0 0 0 1px rgba(26, 24, 20, 0.06), 0 0 28px ${persona.accentDim};
       --tf-scroll-thumb: ${persona.accentGlow};
       --c: ${persona.accentDark} !important;
     }
@@ -349,19 +355,23 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
     /* 4. Header */
     .head {
       background: var(--tf-head-bg) !important;
-      color: #f5f0e8 !important;
-      padding: 14px 12px 13px 14px !important;
-      border-bottom: 1px solid ${persona.accentDim} !important;
+      color: var(--tf-head-text, #f5f0e8) !important;
+      padding: 13px 12px 12px 14px !important;
+      border-bottom: 1px solid var(--tf-border-subtle) !important;
       gap: 10px !important;
       position: relative;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    :host([data-theme="light"]) .head {
+      box-shadow: 0 4px 16px -4px rgba(26, 24, 20, 0.08) !important;
     }
 
     .tf-head-avatar {
       position: relative;
-      width: 42px;
-      height: 42px;
-      border-radius: 14px;
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
       background: radial-gradient(circle at 30% 25%, #2b241d, #13100c);
       border: 1.5px solid ${persona.accentBright};
       display: flex;
@@ -369,36 +379,41 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       justify-content: center;
       flex-shrink: 0;
       box-shadow:
-        0 4px 14px rgba(0, 0, 0, 0.45),
-        0 0 16px ${persona.accentDim},
+        0 4px 14px rgba(0, 0, 0, 0.35),
+        0 0 14px ${persona.accentDim},
         inset 0 1px 1px rgba(255, 255, 255, 0.18);
     }
 
     .head .t b {
-      font-size: 15px !important;
+      font-size: 14.5px !important;
       font-weight: 700 !important;
       letter-spacing: -0.015em !important;
-      color: #f8f4ec !important;
+      color: var(--tf-head-text, #f8f4ec) !important;
       display: flex !important;
       align-items: center !important;
-      gap: 7px !important;
+      gap: 6px !important;
     }
 
     .head .t b::after {
       content: "${persona.badge}";
-      font-size: 9.5px;
+      font-size: 9px;
       font-weight: 700;
       letter-spacing: 0.08em;
       color: ${persona.userText};
       background: ${persona.accentBright};
       padding: 2px 6px;
-      border-radius: 6px;
+      border-radius: 999px;
       box-shadow: 0 2px 8px ${persona.accentDim};
+    }
+
+    :host([data-theme="light"]) .head .t b::after {
+      background: var(--tf-accent-grad);
+      color: #ffffff;
     }
 
     .head .t small {
       font-size: 11px !important;
-      color: #bfb6aa !important;
+      color: var(--tf-head-sub, #bfb6aa) !important;
       opacity: 1 !important;
       display: flex !important;
       align-items: center !important;
@@ -428,9 +443,9 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
     }
 
     .icon {
-      background: rgba(243, 238, 230, 0.08) !important;
-      border: 1px solid rgba(243, 238, 230, 0.12) !important;
-      color: #ece6dc !important;
+      background: var(--tf-head-btn-bg, rgba(243, 238, 230, 0.08)) !important;
+      border: 1px solid var(--tf-head-btn-border, rgba(243, 238, 230, 0.12)) !important;
+      color: var(--tf-head-btn-color, #ece6dc) !important;
       border-radius: 10px !important;
       padding: 6px !important;
       opacity: 1 !important;
@@ -469,10 +484,10 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
     }
 
     .m {
-      max-width: 86% !important;
-      padding: 11px 14px !important;
-      border-radius: 17px !important;
-      font-size: 13.8px !important;
+      max-width: 85% !important;
+      padding: 10px 14px !important;
+      border-radius: 18px !important;
+      font-size: 13.6px !important;
       line-height: 1.52 !important;
       animation: tfMsgIn 0.24s cubic-bezier(0.16, 1, 0.3, 1);
     }
@@ -480,10 +495,13 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
     .m.bot {
       background: var(--tf-surface) !important;
       border: 1px solid var(--tf-border-subtle) !important;
-      border-left: 3px solid var(--tf-accent) !important;
       color: var(--tf-text) !important;
       border-bottom-left-radius: 5px !important;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+
+    :host([data-theme="light"]) .m.bot {
+      box-shadow: 0 3px 14px rgba(26, 24, 20, 0.06), 0 1px 2px rgba(26, 24, 20, 0.04) !important;
     }
 
     .m.bot strong { color: var(--tf-accent-bright); }
@@ -494,7 +512,7 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       color: var(--tf-user-text) !important;
       font-weight: 500 !important;
       border-bottom-right-radius: 5px !important;
-      box-shadow: 0 8px 20px ${persona.accentDim}, inset 0 1px 1px rgba(255, 255, 255, 0.35);
+      box-shadow: 0 6px 18px ${persona.accentDim}, inset 0 1px 1px rgba(255, 255, 255, 0.3);
     }
 
     .m.err {
@@ -524,7 +542,7 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      padding: 8px 12px 7px;
+      padding: 8px 12px 6px;
       background: var(--tf-bg);
       border-top: 1px solid var(--tf-border-subtle);
       flex-shrink: 0;
@@ -532,15 +550,16 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
 
     .tf-quick-chip {
       flex: 0 0 auto;
-      background: var(--tf-accent-dim);
-      border: 1px solid var(--tf-border);
-      color: var(--tf-accent-bright);
+      background: var(--tf-surface);
+      border: 1px solid var(--tf-border-subtle);
+      color: var(--tf-text);
       border-radius: 999px;
-      padding: 4.5px 10px;
+      padding: 5px 11px;
       font-size: 11.5px;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
       transition: all 0.18s ease;
     }
 
@@ -552,37 +571,51 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       box-shadow: 0 4px 12px ${persona.accentDim};
     }
 
-    /* 7. Note & Input Dock */
+    /* 7. Note & Floating Capsule Composer Dock */
     .note { background: var(--tf-bg) !important; color: var(--tf-accent-bright) !important; font-size: 11.5px !important; padding: 5px 14px 2px !important; }
 
     .form {
-      background: var(--tf-bg) !important;
-      border-top: 1px solid var(--tf-border-subtle) !important;
-      padding: 10px 12px !important;
-      gap: 8px !important;
+      background: var(--tf-surface) !important;
+      border: 1.5px solid var(--tf-border-subtle) !important;
+      border-radius: 18px !important;
+      margin: 4px 10px 6px !important;
+      padding: 5px 6px 5px 12px !important;
+      gap: 6px !important;
+      align-items: center !important;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06) !important;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+    }
+
+    .form:focus-within {
+      border-color: var(--tf-accent) !important;
+      box-shadow: 0 0 0 3px var(--tf-accent-dim), 0 6px 20px rgba(0, 0, 0, 0.08) !important;
     }
 
     textarea {
-      background: var(--tf-surface) !important;
-      border: 1.5px solid var(--tf-border-subtle) !important;
+      background: transparent !important;
+      border: 0 !important;
+      box-shadow: none !important;
       color: var(--tf-text) !important;
-      border-radius: 15px !important;
-      padding: 10px 13px !important;
+      border-radius: 0 !important;
+      padding: 7px 2px !important;
+      min-height: 36px !important;
       font-size: 14px !important;
       resize: none !important;
       scrollbar-width: none !important;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     textarea::-webkit-scrollbar { display: none; }
     textarea::placeholder { color: var(--tf-muted) !important; }
-    textarea:focus { border-color: var(--tf-accent) !important; box-shadow: 0 0 0 3px var(--tf-accent-dim) !important; }
+    textarea:focus { border: 0 !important; box-shadow: none !important; }
 
     .mic, .lang {
-      background: var(--tf-surface) !important;
-      border: 1.5px solid var(--tf-border-subtle) !important;
+      width: 36px !important;
+      height: 36px !important;
+      min-width: 36px !important;
+      background: var(--tf-surface-2) !important;
+      border: 1px solid var(--tf-border-subtle) !important;
       color: var(--tf-accent-bright) !important;
-      border-radius: 13px !important;
+      border-radius: 12px !important;
       transition: all 0.18s ease !important;
     }
 
@@ -590,17 +623,23 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
     .mic.on { background: #dc2626 !important; border-color: #ef4444 !important; color: #fff !important; }
 
     .send {
+      width: 36px !important;
+      height: 36px !important;
       background: var(--tf-accent-grad) !important;
       color: ${persona.userText} !important;
-      border-radius: 13px !important;
-      box-shadow: 0 4px 16px ${persona.accentDim}, inset 0 1px 1px rgba(255, 255, 255, 0.35);
+      border-radius: 12px !important;
+      box-shadow: 0 4px 14px ${persona.accentDim}, inset 0 1px 1px rgba(255, 255, 255, 0.35);
       transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease !important;
     }
 
-    .send:not(:disabled):hover { transform: scale(1.06); box-shadow: 0 6px 22px ${persona.accentGlow}; }
-    .send:disabled { background: var(--tf-surface-2) !important; color: var(--tf-muted) !important; box-shadow: none !important; opacity: 0.55 !important; }
+    :host([data-theme="light"]) .send {
+      color: #ffffff !important;
+    }
 
-    .brand { background: var(--tf-bg) !important; color: var(--tf-muted) !important; font-size: 11px !important; padding: 0 0 9px !important; }
+    .send:not(:disabled):hover { transform: scale(1.06); box-shadow: 0 6px 20px ${persona.accentGlow}; }
+    .send:disabled { background: var(--tf-surface-2) !important; color: var(--tf-muted) !important; box-shadow: none !important; opacity: 0.6 !important; }
+
+    .brand { background: var(--tf-bg) !important; color: var(--tf-muted) !important; font-size: 10.5px !important; padding: 0 0 8px !important; opacity: 0.82; }
     .brand a { color: var(--tf-accent-bright) !important; font-weight: 600 !important; }
 
     /* 8. Tablet Responsive */
@@ -622,26 +661,55 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       }
     }
 
-    /* 9. Mobile Responsive */
+    /* 9. Mobile Responsive — sleek compact floating card, lifted clear of bottom edge */
     @media (max-width: 640px) {
       .panel {
-        top: 0 !important;
-        bottom: 0 !important;
-        left: 0 !important;
-        right: 0 !important;
-        width: 100vw !important;
-        max-width: 100vw !important;
-        height: 100dvh !important;
-        max-height: 100dvh !important;
-        border-radius: 0 !important;
-        border: 0 !important;
+        top: auto !important;
+        bottom: max(76px, calc(env(safe-area-inset-bottom) + 72px)) !important;
+        left: 12px !important;
+        right: 12px !important;
+        width: auto !important;
+        max-width: 388px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        height: min(495px, 64dvh) !important;
+        max-height: calc(100dvh - 140px) !important;
+        border-radius: 24px !important;
+        border: 1.5px solid var(--tf-border) !important;
+        box-shadow: var(--tf-shadow) !important;
       }
 
-      .head { padding: max(14px, env(safe-area-inset-top)) 10px 12px 12px !important; gap: 8px !important; }
-      .head .t small { font-size: 10.5px !important; gap: 5px !important; }
-      .icon { padding: 5.5px !important; }
-      textarea { font-size: 16px !important; }
-      .brand { padding-bottom: max(10px, env(safe-area-inset-bottom)) !important; }
+      .head { padding: 11px 10px 10px 12px !important; gap: 7px !important; }
+      .tf-head-avatar { width: 34px !important; height: 34px !important; border-radius: 11px !important; }
+      .head .t b { font-size: 13.5px !important; gap: 5px !important; }
+      .head .t b::after { font-size: 8.5px !important; padding: 1.5px 5.5px !important; }
+      .head .t small { font-size: 10.2px !important; gap: 4.5px !important; }
+      .icon { padding: 5px !important; border-radius: 9px !important; }
+      .msgs { padding: 12px 11px 10px !important; gap: 9px !important; }
+      .m { padding: 9.5px 12.5px !important; font-size: 13.2px !important; max-width: 85% !important; }
+      .tf-quick-bar {
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        scrollbar-width: none !important;
+        -webkit-overflow-scrolling: touch;
+        padding: 7px 11px 5px !important;
+        gap: 6px !important;
+      }
+      .tf-quick-bar::-webkit-scrollbar { display: none; }
+      .tf-quick-chip { font-size: 11px !important; padding: 5px 10px !important; }
+      .form { margin: 4px 10px 6px !important; padding: 4px 6px 4px 12px !important; border-radius: 16px !important; }
+      textarea { font-size: 16px !important; padding: 6px 2px !important; min-height: 34px !important; }
+      .mic, .lang, .send { width: 34px !important; height: 34px !important; min-width: 34px !important; border-radius: 11px !important; }
+      .brand { padding: 0 0 8px !important; font-size: 10px !important; }
+    }
+
+    @media (max-width: 380px) {
+      .panel { left: 10px !important; right: 10px !important; }
+      .head { padding: 10px 8px 9px 10px !important; gap: 5.5px !important; }
+      .tf-head-avatar { width: 32px !important; height: 32px !important; }
+      .head .t small { font-size: 9.2px !important; gap: 4px !important; }
+      .head .t small::before { width: 6px; height: 6px; }
+      .icon { padding: 4.5px !important; }
     }
   `;
 }
