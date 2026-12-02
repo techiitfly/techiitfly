@@ -68,8 +68,8 @@ function getReadTime(content: string) {
   return Math.max(1, Math.ceil(words / 200));
 }
 
-function getPostTag(slug: string) {
-  if (slug.startsWith("ai-chatbot")) {
+function getPostTag(slug: string, category?: string) {
+  if (slug.startsWith("ai-chatbot") || category === "AI & Chatbots") {
     return {
       label: "BUILDING OUR AI CHATBOT",
       color: "#38bdf8",
@@ -141,7 +141,7 @@ export default async function BlogPostPage({
     allPosts.find((p) => p.slug !== post.slug) ||
     null;
   const readTime = getReadTime(post.content);
-  const tag = getPostTag(post.slug);
+  const tag = getPostTag(post.slug, post.category);
 
   const articleJsonLd = {
     "@context": "https://schema.org",
@@ -184,6 +184,20 @@ export default async function BlogPostPage({
         }
       : null;
 
+  const videoJsonLd = post.video
+    ? {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        name: post.title,
+        description: post.description,
+        thumbnailUrl: `${SITE.siteUrl}${post.videoPoster || post.cover || "/og/home.png"}`,
+        uploadDate: post.date,
+        ...(post.videoDuration ? { duration: post.videoDuration } : {}),
+        contentUrl: `${SITE.siteUrl}${post.video}`,
+        embedUrl: `${SITE.siteUrl}/blog/${post.slug}`,
+      }
+    : null;
+
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -219,6 +233,12 @@ export default async function BlogPostPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {videoJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
+        />
+      )}
       {faqJsonLd && (
         <script
           type="application/ld+json"
@@ -538,6 +558,53 @@ export default async function BlogPostPage({
                           }
                         />
                       </div>
+                    );
+                  }
+
+                  const videoMatch = rawText.trim().match(/^\[Video:\s*(.+?)\]$/);
+                  if (videoMatch && post.video) {
+                    const caption = videoMatch[1];
+                    return (
+                      <figure
+                        style={{
+                          margin: "32px 0",
+                          padding: "12px",
+                          background: "var(--surface)",
+                          border: "1px solid var(--border)",
+                          borderRadius: "16px",
+                          boxShadow: "0 8px 30px rgba(0,0,0,0.16)",
+                        }}
+                      >
+                        <video
+                          controls
+                          playsInline
+                          preload="metadata"
+                          poster={post.videoPoster || post.cover}
+                          aria-label={caption}
+                          style={{
+                            width: "100%",
+                            aspectRatio: "16 / 9",
+                            display: "block",
+                            borderRadius: "10px",
+                            background: "#0B1A36",
+                          }}
+                        >
+                          <source src={post.video} type="video/mp4" />
+                          Your browser does not support embedded MP4 video.
+                        </video>
+                        <figcaption
+                          style={{
+                            fontFamily: "var(--font-geist-sans)",
+                            fontSize: "0.9rem",
+                            color: "var(--muted)",
+                            marginTop: "10px",
+                            padding: "0 4px",
+                            lineHeight: 1.5,
+                          }}
+                        >
+                          {caption}
+                        </figcaption>
+                      </figure>
                     );
                   }
 

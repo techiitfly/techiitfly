@@ -66,4 +66,4 @@ Has a chatbot ever told you something false with a straight face? I'd love to he
 
 [Button: Ask me on WhatsApp]
 
-*Tomorrow, Day 4: how a computer understands meaning, so "cost" and "price" end up meaning the same thing.*
+*Next, [Day 4: a 60-second live demo of our multilingual AI chatbot](/blog/multilingual-ai-chatbot-without-translating) answering 8 languages without translating the website.*
