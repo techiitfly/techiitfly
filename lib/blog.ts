@@ -20,11 +20,39 @@ export interface BlogPost {
   faqs?: FAQItem[];
   cover?: string;
   coverAlt?: string;
+  video?: string;
+  videoPoster?: string;
+  videoDuration?: string;
   author?: string;
   authorRole?: string;
 }
 
 const BLOG_DIR = path.join(process.cwd(), "content/blog");
+
+function parsePostFile(fullPath: string, fallbackSlug: string): BlogPost {
+  const fileContents = fs.readFileSync(fullPath, "utf8");
+  const { data, content } = matter(fileContents);
+
+  return {
+    title: data.title || "",
+    metaTitle: data.metaTitle || undefined,
+    description: data.description || "",
+    date: data.date || "",
+    updated: data.updated || data.date || "",
+    displayUpdated: data.displayUpdated || undefined,
+    slug: data.slug || fallbackSlug,
+    content,
+    category: data.category || undefined,
+    faqs: Array.isArray(data.faqs) ? data.faqs : undefined,
+    cover: data.cover || undefined,
+    coverAlt: data.coverAlt || undefined,
+    video: data.video || undefined,
+    videoPoster: data.videoPoster || undefined,
+    videoDuration: data.videoDuration || undefined,
+    author: data.author || undefined,
+    authorRole: data.authorRole || undefined,
+  };
+}
 
 export function getAllPosts(): BlogPost[] {
   if (!fs.existsSync(BLOG_DIR)) {
@@ -37,27 +65,7 @@ export function getAllPosts(): BlogPost[] {
   for (const fileName of fileNames) {
     if (!fileName.endsWith(".md")) continue;
     const fullPath = path.join(BLOG_DIR, fileName);
-    const fileContents = fs.readFileSync(fullPath, "utf8");
-    const { data, content } = matter(fileContents);
-
-    const slug = data.slug || fileName.replace(/\.md$/, "");
-
-    posts.push({
-      title: data.title || "",
-      metaTitle: data.metaTitle || undefined,
-      description: data.description || "",
-      date: data.date || "",
-      updated: data.updated || data.date || "",
-      displayUpdated: data.displayUpdated || undefined,
-      slug,
-      content,
-      category: data.category || undefined,
-      faqs: Array.isArray(data.faqs) ? data.faqs : undefined,
-      cover: data.cover || undefined,
-      coverAlt: data.coverAlt || undefined,
-      author: data.author || undefined,
-      authorRole: data.authorRole || undefined,
-    });
+    posts.push(parsePostFile(fullPath, fileName.replace(/\.md$/, "")));
   }
 
   // Sort newest first
@@ -70,25 +78,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
     return null;
   }
 
-  const fileContents = fs.readFileSync(fullPath, "utf8");
-  const { data, content } = matter(fileContents);
-
-  return {
-    title: data.title || "",
-    metaTitle: data.metaTitle || undefined,
-    description: data.description || "",
-    date: data.date || "",
-    updated: data.updated || data.date || "",
-    displayUpdated: data.displayUpdated || undefined,
-    slug: data.slug || slug,
-    content,
-    category: data.category || undefined,
-    faqs: Array.isArray(data.faqs) ? data.faqs : undefined,
-    cover: data.cover || undefined,
-    coverAlt: data.coverAlt || undefined,
-    author: data.author || undefined,
-    authorRole: data.authorRole || undefined,
-  };
+  return parsePostFile(fullPath, slug);
 }
 
 export function getAllPostSlugs(): string[] {
