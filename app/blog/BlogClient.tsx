@@ -47,7 +47,16 @@ function getReadTime(content: string) {
   return Math.max(1, Math.ceil(words / 200));
 }
 
-function getPostTag(slug: string) {
+function getPostTag(slug: string, category?: string) {
+  if (slug.startsWith("ai-chatbot") || category === "AI & Chatbots") {
+    return {
+      label: "BUILDING OUR AI CHATBOT",
+      color: "#38bdf8",
+      bg: "rgba(56, 189, 248, 0.12)",
+      border: "rgba(56, 189, 248, 0.28)",
+      icon: "🤖",
+    };
+  }
   if (slug.includes("cost") || slug.includes("pricing")) {
     return {
       label: "COST & BUDGET GUIDE",
@@ -211,7 +220,7 @@ function BlogListDisplay({ posts, selectedCategory }: BlogListProps) {
         <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
           {filteredPosts.map((post) => {
             const readTime = getReadTime(post.content);
-            const tag = getPostTag(post.slug);
+            const tag = getPostTag(post.slug, post.category);
 
             return (
               <article

@@ -769,6 +769,40 @@ export default async function BlogPostPage({
                     {...props}
                   />
                 ),
+                code: ({ node: _node, className, children, ...props }) => {
+                  const isBlock = Boolean(className);
+                  if (isBlock) {
+                    return (
+                      <code
+                        className={className}
+                        style={{
+                          fontFamily: "var(--font-geist-mono)",
+                          fontSize: "0.88rem",
+                          color: "var(--text)",
+                        }}
+                        {...props}
+                      >
+                        {children}
+                      </code>
+                    );
+                  }
+                  return (
+                    <code
+                      style={{
+                        fontFamily: "var(--font-geist-mono)",
+                        fontSize: "0.86em",
+                        background: "var(--surface-2)",
+                        border: "1px solid var(--border)",
+                        padding: "2px 6px",
+                        borderRadius: "6px",
+                        color: "var(--accent)",
+                      }}
+                      {...props}
+                    >
+                      {children}
+                    </code>
+                  );
+                },
               }}
             >
               {post.content}
