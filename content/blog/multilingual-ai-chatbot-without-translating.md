@@ -81,4 +81,4 @@ What languages besides English do your international visitors ask in most before
 
 If you're comparing website automation for your team, you can also explore the [industries we build for](/industries), check our [fixed-price packages](/pricing), or [get in touch](/contact) to test the widget on your own pages.
 
-*Tomorrow, Day 5: how semantic search matches "cost" and "price" automatically — and how we keep retrieval under a few milliseconds.*
+*Next, [Day 5: connect an AI chat & voice bot to a live database without copying data](/blog/connect-ai-chatbot-to-live-database) — featuring our new 9-accent & language demo live on techiitfly.com.*
