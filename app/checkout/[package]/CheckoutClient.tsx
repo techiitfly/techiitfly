@@ -471,6 +471,19 @@ export default function CheckoutClient({ packageSlug }: CheckoutClientProps) {
             >
               Refund &amp; Cancellation Policy
             </button>
+            , and acknowledge the{" "}
+            <Link
+              href="/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              style={{
+                color: "var(--accent)",
+                textDecoration: "underline",
+              }}
+            >
+              Privacy Policy
+            </Link>
             .
           </span>
         </label>

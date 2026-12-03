@@ -21,7 +21,7 @@ export const PAGE_DATES: Record<string, { display: string; iso: string }> = {
   "/blog/questions-to-ask-before-hiring-a-website-developer": { display: "November 2026", iso: "2026-11-13" },
   "/contact": { display: "October 2026", iso: "2026-10-10" },
   "/terms": { display: "October 2026", iso: "2026-10-10" },
-  "/privacy": { display: "October 2026", iso: "2026-10-10" },
+  "/privacy": { display: "December 2026", iso: "2026-12-03" },
   "/refund-policy": { display: "October 2026", iso: "2026-10-10" },
   "/delivery-policy": { display: "October 2026", iso: "2026-10-10" },
   "/work/yogagarhi": { display: "October 2026", iso: "2026-10-23" },
