@@ -12,9 +12,9 @@ import {
 } from "./botPersonas";
 import { BotCostumeSVG, getMiniAvatarSvgHtml } from "./BotCostumeSVG";
 
-// Current chatbot address (Tailscale Funnel, permanent).
-const DEFAULT_SRC = "https://adityas-macbook-air.tail388943.ts.net/api/widget.js";
-const DEFAULT_BOT = "b_JThbSVCK8rnk98Y_";
+// Current chatbot backend address.
+const DEFAULT_SRC = "https://api.20-207-206-183.sslip.io/widget.js";
+const DEFAULT_BOT = "b_3IN9gIHVdIavk6fz";
 
 const SECTION_REACTIONS: { selector: string; note: string }[] = [
   { selector: "#work", note: "Built in 7 days! 👀" },
