@@ -447,7 +447,7 @@ export default function Contact() {
                       required
                       value={formState.name}
                       onChange={(e) => setFormState({ ...formState, name: e.target.value })}
-                      placeholder="e.g. Rahul Sharma"
+                      placeholder="e.g. Alex Morgan"
                       style={{
                         width: "100%",
                         padding: "12px 14px",
@@ -478,7 +478,7 @@ export default function Contact() {
                       required
                       value={formState.email}
                       onChange={(e) => setFormState({ ...formState, email: e.target.value })}
-                      placeholder="rahul@example.com"
+                      placeholder="alex@company.com"
                       style={{
                         width: "100%",
                         padding: "12px 14px",
@@ -510,7 +510,7 @@ export default function Contact() {
                       type="text"
                       value={formState.phone}
                       onChange={(e) => setFormState({ ...formState, phone: e.target.value })}
-                      placeholder="+91..."
+                      placeholder="+1 / +44 / +91..."
                       style={{
                         width: "100%",
                         padding: "12px 14px",

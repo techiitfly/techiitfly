@@ -571,7 +571,7 @@ export default function CheckoutClient({ packageSlug }: CheckoutClientProps) {
               margin: 0,
             }}
           >
-            Direct card/UPI checkout button is being activated. Message us on WhatsApp to receive a direct
+            Direct online payment link (cards, wallets &amp; UPI) can be generated right after confirming your kickoff date. Message us on WhatsApp or email to receive a direct
             payment link and lock your slot.
           </p>
         )}
@@ -645,7 +645,7 @@ export default function CheckoutClient({ packageSlug }: CheckoutClientProps) {
         }}
       >
         <span style={{ color: "var(--accent)", fontSize: "1rem" }}>🔒</span>
-        <span>Payments are processed securely by Razorpay. Until USD payments are switched on, your card is charged the equivalent amount in Indian rupees (INR) at today's rate. We never see your card, UPI or bank details.</span>
+        <span>Payments are processed securely by Razorpay (international cards, wallets, and UPI). Until native multi-currency settlement is enabled, your card is billed the INR equivalent of the USD quote at checkout. We never see your card, UPI, or bank details.</span>
       </div>
 
       {/* Policy Modals */}

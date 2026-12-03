@@ -224,7 +224,7 @@ export default function RefundPolicyPage() {
                 margin: 0,
               }}
             >
-              Processed directly back through Razorpay to the card, UPI ID, or netbanking account used at checkout.
+              Processed directly back through Razorpay to the original card, wallet, UPI ID, or bank account used at checkout.
             </p>
           </div>
 

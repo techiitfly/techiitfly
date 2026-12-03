@@ -12,14 +12,14 @@ export const metadata: Metadata = {
     absolute: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
   },
   description:
-    "Meet the three co-founders of techiitfly, a Pune development company building websites, AI chatbots and AI-powered platforms for businesses. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
+    "Meet the three co-founders of techiitfly, a remote web and AI engineering studio serving clients across the US, UK, Europe, and India. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
   keywords: [
     "about techiitfly",
-    "website development company in Pune",
+    "global web development studio",
     "AI chatbot development company",
     "AI chatbot for business",
     "AI-powered platform development",
-    "web design company Pune",
+    "custom web design agency",
     "IIT Bombay web developers",
     "Aditya Chavhan",
     "Yashpal Baldaniya",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: buildOpenGraph({
     title: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
     description:
-      "Meet the three co-founders of techiitfly, a Pune development company building websites, AI chatbots and AI-powered platforms for businesses. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
+      "Meet the three co-founders of techiitfly, a remote web and AI engineering studio serving clients across the US, UK, Europe, and India. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
     path: "/about",
     image: "/og/home.png",
     alt: "About techiitfly — Websites, AI Chatbots and AI-Powered Platforms",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   twitter: buildTwitter({
     title: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
     description:
-      "Meet the three co-founders of techiitfly, a Pune development company building websites, AI chatbots and AI-powered platforms for businesses. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
+      "Meet the three co-founders of techiitfly, a remote web and AI engineering studio serving clients across the US, UK, Europe, and India. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
     image: "/og/home.png",
   }),
 };
@@ -74,16 +74,16 @@ const GLANCE_ROWS = [
     value: "Websites, mobile apps, SEO and AI search setup",
   },
   {
-    label: "Based in",
-    value: "Pune, India",
+    label: "Clients served",
+    value: "US, UK, Europe & India (HQ: Pune)",
   },
   {
     label: "Websites from",
-    value: "$499 (excluding GST)",
+    value: "$499 (fixed quote)",
   },
   {
     label: "Mobile apps from",
-    value: "$2,999 (excluding GST)",
+    value: "$2,999 (fixed quote)",
   },
   {
     label: "Delivery",
@@ -132,7 +132,7 @@ export default function AboutPage() {
         url: "https://www.techiitfly.com/about",
         name: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
         description:
-          "Meet the three co-founders of techiitfly, a Pune development company building websites, AI chatbots and AI-powered platforms for businesses. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
+          "Meet the three co-founders of techiitfly, a remote web and AI engineering studio serving clients across the US, UK, Europe, and India. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
         about: {
           "@id": "https://www.techiitfly.com/#organization",
         },
@@ -261,7 +261,7 @@ export default function AboutPage() {
                 margin: "0 0 16px",
               }}
             >
-              techiitfly is a development company in Pune that builds fast, mobile-friendly websites, AI chatbots and
+              techiitfly is a remote engineering studio (headquartered in Pune, India) serving businesses across the US, UK, Europe, and India with fast, mobile-friendly websites, AI chatbots and
               AI-powered platforms for businesses. Our AI chatbots answer your customers from your own documents,
               Google Sheets and website, and our AI platforms put the same idea to work inside your business. Websites
               are fixed-price, and Starter websites go live in 7 days. Three co-founders run the company.
@@ -613,12 +613,12 @@ export default function AboutPage() {
                   >
                     pricing
                   </Link>{" "}
-                  and our guide to{" "}
+                  and our{" "}
                   <Link
-                    href="/website-cost-india"
+                    href="/pricing"
                     style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 600 }}
                   >
-                    website cost in India
+                    full pricing breakdown
                   </Link>
                   .
                 </span>
@@ -703,12 +703,12 @@ export default function AboutPage() {
                   >
                     yoga schools
                   </Link>
-                  . Local work:{" "}
+                  . Sector solutions:{" "}
                   <Link
-                    href="/website-development-pune"
+                    href="/websites-for-ecommerce"
                     style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}
                   >
-                    website development in Pune
+                    websites for ecommerce brands
                   </Link>
                   .
                 </span>
@@ -857,7 +857,7 @@ export default function AboutPage() {
                 margin: "0 auto 28px",
               }}
             >
-              Tell us what you want to build and we will reply within 24 hours (Mon–Sat). The first 15-minute call is free.
+              Tell us what you want to build and we will reply within 24 hours across US, UK, EU &amp; India timezones. The first 15-minute call is free.
             </p>
 
             <div style={{ marginBottom: "24px" }}>

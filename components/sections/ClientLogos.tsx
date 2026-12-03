@@ -27,7 +27,7 @@ export default function ClientLogos() {
             marginBottom: "20px",
           }}
         >
-          Trusted by schools and businesses in India and abroad
+          Trusted by schools and businesses across the US, UK, Europe &amp; India
         </p>
 
         <div

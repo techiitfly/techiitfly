@@ -9,12 +9,12 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Website Maintenance Company in India | From $49/month",
+    absolute: "Website Maintenance Services | From $49/month",
   },
   description:
-    "Website maintenance company in India: security updates, backups, speed checks and content edits from $49/month. Month-to-month billing.",
+    "Managed website maintenance services for businesses worldwide: security updates, backups, speed checks and content edits from $49/month. Month-to-month billing.",
   keywords: [
-    "website maintenance company in india",
+    "website maintenance services",
     "website maintenance services",
     "website maintenance india",
     "website maintenance cost",
@@ -25,17 +25,17 @@ export const metadata: Metadata = {
     canonical: "/website-maintenance-services",
   },
   openGraph: buildOpenGraph({
-    title: "Website Maintenance Company in India | From $49/month",
+    title: "Website Maintenance Services | From $49/month",
     description:
-      "Website maintenance company in India: security updates, backups, speed checks and content edits from $49/month. Month-to-month billing.",
+      "Managed website maintenance services for businesses worldwide: security updates, backups, speed checks and content edits from $49/month. Month-to-month billing.",
     path: "/website-maintenance-services",
     image: "/og/pricing.png",
-    alt: "Website Maintenance Company in India — techiitfly",
+    alt: "Website Maintenance Services — techiitfly",
   }),
   twitter: buildTwitter({
-    title: "Website Maintenance Company in India | From $49/month",
+    title: "Website Maintenance Services | From $49/month",
     description:
-      "Website maintenance company in India: security updates, backups, speed checks and content edits from $49/month. Month-to-month billing.",
+      "Managed website maintenance services for businesses worldwide: security updates, backups, speed checks and content edits from $49/month. Month-to-month billing.",
     image: "/og/pricing.png",
   }),
 };
@@ -51,7 +51,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "How much does website maintenance cost?",
-    a: "Website maintenance costs $49 per month, excluding GST.",
+    a: "Website maintenance costs $49 per month, billed month to month with no long-term lock-in.",
   },
   {
     q: "What does the maintenance plan include?",
@@ -80,22 +80,19 @@ export default function WebsiteMaintenanceServicesPage() {
     name: "Website Maintenance Services",
     serviceType: "Website Maintenance",
     description:
-      "Website maintenance company in India: security updates, backups, speed checks and content edits from $49/month. Month-to-month billing.",
+      "Managed website maintenance services for businesses worldwide: security updates, backups, speed checks and content edits from $49/month. Month-to-month billing.",
     provider: {
       "@type": "ProfessionalService",
       "@id": "https://www.techiitfly.com/#organization",
     },
-    areaServed: {
-      "@type": "Country",
-      name: "India",
-    },
+    areaServed: ["United States", "United Kingdom", "Europe", "India", "Worldwide"],
     offers: {
       "@type": "Offer",
-      price: "2500",
+      price: "49",
       priceCurrency: "USD",
       priceSpecification: {
         "@type": "UnitPriceSpecification",
-        price: "2500",
+        price: "49",
         priceCurrency: "USD",
         unitText: "MONTH",
         billingIncrement: "1",
@@ -200,7 +197,7 @@ export default function WebsiteMaintenanceServicesPage() {
               marginBottom: "24px",
             }}
           >
-            Website Maintenance Services in India: $49 per Month
+            Website Maintenance Services: $49 per Month
           </h1>
 
           <p
@@ -212,7 +209,7 @@ export default function WebsiteMaintenanceServicesPage() {
               marginBottom: "16px",
             }}
           >
-            techiitfly is a website maintenance company in India. Website maintenance services start at $49 per month and cover security updates, backups, speed checks and content edits, billed month to month. Prices exclude GST.
+            techiitfly provides ongoing website maintenance for businesses across the US, UK, Europe, and India. Plans start at $49 per month and cover security updates, backups, speed checks and content edits, billed month to month.
           </p>
 
           <p
@@ -753,7 +750,7 @@ export default function WebsiteMaintenanceServicesPage() {
                 margin: "0 auto 28px",
               }}
             >
-              Tell us about your website and we will reply within 24 hours (Mon–Sat).
+              Tell us about your website and we will reply within 24 hours.
             </p>
 
             <div style={{ display: "flex", justifyContent: "center", marginBottom: "22px" }}>
@@ -808,17 +805,17 @@ export default function WebsiteMaintenanceServicesPage() {
               </Link>
               <span aria-hidden="true">·</span>
               <Link
-                href="/website-cost-india"
+                href="/websites"
                 style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}
               >
-                Website cost in India
+                Custom websites
               </Link>
               <span aria-hidden="true">·</span>
               <Link
-                href="/website-development-pune"
+                href="/industries"
                 style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}
               >
-                Website development in Pune
+                Industries we serve
               </Link>
             </div>
           </section>

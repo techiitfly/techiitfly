@@ -168,7 +168,7 @@ export default function EcommercePunePage() {
     ],
     offers: {
       "@type": "Offer",
-      price: "59999",
+      price: "1999",
       priceCurrency: "USD",
       description: "Online store (Premium package) starting at $1,999.",
       url: `${SITE.siteUrl}/ecommerce-website-development-pune`,

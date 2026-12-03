@@ -11,24 +11,24 @@ import { getPageDate } from "@/content/dates";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
-  title: "Website for Dentists & Clinics in Pune",
+  title: "Websites for Dentists & Dental Clinics",
   description:
-    "Websites for dentists and clinics in Pune with treatment pages, clinic timings, appointment requests and WhatsApp booking. Live in 7 days, fixed price.",
+    "Websites for dentists and dental practices across the US, UK, Europe, and India with treatment pages, clinic hours, appointment booking and WhatsApp integration. Live in 7 days, fixed price.",
   alternates: {
     canonical: "/websites-for-dentists",
   },
   openGraph: buildOpenGraph({
-    title: "Website for Dentists & Clinics in Pune | techiitfly",
+    title: "Websites for Dentists & Dental Clinics | techiitfly",
     description:
-      "Websites for dentists and clinics in Pune with treatment pages, clinic timings, appointment requests and WhatsApp booking. Live in 7 days, fixed price.",
+      "Websites for dentists and dental practices across the US, UK, Europe, and India with treatment pages, clinic hours, appointment booking and WhatsApp integration. Live in 7 days, fixed price.",
     path: "/websites-for-dentists",
     image: "/og/pricing.png",
-    alt: "Websites for Dentists & Dental Clinics in Pune | techiitfly",
+    alt: "Websites for Dentists & Dental Clinics | techiitfly",
   }),
   twitter: buildTwitter({
-    title: "Website for Dentists & Clinics in Pune | techiitfly",
+    title: "Websites for Dentists & Dental Clinics | techiitfly",
     description:
-      "Websites for dentists and clinics in Pune with treatment pages, clinic timings, appointment requests and WhatsApp booking. Live in 7 days, fixed price.",
+      "Websites for dentists and dental practices across the US, UK, Europe, and India with treatment pages, clinic hours, appointment booking and WhatsApp integration. Live in 7 days, fixed price.",
     image: "/og/pricing.png",
   }),
 };
@@ -39,8 +39,8 @@ const DENTIST_FAQS = [
     a: "Our dental clinic website packages start from $499 with fixed, upfront pricing and zero monthly platform fees. You can view full package tiers and optional add-ons on our pricing page.",
   },
   {
-    q: "Will this website help our clinic rank on Google Maps and Local Search in Pune?",
-    a: "Yes. Every website we build includes Local Business Schema (Dentist / MedicalClinic markup), clean NAP (Name, Address, Phone) consistency matching your Google Business Profile, and fast mobile performance that Google rewards in local Pune search rankings.",
+    q: "Will this website help our clinic rank on Google Maps and Local Search?",
+    a: "Yes. Every website we build includes Local Business Schema (Dentist / MedicalClinic markup), clean NAP (Name, Address, Phone) consistency matching your Google Business Profile, and fast mobile performance that Google rewards in local search rankings.",
   },
   {
     q: "How does the WhatsApp appointment booking feature work?",
@@ -51,12 +51,12 @@ const DENTIST_FAQS = [
     a: "Yes. We embed interactive Google Maps and one-tap 'Navigate to Clinic' buttons with nearby landmark notes and parking details, so patients driving or walking can find your clinic without calling for directions.",
   },
   {
-    q: "How is having our own clinic website better than relying solely on Practo or JustDial?",
+    q: "How is having our own clinic website better than relying solely on third-party directories?",
     a: "Third-party directories charge recurring commissions and display ads for competing clinics right next to your profile. Having your own independent website establishes professional credibility, retains 100% of your patient leads directly on WhatsApp, and builds long-term brand equity in your locality.",
   },
   {
     q: "How long does it take, and what do you need from us to start?",
-    a: "Your completed website launches live in 7 days guaranteed. All we need is your clinic name, consulting hours, doctor qualifications (BDS/MDS), a list of treatments offered, and clinic photos or logo. We handle all design, copywriting structure, mobile optimization, and technical deployment.",
+    a: "Your completed website launches live in 7 days guaranteed. All we need is your clinic name, consulting hours, doctor qualifications (such as DDS, DMD, BDS, or MDS), a list of treatments offered, and clinic photos or logo. We handle all design, copywriting structure, mobile optimization, and technical deployment.",
   },
 ];
 
@@ -71,12 +71,9 @@ export default function WebsitesForDentistsPage() {
       "@type": "ProfessionalService",
       "@id": "https://www.techiitfly.com/#organization",
     },
-    areaServed: {
-      "@type": "City",
-      name: "Pune",
-    },
+    areaServed: ["United States", "United Kingdom", "Europe", "India", "Worldwide"],
     description:
-      "Specialized website development for dentists, dental clinics, and healthcare practitioners in Pune with clinic timings, treatment pages, and WhatsApp booking.",
+      "Specialized website development for dentists, dental clinics, and healthcare practitioners worldwide with clinic hours, treatment pages, and online appointment booking.",
     dateModified: pageDate.iso,
   };
 
@@ -93,7 +90,7 @@ export default function WebsitesForDentistsPage() {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Websites for Dentists & Clinics in Pune",
+        name: "Websites for Dentists & Dental Clinics",
         item: `${SITE.siteUrl}/websites-for-dentists`,
       },
     ],
@@ -169,7 +166,7 @@ export default function WebsitesForDentistsPage() {
               marginBottom: "18px",
             }}
           >
-            Websites for Dentists &amp; Dental Clinics in Pune
+            Websites for Dentists &amp; Dental Clinics
           </h1>
 
           <p
@@ -182,7 +179,7 @@ export default function WebsitesForDentistsPage() {
               margin: "0 auto 20px",
             }}
           >
-            Websites for dentists and clinics in Pune with treatment pages, clinic timings, appointment requests and WhatsApp booking. Live in 7 days, fixed price.
+            Websites for dental clinics and practices worldwide with treatment pages, clinic hours, appointment requests and WhatsApp booking. Live in 7 days, fixed price.
           </p>
 
           <p
@@ -220,7 +217,7 @@ export default function WebsitesForDentistsPage() {
 
           <div style={{ display: "flex", justifyContent: "center", gap: "14px", flexWrap: "wrap", marginBottom: "48px" }}>
             <a
-              href={getWhatsAppUrl("Hi techiitfly, I'd like to discuss a website for my dental clinic in Pune.")}
+              href={getWhatsAppUrl("Hi techiitfly, I'd like to discuss a website for my dental clinic.")}
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -319,7 +316,7 @@ export default function WebsitesForDentistsPage() {
                     PATIENT VIEW PREVIEW
                   </span>
                   <h3 style={{ fontFamily: "var(--font-instrument-serif)", fontSize: "1.8rem", color: "#fff", margin: "4px 0 0", textShadow: "0 2px 4px rgba(0,0,0,0.5)" }}>
-                    Your Dental Clinic &amp; Implant Center · Pune
+                    Your Dental Clinic &amp; Implant Center
                   </h3>
                 </div>
                 <div style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: "rgba(16,185,129,0.9)", borderRadius: "999px", padding: "4px 12px", boxShadow: "0 2px 8px rgba(0,0,0,0.3)" }}>
@@ -333,14 +330,14 @@ export default function WebsitesForDentistsPage() {
 
             <div style={{ padding: "24px 24px 28px" }}>
               <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.95rem", color: "var(--muted)", margin: "0 0 18px", lineHeight: 1.6 }}>
-                Dr. [Doctor Name], BDS, MDS · 12+ Years Clinical Experience · Specializing in Painless Single-Sitting Root Canals, Dental Implants, and Clear Aligners.
+                Dr. [Doctor Name], DDS / MDS · 12+ Years Clinical Experience · Specializing in Painless Single-Visit Root Canals, Dental Implants, and Clear Aligners.
               </p>
 
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "12px", marginBottom: "18px" }}>
                 <div style={{ background: "var(--bg)", border: "1px solid var(--border)", borderRadius: "10px", padding: "12px 16px", display: "flex", alignItems: "center", gap: "10px" }}>
                   <span style={{ color: "var(--accent)", fontSize: "1.2rem" }}>📍</span>
                   <div>
-                    <div style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.85rem", fontWeight: 600, color: "var(--text)" }}>Kothrud / Baner, Pune</div>
+                    <div style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.85rem", fontWeight: 600, color: "var(--text)" }}>Your City / Neighborhood</div>
                     <div style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.72rem", color: "var(--muted)" }}>1-Tap Google Maps Navigation</div>
                   </div>
                 </div>
@@ -393,7 +390,7 @@ export default function WebsitesForDentistsPage() {
                 lineHeight: 1.6,
               }}
             >
-              Patients searching for a dental clinic in Pune are usually in pain or seeking high-value treatments. Here is what converts them into booked appointments:
+              Patients searching for a nearby dentist are usually in discomfort or researching high-value treatments. Here is what converts them into booked appointments:
             </p>
             <p
               style={{
@@ -486,7 +483,7 @@ export default function WebsitesForDentistsPage() {
                   Doctor Profile &amp; Qualifications
                 </h3>
                 <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", margin: 0, lineHeight: 1.55 }}>
-                  Highlights BDS and MDS credentials, clinical associations, and empathetic consultation philosophy to build instant trust and rapport.
+                  Highlights doctor credentials (DDS, DMD, BDS, MDS), clinical associations, and empathetic consultation philosophy to build instant trust and rapport.
                 </p>
               </div>
             </div>
@@ -638,7 +635,7 @@ export default function WebsitesForDentistsPage() {
                   lineHeight: 1.6,
                 }}
               >
-                A turnkey, end-to-end dental website package tailored for Pune clinics, with every technical detail handled for you.
+                A turnkey, end-to-end dental website package tailored for modern dental clinics, with every technical detail handled for you.
               </p>
             </div>
 
@@ -653,7 +650,7 @@ export default function WebsitesForDentistsPage() {
                 { title: "5–15 Custom Pages", desc: "Structured website with Home, Doctor Profile, individual Treatment pages (RCT, Implants, Braces, Whitening), Clinic Gallery, and Contact." },
                 { title: "Mobile-First Design", desc: "Over 80% of dental patients search on smartphones. Our layouts are designed specifically for phone screens first, looking crisp on all devices." },
                 { title: "Appointment Enquiry Form", desc: "Integrated booking form that sends patient requests with preferred dates and contact details straight to your clinic email or phone." },
-                { title: "Google Maps Embed", desc: "Interactive map integration so local patients in Pune can navigate straight to your clinic entrance with 1-tap driving directions." },
+                { title: "Google Maps Embed", desc: "Interactive map integration so local patients can navigate straight to your clinic entrance with 1-tap driving directions." },
                 { title: "Basic SEO & Schema", desc: "On-page local SEO setup, Dentist / MedicalClinic structured data schema, and meta tags so your clinic gets properly indexed and discovered." },
                 { title: "Full Code Ownership", desc: "You own 100% of your website code, domain name, and clinic assets with zero proprietary lock-in and no recurring builder fees." },
                 { title: "Guaranteed 7-Day Delivery", desc: "Your completed website goes live on your custom domain in 7 days guaranteed once content and clinic details are received." },
@@ -1078,10 +1075,10 @@ export default function WebsitesForDentistsPage() {
             </Link>
             <span style={{ color: "var(--border)" }}>·</span>
             <Link
-              href="/blog/dental-clinic-website-cost-pune"
+              href="/pricing"
               style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 600 }}
             >
-              See what a dental clinic website costs in Pune
+              See dental website packages &amp; transparent pricing
             </Link>
           </p>
         </div>
@@ -1199,8 +1196,8 @@ export default function WebsitesForDentistsPage() {
               <Link href="/pricing" style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                 Pricing &amp; Packages
               </Link>
-              <Link href="/website-development-pune" style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
-                Website Development in Pune
+              <Link href="/industries" style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                All Industries
               </Link>
               <Link href="/websites-for-coaching-classes" style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                 Websites for Coaching Classes
@@ -1208,8 +1205,8 @@ export default function WebsitesForDentistsPage() {
               <Link href="/blog/dental-clinic-website-checklist" style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                 Dental Clinic Website Checklist
               </Link>
-              <Link href="/blog/dental-clinic-website-cost-pune" style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
-                Dental Clinic Website Cost Guide
+              <Link href="/website-maintenance-services" style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                Website Maintenance Plans
               </Link>
               <Link href="/contact" style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 600 }}>
                 Contact Us

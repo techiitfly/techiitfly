@@ -10,14 +10,14 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with techiitfly. Fixed-price website and mobile app development in Pune, India. Direct phone, WhatsApp, and email consultation.",
+    "Get in touch with techiitfly. Fixed-price websites, AI chatbots, and web applications for clients across the US, UK, Europe, and India.",
   alternates: {
     canonical: "/contact",
   },
   openGraph: buildOpenGraph({
     title: "Contact Us | techiitfly",
     description:
-      "Get in touch with techiitfly. Fixed-price website and mobile app development in Pune, India. Direct phone, WhatsApp, and email consultation.",
+      "Get in touch with techiitfly. Fixed-price websites, AI chatbots, and web applications for clients across the US, UK, Europe, and India.",
     path: "/contact",
     image: "/og/contact.png",
     alt: "Contact techiitfly",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   twitter: buildTwitter({
     title: "Contact Us | techiitfly",
     description:
-      "Get in touch with techiitfly. Fixed-price website and mobile app development in Pune, India. Direct phone, WhatsApp, and email consultation.",
+      "Get in touch with techiitfly. Fixed-price websites, AI chatbots, and web applications for clients across the US, UK, Europe, and India.",
     image: "/og/contact.png",
   }),
 };
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 export default function StandaloneContactPage() {
   const addressText = SITE.registeredAddress && SITE.registeredAddress.trim()
     ? `${SITE.registeredAddress.trim()}, Pune, Maharashtra, India`
-    : "Pune, Maharashtra, India";
+    : "Remote Studio · Serving US, UK, Europe & India (HQ: Pune, India)";
 
   return (
     <>
@@ -318,7 +318,7 @@ export default function StandaloneContactPage() {
                   margin: "4px 0 0",
                 }}
               >
-                Pay your custom advance securely with Razorpay to lock your kickoff date.
+                Pay your custom advance online with international cards, wallets, or UPI via Razorpay to lock your kickoff date.
               </p>
             </div>
             <Link

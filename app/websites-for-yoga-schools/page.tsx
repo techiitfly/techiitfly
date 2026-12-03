@@ -140,7 +140,7 @@ const YOGA_WEBSITE_ESSENTIALS = [
   {
     icon: "💳",
     title: "Direct Deposit Payment Links",
-    desc: "Frictionless advance deposit payments via UPI, Razorpay, or international credit card links with zero recurring LMS subscription commissions.",
+    desc: "Frictionless advance deposit payments via Stripe, Apple Pay, international cards, or Razorpay/UPI with zero recurring LMS subscription commissions.",
   },
   {
     icon: "💬",
@@ -191,7 +191,7 @@ const YOGA_FAQS = [
   },
   {
     q: "How do students pay advance booking deposits or retreat fees?",
-    a: "We integrate direct payment links using gateways like Razorpay, Stripe, or direct UPI/bank transfer links. Students can pay registration deposits directly without you having to pay recurring LMS platform cuts.",
+    a: "We integrate direct payment links using gateways like Stripe, international cards, Apple Pay, Razorpay, or direct bank/UPI links. Students can pay registration deposits directly without you having to pay recurring LMS platform cuts.",
   },
   {
     q: "What maintenance is included after the website launches?",
@@ -1248,12 +1248,12 @@ export default function YogaSchoolsPage() {
                   margin: 0,
                 }}
               >
-                Based in Maharashtra or expanding locally? Explore our{" "}
+                Looking for custom design tiers or ongoing care? Explore our{" "}
                 <Link
-                  href="/website-development-pune"
+                  href="/websites"
                   style={{ color: "var(--yoga-sage)", fontWeight: 600, textDecoration: "underline" }}
                 >
-                  website development in Pune
+                  7-day website packages
                 </Link>{" "}
                 services or view{" "}
                 <Link

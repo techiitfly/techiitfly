@@ -11,7 +11,7 @@ export const INDUSTRIES: Industry[] = [
   {
     id: "ecommerce-stores",
     name: "Ecommerce & Online Stores",
-    href: "/ecommerce-website-development-pune",
+    href: "/websites-for-ecommerce",
     description:
       "High-converting online stores with payment gateways, admin inventory dashboards, speed hardening, and advanced SEO.",
     badge: "🛍️ Ecommerce & Stores",

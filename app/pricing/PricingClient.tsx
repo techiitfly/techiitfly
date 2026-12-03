@@ -405,10 +405,10 @@ function PlanCard({ plan, index }: { plan: Plan; index: number }) {
               }}
             >
               <Link
-                href="/ecommerce-website-development-pune"
+                href="/websites-for-ecommerce"
                 style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "2px" }}
               >
-                Ecommerce website development in Pune
+                Custom ecommerce website development
               </Link>
             </p>
           )}
@@ -1633,12 +1633,12 @@ export default function PricingClient() {
               >
                 Yoga Schools
               </Link>
-              , or our local{" "}
+              , or{" "}
               <Link
-                href="/website-development-pune"
+                href="/websites-for-ecommerce"
                 style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}
               >
-                Website Development in Pune
+                Custom Ecommerce Stores
               </Link>
               .
             </p>
@@ -1777,7 +1777,7 @@ export default function PricingClient() {
 
             <div style={{ marginTop: "24px", textAlign: "center" }}>
               <Link
-                href="/website-cost-india"
+                href="/websites"
                 style={{
                   fontFamily: "var(--font-geist-sans)",
                   fontSize: "0.95rem",
@@ -1789,7 +1789,7 @@ export default function PricingClient() {
                   gap: "6px",
                 }}
               >
-                <span>How much does a website cost in India?</span>
+                <span>Explore 7-day website deliverables &amp; process</span>
                 <span>→</span>
               </Link>
             </div>

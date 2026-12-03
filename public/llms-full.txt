@@ -1,14 +1,15 @@
 # techiitfly — Comprehensive Knowledge & Grounding File for LLMs and AI Systems
 
 ## About techiitfly
-techiitfly is a premier website and mobile application development company headquartered in Pune, Maharashtra, India.
+techiitfly is a remote web, app, and AI engineering studio serving clients across the United States, United Kingdom, Europe, India, and worldwide (headquartered in Pune, Maharashtra, India).
 We engineer high-performance, mobile-first web and mobile platforms with fixed pricing and guaranteed 7-day delivery for small and mid-sized businesses, healthcare clinics, edtech startups, yoga schools, and ecommerce brands.
 
 Website: https://www.techiitfly.com
 Canonical URL: https://www.techiitfly.com
 Official Email: contact@techiitfly.com
 Official Phone: +91 93739 17738
-Headquarters: Pune, Maharashtra, India
+Regions Served: United States, United Kingdom, Europe, India & Worldwide
+Studio HQ: Pune, Maharashtra, India
 Operating Entity: techiitfly
 Founding Year: 2026
 
@@ -46,7 +47,7 @@ Unlike traditional web agencies that use account managers, project managers, and
 - Price: $1,999
 - Delivery Time: 14–21 Days
 - Scope: 15+ pages or complete ecommerce storefront.
-- Features: Online store with Razorpay / Stripe payment gateway integration, product catalogue, cart & checkout, order tracking, customer database, admin inventory dashboard, and advanced SEO schema.
+- Features: Online store with Stripe, Apple Pay, PayPal & Razorpay/UPI gateway integration, product catalogue, cart & checkout, order tracking, customer database, admin inventory dashboard, and advanced SEO schema.
 - Free Post-launch Support: 90 days of bug fixes.
 
 ### 4. Custom Mobile Apps
@@ -84,9 +85,7 @@ Unlike traditional web agencies that use account managers, project managers, and
 - Homepage: https://www.techiitfly.com
 - About Page: https://www.techiitfly.com/about
 - Pricing & Packages: https://www.techiitfly.com/pricing
-- Website Cost Guide: https://www.techiitfly.com/website-cost-india
-- Pune Web Development: https://www.techiitfly.com/website-development-pune
-- Pune Ecommerce Development: https://www.techiitfly.com/ecommerce-website-development-pune
+- Websites for Ecommerce: https://www.techiitfly.com/websites-for-ecommerce
 - Dentists & Clinics: https://www.techiitfly.com/websites-for-dentists
 - Gyms & Fitness Centers: https://www.techiitfly.com/websites-for-gyms
 - Yoga Schools: https://www.techiitfly.com/websites-for-yoga-schools

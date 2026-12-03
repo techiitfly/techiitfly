@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/pricing",
     "/website-cost-india",
     "/website-maintenance-services",
+    "/websites-for-ecommerce",
     "/ecommerce-website-development-pune",
     "/about",
     "/industries",

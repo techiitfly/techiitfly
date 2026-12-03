@@ -436,7 +436,7 @@ export default function PayClient() {
               margin: 0,
             }}
           >
-            Direct Razorpay payment page link will be provided in your quote email or WhatsApp chat.
+            Your direct online payment link (cards, wallets &amp; UPI via Razorpay) will be sent in your quote email or WhatsApp chat.
           </p>
         )}
       </div>
@@ -509,7 +509,7 @@ export default function PayClient() {
         }}
       >
         <span style={{ color: "var(--accent)", fontSize: "1rem" }}>🔒</span>
-        <span>Payments are processed securely by Razorpay. Until USD payments are switched on, your card is charged the equivalent amount in Indian rupees (INR) at today's rate. We never see your card, UPI or bank details.</span>
+        <span>Payments are processed securely by Razorpay (international cards, wallets, and UPI). Until native multi-currency settlement is enabled, your card is billed the INR equivalent of the USD quote at checkout. We never see your card, UPI, or bank details.</span>
       </div>
 
       {/* Policy Modals */}

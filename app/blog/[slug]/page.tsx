@@ -943,7 +943,7 @@ export default async function BlogPostPage({
                   margin: 0,
                 }}
               >
-                We build high-performance, mobile-first websites with guaranteed 7-day delivery for dental clinics, schools, and local businesses in Pune.
+                We build high-performance, mobile-first websites with guaranteed 7-day delivery for businesses, clinics, and education brands across the US, UK, Europe, and India.
               </p>
             </div>
           </div>
@@ -960,7 +960,7 @@ export default async function BlogPostPage({
               boxShadow: "0 8px 32px rgba(0,0,0,0.12)",
             }}
           >
-            <span className="section-label">WEBSITE DEVELOPMENT IN PUNE</span>
+            <span className="section-label">7-DAY CUSTOM WEBSITES · GLOBAL STUDIO</span>
             <h3
               style={{
                 fontFamily: "var(--font-instrument-serif)",

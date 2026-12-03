@@ -75,7 +75,7 @@ export default function Footer() {
               marginTop: "10px",
             }}
           >
-            7-day delivery guarantee · Pune, India
+            7-day delivery guarantee · US, UK, Europe &amp; India
           </p>
         </div>
 
@@ -113,10 +113,10 @@ export default function Footer() {
             Pricing &amp; Add-ons
           </Link>
           <Link
-            href="/website-cost-india"
+            href="/websites"
             style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
           >
-            Website Cost in India
+            Custom Websites
           </Link>
           <Link
             href="/website-maintenance-services"
@@ -200,18 +200,6 @@ export default function Footer() {
           >
             Industries
           </span>
-          <Link
-            href="/website-development-pune"
-            style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
-          >
-            Website Development Pune
-          </Link>
-          <Link
-            href="/ecommerce-website-development-pune"
-            style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
-          >
-            Ecommerce Website Development Pune
-          </Link>
           {INDUSTRIES.map((ind) => (
             <Link
               key={ind.href}
@@ -308,7 +296,7 @@ export default function Footer() {
           color: "var(--muted)",
         }}
       >
-        <span>© 2026 techiitfly · Pune, India</span>
+        <span>© 2026 techiitfly · US, UK, Europe &amp; India</span>
         <div style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "16px" }}>
           <Link
             href="/terms"

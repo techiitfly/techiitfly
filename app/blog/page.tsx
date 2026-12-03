@@ -164,7 +164,7 @@ export default function BlogIndexPage() {
           >
             <span>✓ 100% Practical &amp; Jargon-Free</span>
             <span>·</span>
-            <span>✓ Pune Clinic Benchmarks</span>
+            <span>✓ Real Speed &amp; SEO Benchmarks</span>
             <span>·</span>
             <span>✓ Transparent Pricing</span>
           </div>

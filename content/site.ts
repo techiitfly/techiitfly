@@ -57,7 +57,7 @@ export const SITE: SiteConfig = {
   brand: "techiitfly",
   tagline: "Websites that bring you customers. Delivered in 7 days.",
   founder: "Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan",
-  location: "Pune, India",
+  location: "US, UK, Europe & India · Remote Studio",
   email: "contact@techiitfly.com",
   contactEmail: "contact@techiitfly.com",
   instagramUrl: "https://www.instagram.com/techiitfly/",
@@ -75,7 +75,7 @@ export const SITE: SiteConfig = {
   phone: "+91 93739 17738",
   phoneRaw: "+919373917738",
   address: "",
-  replyHours: "We reply within 24 hours, Mon–Sat",
+  replyHours: "We reply within 24 hours · US, UK, Europe & India timezones",
   whatsappUrl:
     "https://wa.me/919373917738?text=Hi%20techiitfly%2C%20I%27d%20like%20to%20discuss%20a%20project.",
   whatsappProjectUrl:
@@ -88,7 +88,7 @@ export const SITE: SiteConfig = {
   googleReviewCount: undefined,
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.techiitfly.com",
   metaDescription:
-    "Websites, AI chatbots and AI-powered platforms for businesses. A Pune development company founded by IIT Bombay & NIT alumni (Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan). Fixed-price websites live in 7 days from $499.",
+    "Websites, AI chatbots and AI-powered platforms for businesses across the US, UK, Europe, and India. Remote engineering studio founded by IIT Bombay & NIT alumni (Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan). Fixed-price websites live in 7 days from $499.",
   showIitClaim: false,
   showAppServices: true,
   showItServices: false,

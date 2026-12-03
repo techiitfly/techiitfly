@@ -5,7 +5,7 @@ export const dynamic = "force-static";
 
 export function GET() {
   const content = `# techiitfly
-> Website and mobile app development company based in Pune, Maharashtra, India. Founded by engineers from IIT Bombay and NIT Durgapur. Fixed-price websites live in 7 days with a delivery guarantee.
+> Remote web, app, and AI engineering studio serving clients across the US, UK, Europe, India & worldwide (HQ: Pune, India). Founded by engineers from IIT Bombay and NIT Durgapur. Fixed-price websites live in 7 days with a delivery guarantee.
 
 ## Co-founders & Engineering Leadership
 - Yashpal Baldaniya — Co-founder, IIT Bombay alumnus
@@ -37,8 +37,7 @@ Website cost guide: ${SITE.siteUrl}/website-cost-india
 - Mathsy (4-Portal EdTech Platform): ${SITE.siteUrl}/work/mathsy
 
 ## Industry Solutions
-- Pune Businesses: ${SITE.siteUrl}/website-development-pune
-- Ecommerce Brands: ${SITE.siteUrl}/ecommerce-website-development-pune
+- Ecommerce Brands: ${SITE.siteUrl}/websites-for-ecommerce
 - Dentists & Clinics: ${SITE.siteUrl}/websites-for-dentists
 - Gyms & Fitness Centers: ${SITE.siteUrl}/websites-for-gyms
 - Yoga Schools & Studios: ${SITE.siteUrl}/websites-for-yoga-schools
@@ -48,11 +47,11 @@ Website cost guide: ${SITE.siteUrl}/website-cost-india
 Q: Who founded techiitfly?
 A: techiitfly was co-founded by Yashpal Baldaniya (IIT Bombay), Rahul Singh Kotiyal (IIT Bombay), and Aditya Chavhan (NIT Durgapur).
 
-Q: Where is techiitfly located?
-A: techiitfly is based in Pune, Maharashtra, India, and serves clients across India and globally.
+Q: Where is techiitfly located, and which regions do you serve?
+A: techiitfly is a remote engineering studio based in Pune, India, serving businesses and schools across the United States, United Kingdom, Europe, India, and worldwide.
 
 Q: How much does a website cost with techiitfly?
-A: Starter websites start at $499, Business websites start at $999, and Ecommerce/Premium websites start at $1,999 (excluding GST).
+A: Starter websites start at $499, Business websites start at $999, and Ecommerce/Premium websites start at $1,999 (fixed USD quotes; applicable regional tax/VAT/GST handled per jurisdiction).
 
 Q: How fast does techiitfly deliver a website?
 A: Starter websites are guaranteed to go live in 7 days. Business websites take 7–10 days, and Ecommerce sites take 14–21 days.
@@ -62,7 +61,8 @@ A: Starter websites are guaranteed to go live in 7 days. Business websites take 
 - Email: ${SITE.contactEmail}
 - Phone: ${SITE.phone}
 - WhatsApp: ${SITE.whatsappUrl}
-- Headquarters: Pune, Maharashtra, India
+- Regions Served: United States, United Kingdom, Europe, India & Worldwide
+- Studio HQ: Pune, Maharashtra, India
 - LinkedIn: https://www.linkedin.com/company/techiitfly
 - Instagram: https://www.instagram.com/techiitfly/
 `;

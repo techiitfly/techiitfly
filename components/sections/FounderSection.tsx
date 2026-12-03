@@ -228,7 +228,7 @@ export default function FounderSection() {
               {SITE.contactEmail}
             </a>
             <span>·</span>
-            <span>Pune, Maharashtra, India</span>
+            <span>US, UK, Europe &amp; India · Remote Studio (HQ: Pune)</span>
           </div>
         </div>
       </div>

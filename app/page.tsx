@@ -21,21 +21,21 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "techiitfly — Website Development in Pune | Live in 7 Days",
+    absolute: "techiitfly — Websites, AI Chatbots & Platforms | US, UK, Europe & India",
   },
   description: SITE.metaDescription,
   alternates: {
     canonical: "/",
   },
   openGraph: buildOpenGraph({
-    title: "techiitfly — Website Development in Pune | Live in 7 Days",
+    title: "techiitfly — Websites, AI Chatbots & Platforms | US, UK, Europe & India",
     description: SITE.metaDescription,
     path: "/",
     image: "/og/home.png",
-    alt: "techiitfly — Website Development in Pune | Live in 7 Days",
+    alt: "techiitfly — Global Web Engineering & AI Studio | Live in 7 Days",
   }),
   twitter: buildTwitter({
-    title: "techiitfly — Website Development in Pune | Live in 7 Days",
+    title: "techiitfly — Websites, AI Chatbots & Platforms | US, UK, Europe & India",
     description: SITE.metaDescription,
     image: "/og/home.png",
   }),

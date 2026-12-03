@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const SITE_URL = "https://www.techiitfly.com";
 export const SITE_NAME = "techiitfly";
-export const SITE_LOCALE = "en_IN";
+export const SITE_LOCALE = "en_US";
 
 export interface BuildOpenGraphParams {
   title: string;

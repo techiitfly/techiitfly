@@ -10,12 +10,12 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: "Websites for Gyms & Fitness Centers | From $499",
   description:
-    "Website development for gyms, fitness clubs and CrossFit boxes in Pune & India. Membership pricing tables, trainer profiles, class schedules and 1-tap WhatsApp free trial bookings. Live in 7 days.",
+    "Website development for gyms, fitness clubs and CrossFit boxes across the US, UK, Europe, and India. Membership pricing tables, trainer profiles, class schedules and 1-tap booking. Live in 7 days.",
   keywords: [
     "websites for gyms",
     "gym website development",
     "fitness center website design",
-    "gym website pune",
+    "fitness studio website design",
     "gym membership website",
     "crossfit box website",
     "website for personal trainers",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: buildOpenGraph({
     title: "Websites for Gyms & Fitness Centers | From $499",
     description:
-      "Website development for gyms, fitness clubs and CrossFit boxes in Pune & India. Membership pricing tables, trainer profiles, class schedules and 1-tap WhatsApp free trial bookings. Live in 7 days.",
+      "Website development for gyms, fitness clubs and CrossFit boxes across the US, UK, Europe, and India. Membership pricing tables, trainer profiles, class schedules and 1-tap booking. Live in 7 days.",
     path: "/websites-for-gyms",
     image: "/og/pricing.png",
     alt: "Websites for Gyms & Fitness Centers | techiitfly",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: buildTwitter({
     title: "Websites for Gyms & Fitness Centers | From $499",
     description:
-      "Website development for gyms, fitness clubs and CrossFit boxes in Pune & India. Membership pricing tables, trainer profiles, class schedules and 1-tap WhatsApp free trial bookings. Live in 7 days.",
+      "Website development for gyms, fitness clubs and CrossFit boxes across the US, UK, Europe, and India. Membership pricing tables, trainer profiles, class schedules and 1-tap booking. Live in 7 days.",
     image: "/og/pricing.png",
   }),
 };
@@ -51,15 +51,15 @@ const GYM_FAQS = [
   },
   {
     q: "Will this website help our gym rank on Google Maps when people search 'gym near me'?",
-    a: "Yes. Every website includes Local Business (ExerciseGym / HealthClub) Schema, exact NAP (Name, Address, Phone) parity with your Google Business Profile, and high Core Web Vitals speed scores (100% on mobile) that Google rewards in local Pune search rankings.",
+    a: "Yes. Every website includes Local Business (ExerciseGym / HealthClub) Schema, exact NAP (Name, Address, Phone) parity with your Google Business Profile, and fast Core Web Vitals speed scores (95–100 on mobile) that Google rewards in local search rankings.",
   },
   {
     q: "Can we display membership fees and personal training rates transparently?",
-    a: "Yes. We create clean, mobile-optimized comparison tables for Monthly, Quarterly, Half-Yearly, and Annual packages, plus Personal Training (PT) tiers, eliminating repetitive DMs asking 'Bhai gym ki fee kitni hai?'.",
+    a: "Yes. We create clean, mobile-optimized comparison tables for Monthly, Quarterly, Half-Yearly, and Annual packages, plus Personal Training (PT) tiers, eliminating repetitive DMs asking for membership rates.",
   },
   {
     q: "Can we collect online membership payments and renewals on the website?",
-    a: "Yes. On our Business and Premium packages, we integrate secure payment gateways (UPI, Google Pay, PhonePe, Debit/Credit Cards, Net Banking via Razorpay or Stripe) so members can pay and renew their subscriptions online with automated receipt generation.",
+    a: "Yes. On our Business and Premium packages, we integrate secure payment gateways (Stripe, Apple Pay, Google Pay, Credit/Debit Cards, and Razorpay/UPI where supported) so members can pay and renew their subscriptions online with automated receipt generation.",
   },
   {
     q: "How fast will our gym website go live, and what do we need to provide?",
@@ -95,7 +95,7 @@ const GYM_FEATURES = [
   },
   {
     icon: "📍",
-    title: "Google Maps & Local Pune SEO",
+    title: "Google Maps & Local Search SEO",
     desc: "Rank higher when local fitness enthusiasts search 'best gym near me' or 'fitness center in [locality]' with localized Schema.org markup.",
   },
   {
@@ -150,8 +150,8 @@ const PACKAGES = [
     badge: "ADVANCED",
     desc: "For gym chains, multi-branch fitness franchises, or clubs requiring online membership renewal and payments.",
     features: [
-      "15+ pages or multi-branch location selector (e.g. Kothrud, Baner, Wakad)",
-      "Online membership payment gateway (UPI, Cards, Net Banking)",
+      "15+ pages or multi-location club & branch selector",
+      "Online membership payment gateway (Stripe, Apple Pay, Cards & UPI)",
       "Automated PDF invoice & renewal receipt generation",
       "Member lead management database & CRM connection",
       "Advanced speed hardening and enterprise security",
@@ -173,23 +173,14 @@ export default function WebsitesForGymsPage() {
       "@type": "ProfessionalService",
       "@id": "https://www.techiitfly.com/#organization",
     },
-    areaServed: [
-      {
-        "@type": "City",
-        name: "Pune",
-      },
-      {
-        "@type": "Country",
-        name: "India",
-      },
-    ],
+    areaServed: ["United States", "United Kingdom", "Europe", "India", "Worldwide"],
     description:
       "Specialized website development for gyms, fitness clubs, CrossFit boxes, and personal trainers with membership pricing tables, class schedules, and WhatsApp booking.",
     offers: {
       "@type": "Offer",
       price: "499",
       priceCurrency: "USD",
-      description: "Starter gym website package live in 7 days starting at $499 (excluding GST).",
+      description: "Starter gym website package live in 7 days starting at $499.",
     },
     url: `${SITE.siteUrl}/websites-for-gyms`,
     dateModified: pageDate.iso,
@@ -432,11 +423,11 @@ export default function WebsitesForGymsPage() {
               {
                 num: "01",
                 title: "High-Intent Google Searches",
-                desc: "When someone types 'gym near me' or 'best CrossFit box in Pune', they are looking to pay today. Instagram algorithms hide your reels unless you pay daily ad spend.",
+                desc: "When someone types 'gym near me' or 'best CrossFit studio nearby', they are looking to join today. Social algorithms bury your posts unless you pay daily ad spend.",
               },
               {
                 num: "02",
-                title: "Ends 50+ 'Bhai Fee Kitni Hai?' DMs",
+                title: "Ends Endless Pricing & Fee DMs",
                 desc: "Prospects hate messaging and waiting 8 hours for gym fee details. Transparent pricing tables pre-qualify members so your front desk only talks to serious buyers.",
               },
               {
@@ -850,8 +841,8 @@ export default function WebsitesForGymsPage() {
                       >
                         {pkg.price}
                       </span>
-                      <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.82rem", color: "var(--muted)" }}>
-                        + GST
+                      <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.78rem", color: "var(--muted)" }}>
+                        fixed quote
                       </span>
                     </div>
 
@@ -951,7 +942,7 @@ export default function WebsitesForGymsPage() {
                 marginTop: "32px",
               }}
             >
-              See all add-ons and maintenance tiers on our <Link href="/pricing" style={{ color: "var(--accent)", textDecoration: "underline" }}>Pricing Page</Link> and read our comprehensive <Link href="/website-cost-india" style={{ color: "var(--accent)", textDecoration: "underline" }}>Website Cost in India</Link> guide.
+              See all add-ons and maintenance tiers on our <Link href="/pricing" style={{ color: "var(--accent)", textDecoration: "underline" }}>Pricing Page</Link>.
             </p>
           </div>
         </section>
@@ -1211,7 +1202,7 @@ export default function WebsitesForGymsPage() {
                 lineHeight: 1.6,
               }}
             >
-              Tell us about your fitness center, training programs, and goals. We reply within 24 hours (Mon–Sat) with a fixed-price proposal.
+              Tell us about your fitness center, training programs, and goals. We reply within 24 hours across US, UK, EU &amp; India timezones with a fixed-price proposal.
             </p>
 
             <div style={{ display: "flex", justifyContent: "center", gap: "14px", flexWrap: "wrap", marginBottom: "24px" }}>
@@ -1282,7 +1273,7 @@ export default function WebsitesForGymsPage() {
                 {SITE.contactEmail}
               </a>
               <span>·</span>
-              <span>Pune, Maharashtra, India</span>
+              <span>US, UK, Europe &amp; India · Remote Studio</span>
             </div>
 
             <div
@@ -1304,12 +1295,12 @@ export default function WebsitesForGymsPage() {
                 Pricing
               </Link>
               <span aria-hidden="true">·</span>
-              <Link href="/website-cost-india" style={{ color: "var(--accent)", textDecoration: "underline" }}>
-                Website cost in India
+              <Link href="/websites" style={{ color: "var(--accent)", textDecoration: "underline" }}>
+                7-day website packages
               </Link>
               <span aria-hidden="true">·</span>
-              <Link href="/website-development-pune" style={{ color: "var(--accent)", textDecoration: "underline" }}>
-                Website development in Pune
+              <Link href="/websites-for-ecommerce" style={{ color: "var(--accent)", textDecoration: "underline" }}>
+                Ecommerce websites
               </Link>
               <span aria-hidden="true">·</span>
               <Link href="/industries" style={{ color: "var(--accent)", textDecoration: "underline" }}>

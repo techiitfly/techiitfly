@@ -154,7 +154,7 @@ export default function Hero() {
         <div className="hero-left-col" style={{ maxWidth: "580px" }}>
           {/* Eyebrow */}
           <p className="section-label" style={{ marginBottom: "16px" }}>
-            techiitfly · Websites, apps &amp; AI · Pune, India
+            techiitfly · Websites, apps &amp; AI · US, UK, Europe &amp; India
           </p>
 
           {/* Main headline */}
@@ -182,7 +182,7 @@ export default function Hero() {
               marginBottom: "28px",
             }}
           >
-            Fast, mobile-friendly websites, AI chatbots and AI-powered platforms for growing businesses, founded by IIT Bombay &amp; NIT alumni (Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan). Fixed-price quotes from $499 and guaranteed 7-day delivery.
+            Fast, mobile-friendly websites, AI chatbots and AI-powered platforms for businesses across the US, UK, Europe, and India—founded by IIT Bombay &amp; NIT alumni (Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan). Fixed-price quotes from $499 and guaranteed 7-day delivery.
           </p>
 
           {/* CTAs */}

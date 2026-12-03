@@ -191,7 +191,7 @@ export default function PuneWebDevPage() {
     ],
     offers: {
       "@type": "Offer",
-      price: "12999",
+      price: "499",
       priceCurrency: "USD",
       description: "Starter website up to 5 pages, live in 7 days, from $499.",
       url: `${SITE.siteUrl}/website-development-pune`,

@@ -135,10 +135,10 @@ export function getLegalText(): {
       paragraphs: [
         `8.1 Unless your quote says otherwise, you pay 50% in advance to book your slot and start work, and 50% on delivery, before Launch or handover.`,
         `8.2 Monthly services (such as maintenance) are billed monthly in advance.`,
-        `8.3 GST is charged where applicable, in addition to the quoted price.`,
+        `8.3 Applicable regional taxes (such as GST, VAT, or sales tax where required) are charged in addition to the quoted price.`,
         `8.4 If a payment is more than 7 days late, we may pause work, support or hosting we manage until it is paid. Delivery dates move by the paused time.`,
         `8.5 Third-party costs (domain, hosting, paid plugins, app store fees, SMS or payment gateway fees) are paid by you, directly or reimbursed to us, unless your quote includes them.`,
-        `8.6 Online payments are processed by our payment partner, Razorpay. We do not see or store your card, UPI or bank details.`,
+        `8.6 Online payments are processed by our payment partner, Razorpay (supporting international cards, wallets, and UPI). We do not see or store your card, UPI or bank details.`,
         `8.7 Before paying online, you must tick the box confirming that you have read and accept these Terms. That confirmation, together with your payment, is your acceptance of these Terms for the Project.`,
       ],
     },

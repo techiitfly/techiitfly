@@ -83,11 +83,11 @@ export const BOT_PERSONAS: Record<BotPersonaId, BotPersona> = {
     userText: "#04160f",
     greetingTitle: "Filling carts & boosting sales! 🛒",
     greetingSub:
-      "Want an online store with UPI/cards, inventory dashboard, and blazing fast speed?",
+      "Want an online store with Stripe, Apple Pay, cards, or UPI, an inventory dashboard, and blazing fast speed?",
     emoteIcons: ["🛍️", "📦", "💳", "✨"],
     quickPrompts: [
       { label: "🛍️ Store Cost", text: "What is the cost of building an ecommerce online store?" },
-      { label: "💳 Payments", text: "Do you integrate UPI, Razorpay, and Stripe payments?" },
+      { label: "💳 Payments", text: "Do you integrate Stripe, Apple Pay, PayPal, and Razorpay/UPI?" },
       { label: "📦 Admin Panel", text: "Will I get an admin dashboard to manage orders and products?" },
       { label: "📞 Free Call", text: "How can I book a free 15-minute consultation?" },
     ],

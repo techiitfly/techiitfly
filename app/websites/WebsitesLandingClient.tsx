@@ -974,7 +974,7 @@ export default function WebsitesLandingClient() {
           }}
         >
           <div>
-            © 2026 techiitfly · Pune, India
+            © 2026 techiitfly · US, UK, Europe &amp; India
           </div>
           <div style={{ display: "flex", gap: "20px", alignItems: "center" }}>
             <Link

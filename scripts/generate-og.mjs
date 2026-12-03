@@ -13,10 +13,10 @@ if (!fs.existsSync(OUTPUT_DIR)) {
 function loadDynamicData() {
   const pricingCode = fs.readFileSync(path.resolve("content/pricing.ts"), "utf8");
   const starterMatch = pricingCode.match(/STARTER_PRICE_FORMATTED\s*=\s*['"]([^'"]+)['"]/);
-  const starterPrice = starterMatch ? starterMatch[1] : "₹12,999";
+  const starterPrice = starterMatch ? starterMatch[1] : "$499";
 
   const appMvpMatch = pricingCode.match(/id:\s*['"]app-mvp['"],[\s\S]*?price:\s*['"]([^'"]+)['"]/);
-  const appMvpPrice = appMvpMatch ? appMvpMatch[1] : "₹99,999";
+  const appMvpPrice = appMvpMatch ? appMvpMatch[1] : "$2,999";
 
   const siteCode = fs.readFileSync(path.resolve("content/site.ts"), "utf8");
   const phoneMatch = siteCode.match(/phone:\s*['"]([^'"]+)['"]/);
@@ -67,9 +67,9 @@ const meetCompass = toBase64("public/screenshots/meet/compass-v2.webp");
 const OG_CONFIGS = [
   {
     filename: "home.png",
-    badge: "Pune Web Studio",
+    badge: "Global Web & AI Studio",
     headline: "Websites that bring you customers. Live in 7 days.",
-    subline: "Fixed-price quotes and a 7-day delivery guarantee.",
+    subline: "Serving US, UK, Europe & India · Fixed prices & 7-day guarantee.",
     desktopImg: yogagarhiDesktop,
     desktopUrl: "techiitfly.com",
     hasMobile: false,
@@ -147,6 +147,15 @@ const OG_CONFIGS = [
     subline: "Turn parent enquiries into admissions with batch timings and fee tables.",
     desktopImg: mathsyDesktop,
     desktopUrl: "techiitfly.com/websites-for-coaching-classes",
+    hasMobile: false,
+  },
+  {
+    filename: "ecommerce.png",
+    badge: "Global Ecommerce",
+    headline: "Custom Online Stores Built to Convert",
+    subline: "Stripe, Apple Pay, PayPal & Razorpay checkout. Live in 14–21 days.",
+    desktopImg: yogagarhiDesktop,
+    desktopUrl: "techiitfly.com/websites-for-ecommerce",
     hasMobile: false,
   },
   {
@@ -362,7 +371,10 @@ function generateHtml(item) {
     margin-left: 12px;
     height: 18px;
     flex: 1;
-    max-width: 210px;
+    max-width: 340px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
     background: #171615;
     border-radius: 6px;
     border: 1px solid rgba(255, 255, 255, 0.06);
@@ -554,7 +566,7 @@ function generateContactSheetHtml(items) {
 <body>
   <div class="header">
     <div class="title">techiitfly — Open Graph & Social Share Preview Contact Sheet</div>
-    <div class="subtitle">14 share images rendered at 1200×630 PNG with dynamic prices & copy</div>
+    <div class="subtitle">${OG_CONFIGS.length} share images rendered at 1200×630 PNG with dynamic prices & copy</div>
   </div>
   <div class="grid">
     ${cardsHtml}
@@ -596,7 +608,7 @@ async function main() {
   console.log(`✓ Generated contact sheet at ${csPath}`);
 
   await browser.close();
-  console.log("\nAll 14 OG images and contact sheet generated successfully!");
+  console.log(`\nAll ${OG_CONFIGS.length} OG images and contact sheet generated successfully!`);
 }
 
 main().catch((err) => {

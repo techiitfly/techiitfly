@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   keywords: [
     "online whiteboard for math teaching",
-    "online class platform for tutors India",
+    "online class platform for tutors worldwide",
     "math teaching whiteboard compass protractor",
     "virtual math classroom software",
     "live teaching tools for educators",
@@ -65,7 +65,7 @@ export default function MathsyMeetPage() {
       {
         "@type": "Offer",
         name: "Solo Tutor",
-        price: "999",
+        price: "15",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
         description: "Mathsy Meet Solo plan — $15/month for up to 30 students",
@@ -73,7 +73,7 @@ export default function MathsyMeetPage() {
       {
         "@type": "Offer",
         name: "Pro Tutor",
-        price: "1999",
+        price: "29",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
         description: "Mathsy Meet Pro plan — $29/month for up to 100 students",

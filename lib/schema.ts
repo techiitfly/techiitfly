@@ -36,7 +36,7 @@ export const ORGANIZATION_SCHEMA = {
   logo: "https://www.techiitfly.com/favicon.svg",
   image: "https://www.techiitfly.com/og/home.png",
   description:
-    "Website development company in Pune. Fixed-price websites live in 7 days, starting at $499.",
+    "Remote web engineering and AI studio serving clients across the US, UK, Europe, and India. Fixed-price websites, AI chatbots, and custom platforms live in 7 days, starting at $499.",
   telephone: "+919373917738",
   email: "contact@techiitfly.com",
   priceRange: "From $499",
@@ -46,7 +46,7 @@ export const ORGANIZATION_SCHEMA = {
     addressRegion: "Maharashtra",
     addressCountry: "IN",
   },
-  areaServed: "India",
+  areaServed: ["United States", "United Kingdom", "Europe", "India", "Worldwide"],
   sameAs: ORGANIZATION_SAME_AS,
   knowsAbout: [
     "Web Development",

@@ -735,7 +735,7 @@ export const MEET_FEATURES: MeetFeature[] = [
   // ─── ON THE ROADMAP ─────────────────────────────────────────────────────────
   {
     id: "teach-from-pdf-ncert",
-    title: "Teach from PDF and NCERT chapters, with notes on each page",
+    title: "Teach from PDF textbooks and curriculum chapters, with notes on each page",
     description: "Import textbook chapters directly into board pages.",
     group: "Maths whiteboard",
     status: "roadmap",
