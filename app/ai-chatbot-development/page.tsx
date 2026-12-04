@@ -17,6 +17,7 @@ export const metadata: Metadata = {
 };
 
 const guides = [
+  ["25 questions to test before buying an AI chatbot", "/blog/questions-to-test-ai-chatbot-before-buying"],
   ["ChatGPT, Custom GPT or a website RAG chatbot?", "/blog/chatgpt-for-customer-service-vs-rag-chatbot"],
   ["Connecting a chatbot to live business data", "/blog/connect-ai-chatbot-to-live-database"],
   ["Multilingual chatbot demo", "/blog/multilingual-ai-chatbot-without-translating"],
