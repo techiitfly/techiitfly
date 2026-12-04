@@ -33,8 +33,8 @@ export default function ServicesSection() {
       ],
       ctaText: "Get a quote",
       ctaHref: getConsultUrl(),
-      secondaryHref: "/pricing",
-      secondaryText: "Compare website packages →",
+      secondaryHref: "/websites-for-ecommerce",
+      secondaryText: "Explore ecommerce development →",
       isExternal: true,
     },
     {

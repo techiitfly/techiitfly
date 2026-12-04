@@ -68,6 +68,6 @@ You should. At techiitfly, the complete code, assets and design files are yours 
 
 ## Get a fixed quote
 
-[Button: Get a fixed quote on WhatsApp]
+[Get a fixed quote](/contact)
 
-Related: [Website cost in India](/website-cost-india) · [Pricing](/pricing) · [Website development in Pune](/website-development-pune)
+Related: [Custom ecommerce website development](/websites-for-ecommerce) · [Pricing](/pricing) · [Website cost in India](/website-cost-india)
