@@ -101,7 +101,7 @@ Because our live database engine sits inside the same retrieval pipeline powerin
 
 Service, e-commerce, and SaaS teams across the US, UK, and Europe connect live database chat and voice to eliminate manual spreadsheet updates:
 
-- **E-commerce & retail stores:** Shoppers ask in English, French, or Spanish whether a SKU or size is in stock right now. Explore our [e-commerce website solutions](/ecommerce-website-development-pune).
+- **E-commerce & retail stores:** Shoppers ask in English, French, or Spanish whether a SKU or size is in stock right now. Explore our [e-commerce website solutions](/websites-for-ecommerce).
 - **Dental clinics & healthcare:** Patients check real open appointment slots or practitioner schedules directly against booking tables. See our [websites for dental clinics](/websites-for-dentists).
 - **Yoga schools & retreats:** Prospective students abroad verify remaining retreat seats, batch dates, and fees live. Explore [websites for yoga schools](/websites-for-yoga-schools).
 - **Coaching institutes & gyms:** Visitors check batch timings, open seats, and plans in seconds—alongside what we build for [coaching websites](/websites-for-coaching-classes) and [gym websites](/websites-for-gyms).
