@@ -70,8 +70,8 @@ export default function ServicesSection() {
     ctaHref: `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
       "Hi techiitfly, I'd like early access to your AI chatbot."
     )}`,
-    secondaryHref: "/blog?category=AI+%26+Chatbots",
-    secondaryText: "Follow the 45-day build →",
+    secondaryHref: "/ai-chatbot-development",
+    secondaryText: "Explore AI chatbot development →",
     isExternal: true,
   });
 

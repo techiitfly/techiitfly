@@ -1,0 +1,75 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
+
+const title = "AI Chatbot Development for Business | TechIITFly";
+const description = "Explore an early-access AI chatbot built around your business documents, website and data. Remote project discussions for US, UK and European businesses.";
+
+export const metadata: Metadata = {
+  title: { absolute: title },
+  description,
+  alternates: { canonical: "/ai-chatbot-development" },
+  openGraph: buildOpenGraph({ title, description, path: "/ai-chatbot-development" }),
+  twitter: buildTwitter({ title, description }),
+};
+
+const guides = [
+  ["ChatGPT, Custom GPT or a website RAG chatbot?", "/blog/chatgpt-for-customer-service-vs-rag-chatbot"],
+  ["Connecting a chatbot to live business data", "/blog/connect-ai-chatbot-to-live-database"],
+  ["Multilingual chatbot demo", "/blog/multilingual-ai-chatbot-without-translating"],
+  ["What happens when a chatbot does not know?", "/blog/ai-hallucination-examples"],
+];
+
+export default function ChatbotDevelopmentPage() {
+  return <>
+    <Header />
+    <main style={{ padding: "150px 24px 80px", maxWidth: "960px", margin: "0 auto", lineHeight: 1.75 }}>
+      <nav aria-label="Breadcrumb"><Link href="/">Home</Link> / AI chatbot development</nav>
+      <p className="section-label" style={{ marginTop: "28px" }}>EARLY ACCESS · REMOTE ENGINEERING STUDIO</p>
+      <h1 style={{ fontSize: "clamp(2.4rem, 6vw, 4rem)", lineHeight: 1.15 }}>AI chatbot development for your business website</h1>
+      <p style={{ fontSize: "1.2rem", color: "var(--muted)" }}>Help customers find answers in your business information. TechIITFly is developing a website chatbot that uses your documents, website and connected data, with text, multilingual and voice workflows being explored in our public build series.</p>
+      <p>We are an India-based team working remotely with businesses worldwide, including the US, UK and Europe. Tell us about your support questions, audience and existing tools so we can assess a suitable pilot.</p>
+      <p><strong>Development status:</strong> This product is in development and early-access discussions are open. The build articles document experiments and demonstrations; features, integrations, deployment dates and support terms must be confirmed for each project.</p>
+      <p><Link href="/contact" className="btn btn-primary">Discuss an early-access pilot →</Link></p>
+
+      <section style={{ marginTop: "56px" }}>
+        <h2>Start with a customer problem</h2>
+        <ul>
+          <li><strong>Customer support:</strong> Help visitors locate published policies, service information and FAQs, with a clear route to your team when an answer is unavailable.</li>
+          <li><strong>Ecommerce enquiries:</strong> Explore product and returns questions alongside your <Link href="/websites-for-ecommerce">ecommerce website</Link>. Live stock requires an agreed integration.</li>
+          <li><strong>International enquiries:</strong> Evaluate multilingual responses against your actual content and customer questions before launch.</li>
+          <li><strong>Business data:</strong> Assess whether document retrieval or a controlled, read-only database integration is appropriate for your use case.</li>
+        </ul>
+      </section>
+      <section style={{ marginTop: "48px" }}>
+        <h2>How we scope a pilot</h2>
+        <ol>
+          <li>Share your website, intended audience and examples of real customer questions. Start with public or anonymised sample data.</li>
+          <li>Agree the supported sources, access boundaries, languages, human contact route and evaluation questions.</li>
+          <li>Test correct answers, missing information and misleading questions before agreeing a release.</li>
+          <li>Confirm delivery, hosting, model usage costs, maintenance and ownership in a written scope.</li>
+        </ol>
+        <p>There is no universal accuracy guarantee. Retrieval can help ground answers, but results still need testing, source review and ongoing monitoring. Compliance requirements and sensitive data handling need a separate project assessment.</p>
+      </section>
+      <section style={{ marginTop: "48px" }}>
+        <h2>See the development work</h2>
+        <p>Use our demonstrations and technical write-ups to evaluate the approach before discussing a project.</p>
+        <ul>{guides.map(([label, href]) => <li key={href}><Link href={href}>{label}</Link></li>)}</ul>
+      </section>
+      <section style={{ marginTop: "48px" }}>
+        <h2>Questions before you start</h2>
+        <h3>How much does a custom chatbot cost?</h3>
+        <p>Chatbot pricing is scoped separately from website packages. Sources, integrations, evaluation, hosting and model usage affect the quote. We confirm one-time and ongoing costs before work begins.</p>
+        <h3>Can you work with a US, UK or European business?</h3>
+        <p>Yes, remotely. We agree communication hours, deliverables and review milestones with your team. We do not claim a local office in those markets.</p>
+        <h3>Can it answer every question automatically?</h3>
+        <p>No. We define supported questions and how unanswered or sensitive enquiries reach a person. A pilot helps establish what is reliable for your particular information.</p>
+        <h3>Can I try the approach?</h3>
+        <p><Link href="/contact">Contact us about a demonstration</Link> using public or anonymised material. Availability and integration support are confirmed during scoping.</p>
+      </section>
+    </main>
+    <Footer />
+  </>;
+}

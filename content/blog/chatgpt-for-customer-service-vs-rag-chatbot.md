@@ -116,3 +116,8 @@ What is the single most repetitive question customers ask your business before b
 If you want a **custom RAG chatbot** synced to your website, PDFs, Google Sheets, or live database—embedded cleanly with fixed-price delivery—explore the [industries we build for](/industries), check our [transparent pricing](/pricing), or [book a free call](/contact) to test one on your own pages.
 
 *Next up on Day 7: writing a chatbot system prompt that defines your brand tone, boundaries, and fallback rules without contradicting itself.*
+
+
+## Explore a chatbot for your business
+
+Our chatbot is in development. Explore [AI chatbot development and early-access pilots](/ai-chatbot-development) for scope, limitations and how we evaluate a project with your business information.

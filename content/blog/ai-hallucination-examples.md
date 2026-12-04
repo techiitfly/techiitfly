@@ -67,3 +67,8 @@ Has a chatbot ever told you something false with a straight face? I'd love to he
 [Button: Ask me on WhatsApp]
 
 *Next, [Day 4: a 60-second live demo of our multilingual AI chatbot](/blog/multilingual-ai-chatbot-without-translating) answering 8 languages without translating the website.*
+
+
+## Explore a chatbot for your business
+
+Our chatbot is in development. Explore [AI chatbot development and early-access pilots](/ai-chatbot-development) for scope, limitations and how we evaluate a project with your business information.

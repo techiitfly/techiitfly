@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     "",
     "/pricing",
+    "/ai-chatbot-development",
     "/website-cost-india",
     "/website-maintenance-services",
     "/websites-for-ecommerce",

@@ -82,3 +82,8 @@ What languages besides English do your international visitors ask in most before
 If you're comparing website automation for your team, you can also explore the [industries we build for](/industries), check our [fixed-price packages](/pricing), or [get in touch](/contact) to test the widget on your own pages.
 
 *Next, [Day 5: connect an AI chat & voice bot to a live database without copying data](/blog/connect-ai-chatbot-to-live-database) — featuring our new 9-accent & language demo live on techiitfly.com.*
+
+
+## Explore a chatbot for your business
+
+Our chatbot is in development. Explore [AI chatbot development and early-access pilots](/ai-chatbot-development) for scope, limitations and how we evaluate a project with your business information.
