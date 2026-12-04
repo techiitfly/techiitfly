@@ -21,21 +21,21 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "techiitfly — Websites, AI Chatbots & Platforms | US, UK, Europe & India",
+    absolute: "AI Chatbots for Business & Website Support | TechIITFly",
   },
   description: SITE.metaDescription,
   alternates: {
     canonical: "/",
   },
   openGraph: buildOpenGraph({
-    title: "techiitfly — Websites, AI Chatbots & Platforms | US, UK, Europe & India",
+    title: "AI Chatbots for Business & Website Support | TechIITFly",
     description: SITE.metaDescription,
     path: "/",
     image: "/og/home.png",
     alt: "techiitfly — Global Web Engineering & AI Studio | Live in 7 Days",
   }),
   twitter: buildTwitter({
-    title: "techiitfly — Websites, AI Chatbots & Platforms | US, UK, Europe & India",
+    title: "AI Chatbots for Business & Website Support | TechIITFly",
     description: SITE.metaDescription,
     image: "/og/home.png",
   }),
@@ -128,13 +128,15 @@ export default function Home() {
         <ClientLogos />
 
         {/* 3. HOW IT WORKS */}
-        <HowItWorks />
+
 
         {/* 4. OUR SERVICES (no prices on home) */}
-        <ServicesSection />
+
 
         {/* 4b. AI CHATBOT, BUILT IN PUBLIC */}
         <AiBuildBand />
+        <ServicesSection />
+        <HowItWorks />
 
         {/* 5. OUR WORK (YogaGarhi, Yogic Path, Mathsy Meet) */}
         <SelectedWork />

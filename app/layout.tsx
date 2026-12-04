@@ -34,11 +34,11 @@ import { ORGANIZATION_SCHEMA } from "@/lib/schema";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.techiitfly.com"),
   title: {
-    default: "techiitfly — Websites, AI Chatbots & Platforms | Live in 7 Days",
+    default: "AI Chatbots for Business | TechIITFly",
     template: "%s | techiitfly",
   },
   description: SITE.metaDescription,
-  keywords: ["website development", "custom web design", "AI chatbots", "business websites", "US UK Europe India web agency", "techiitfly", "7 day website"],
+  keywords: ["AI chatbots for business", "website AI chatbot", "custom chatbot development", "multilingual chatbot", "techiitfly"],
   authors: [
     { name: "Yashpal Baldaniya", url: "https://www.techiitfly.com/about" },
     { name: "Rahul Singh Kotiyal", url: "https://www.techiitfly.com/about" },
@@ -46,14 +46,14 @@ export const metadata: Metadata = {
   ],
   creator: "techiitfly",
   openGraph: buildOpenGraph({
-    title: "techiitfly — Websites, AI Chatbots & Platforms | Live in 7 Days",
+    title: "AI Chatbots for Business | TechIITFly",
     description: SITE.metaDescription,
     path: "/",
     image: "/og/home.png",
     alt: "techiitfly — Global Web Engineering & AI Studio",
   }),
   twitter: buildTwitter({
-    title: "techiitfly — Websites, AI Chatbots & Platforms | Live in 7 Days",
+    title: "AI Chatbots for Business | TechIITFly",
     description: SITE.metaDescription,
     image: "/og/home.png",
   }),

@@ -128,6 +128,9 @@ export default function ServicesSection() {
     isExternal: true,
   });
 
+  const chatbotIndex = services.findIndex((service) => service.id === "ai-chatbots");
+  if (chatbotIndex > 0) services.unshift(...services.splice(chatbotIndex, 1));
+
   return (
     <section
       id="services"

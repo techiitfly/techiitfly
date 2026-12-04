@@ -2,7 +2,7 @@ export const SITE_LAST_UPDATED = "October 2026";
 export const SITE_LAST_UPDATED_ISO = "2026-10-10";
 
 export const PAGE_DATES: Record<string, { display: string; iso: string }> = {
-  "/": { display: "October 2026", iso: "2026-10-10" },
+  "/": { display: "December 2026", iso: "2026-12-05" },
   "/ai-chatbot-development": { display: "December 2026", iso: "2026-12-05" },
   "/pricing": { display: "November 2026", iso: "2026-11-12" },
   "/industries": { display: "October 2026", iso: "2026-10-28" },

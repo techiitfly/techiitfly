@@ -36,7 +36,7 @@ export const ORGANIZATION_SCHEMA = {
   logo: "https://www.techiitfly.com/favicon.svg",
   image: "https://www.techiitfly.com/og/home.png",
   description:
-    "Remote web engineering and AI studio serving clients across the US, UK, Europe, and India. Fixed-price websites, AI chatbots, and custom platforms live in 7 days, starting at $499.",
+    "India-based remote engineering studio developing AI chatbots for business websites and serving clients worldwide. Chatbot pilots are scoped separately from website packages.",
   telephone: "+919373917738",
   email: "contact@techiitfly.com",
   priceRange: "From $499",
@@ -49,6 +49,9 @@ export const ORGANIZATION_SCHEMA = {
   areaServed: ["United States", "United Kingdom", "Europe", "India", "Worldwide"],
   sameAs: ORGANIZATION_SAME_AS,
   knowsAbout: [
+    "AI Chatbots",
+    "Retrieval-Augmented Generation",
+    "Multilingual Website Assistants",
     "Web Development",
     "Web Design",
     "Next.js",

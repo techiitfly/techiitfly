@@ -35,6 +35,15 @@ export default function ChatbotDevelopmentPage() {
       <p><strong>Development status:</strong> This product is in development and early-access discussions are open. The build articles document experiments and demonstrations; features, integrations, deployment dates and support terms must be confirmed for each project.</p>
       <p><Link href="/contact" className={styles.cta}>Discuss an early-access pilot →</Link></p>
 
+      <section id="demo" style={{ marginTop: "56px", scrollMarginTop: "100px" }}>
+        <h2>Watch our multilingual chatbot demonstration</h2>
+        <p>This recorded development demo shows the assistant handling multilingual questions. It is an example of the build, rather than a promise that every language or integration is ready for your project.</p>
+        <video controls preload="none" playsInline aria-label="Recorded multilingual AI chatbot development demonstration" style={{ width: "100%", borderRadius: "12px", background: "#111" }}>
+          <source src="/blog/ai-chatbot-day-4-demo.mp4" type="video/mp4" />
+          Your browser does not support embedded video. <a href="/blog/ai-chatbot-day-4-demo.mp4">Open the demonstration video</a>.
+        </video>
+        <p><Link href="/blog/multilingual-ai-chatbot-without-translating">Read the accompanying demonstration write-up</Link> or <Link href="/contact">request a demo with your own business questions</Link>.</p>
+      </section>
       <section style={{ marginTop: "56px" }}>
         <h2>Start with a customer problem</h2>
         <ul>

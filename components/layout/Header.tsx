@@ -92,6 +92,7 @@ const INDUSTRY_DROPDOWN_ITEMS = [
 ];
 
 const NAV_LINKS: NavItem[] = [
+  { id: "ai-chatbots", label: "AI Chatbots", href: "/ai-chatbot-development" },
   { id: "services", label: "Services", href: "/#services" },
   {
     id: "industries",
@@ -101,10 +102,10 @@ const NAV_LINKS: NavItem[] = [
     children: INDUSTRY_DROPDOWN_ITEMS,
   },
   { id: "work", label: "Work", href: "/#work" },
-  { id: "pricing", label: "Pricing", href: "/pricing" },
+  { id: "pricing", label: "Website pricing", href: "/pricing" },
   { id: "about", label: "About", href: "/about" },
   { id: "blog", label: "Blog", href: "/blog" },
-  { id: "mathsy-meet", label: "Mathsy Meet", href: "/mathsy-meet" },
+
   { id: "contact", label: "Contact", href: "/#contact" },
 ];
 

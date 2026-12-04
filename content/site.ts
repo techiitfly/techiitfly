@@ -88,7 +88,7 @@ export const SITE: SiteConfig = {
   googleReviewCount: undefined,
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.techiitfly.com",
   metaDescription:
-    "Websites, AI chatbots and AI-powered platforms for businesses across the US, UK, Europe, and India. Remote engineering studio founded by IIT Bombay & NIT alumni (Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan). Fixed-price websites live in 7 days from $499.",
+    "AI chatbots for business websites, built around your documents and data. Explore a multilingual demo and early-access pilots with TechIITFly for US, UK and Europe.",
   showIitClaim: false,
   showAppServices: true,
   showItServices: false,

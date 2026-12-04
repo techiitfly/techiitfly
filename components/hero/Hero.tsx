@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { SITE, getConsultUrl } from "@/content/site";
+import { SITE, getWhatsAppUrl } from "@/content/site";
 import { trackEvent } from "@/lib/tracking";
 
 interface HeroSlide {
@@ -154,7 +154,7 @@ export default function Hero() {
         <div className="hero-left-col" style={{ maxWidth: "580px" }}>
           {/* Eyebrow */}
           <p className="section-label" style={{ marginBottom: "16px" }}>
-            techiitfly · Websites, apps &amp; AI · US, UK, Europe &amp; India
+            AI CHATBOTS FOR BUSINESS · US, UK &amp; EUROPE
           </p>
 
           {/* Main headline */}
@@ -169,7 +169,7 @@ export default function Hero() {
               marginBottom: "16px",
             }}
           >
-            Websites that bring you customers. Live in 7 days.
+            AI chatbots built around your business.
           </h1>
 
           {/* Subline */}
@@ -182,7 +182,7 @@ export default function Hero() {
               marginBottom: "28px",
             }}
           >
-            Fast, mobile-friendly websites, AI chatbots and AI-powered platforms for businesses across the US, UK, Europe, and India—founded by IIT Bombay &amp; NIT alumni (Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan). Fixed-price quotes from $499 and guaranteed 7-day delivery.
+            Explore a website assistant that helps customers find answers in your business information. See our multilingual demo and discuss an early-access pilot with our remote engineering team.
           </p>
 
           {/* CTAs */}
@@ -190,10 +190,10 @@ export default function Hero() {
             <div style={{ display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap" }}>
               {/* Primary Filled CTA (consultUrl) */}
               <a
-                href={getConsultUrl()}
+                href={getWhatsAppUrl("Hi TechIITFly, I would like an AI chatbot demo for my business.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackEvent("consult_click", "hero")}
+                onClick={() => trackEvent("consult_click", "hero_chatbot_demo")}
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
@@ -210,13 +210,13 @@ export default function Hero() {
                   transition: "transform 0.15s ease, box-shadow 0.15s ease",
                 }}
               >
-                <span>Book a free 15-min consultation</span>
+                <span>Request a chatbot demo</span>
                 <span>↗</span>
               </a>
 
               {/* Secondary CTA (scrolls to Work) */}
               <a
-                href="#work"
+                href="/ai-chatbot-development#demo"
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
@@ -241,7 +241,7 @@ export default function Hero() {
                   e.currentTarget.style.color = "var(--text)";
                 }}
               >
-                <span>See our work</span>
+                <span>Watch the chatbot demo</span>
                 <span>↓</span>
               </a>
             </div>
@@ -261,11 +261,11 @@ export default function Hero() {
               paddingTop: "6px",
             }}
           >
-            <span>Fixed-price quote in 24 hours</span>
+            <span>Early-access pilots</span>
             <span>·</span>
-            <span>7-day delivery guarantee</span>
+            <span>Scoped to your business</span>
             <span>·</span>
-            <span>You own the code</span>
+            <span>Remote collaboration worldwide</span>
             {SITE.googleRating && SITE.googleReviewCount ? (
               <>
                 <span>·</span>
@@ -289,11 +289,12 @@ export default function Hero() {
             alignItems: "center",
           }}
         >
+          <p style={{ color: "var(--muted)", fontSize: "0.85rem", marginBottom: "12px" }}>Our website portfolio · chatbot demo available separately above</p>
           {/* Animated Slide Selector Row */}
           <div
             className="hero-slide-row"
             role="tablist"
-            aria-label="Portfolio projects showcase"
+            aria-label="Website portfolio projects, separate from our chatbot demos"
             style={{
               display: "inline-flex",
               alignItems: "center",
