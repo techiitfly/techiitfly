@@ -113,4 +113,4 @@ Which database does your team rely on for live pricing, inventory, or bookings r
 
 If you want a **multilingual AI chat and voice assistant** reading directly from your PostgreSQL, MySQL, SQL Server, or MongoDB schema with fixed-price delivery, explore the [industries we build for](/industries), review our [transparent pricing](/pricing), or [book a free call](/contact) to test it on a sample table.
 
-*Next up on Day 6: caching schema summaries, cutting voice latency, and sharing real client query benchmarks.*
+*Next, [Day 6: why ChatGPT and OpenAI Custom GPTs fail for website customer support (and what a RAG chatbot does instead)](/blog/chatgpt-for-customer-service-vs-rag-chatbot).*
