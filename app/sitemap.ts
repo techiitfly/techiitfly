@@ -41,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority:
       route === ""
         ? 1.0
-        : route.startsWith("/website") || route === "/pricing" || route === "/blog" || route === "/industries"
+        : route === "/ai-chatbot-development" || route.startsWith("/website") || route === "/pricing" || route === "/blog" || route === "/industries"
         ? 0.8
         : 0.6,
   }));
