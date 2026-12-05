@@ -113,10 +113,10 @@ export default function Footer() {
             Pricing &amp; Add-ons
           </Link>
           <Link
-            href="/websites"
+            href="/website-development"
             style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
           >
-            Custom Websites
+            Custom Website Development
           </Link>
           <Link
             href="/website-maintenance-services"
