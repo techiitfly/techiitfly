@@ -72,7 +72,7 @@ For a more detailed version of this plan, see [how to add an AI chatbot to a bus
 
 ## Off-the-shelf tool or custom chatbot?
 
-A hosted chatbot tool is often the quickest start for simple FAQ answers on a small site. A custom chatbot makes more sense when you need a specific integration, more control over what it says, multiple languages, or ownership of the setup. If you are unsure about the technical difference, read [ChatGPT for customer service vs a RAG chatbot](/blog/chatgpt-for-customer-service-vs-rag-chatbot).
+A hosted chatbot tool is often the quickest start for simple FAQ answers on a small site. A custom chatbot makes more sense when you need a specific integration, more control over what it says, multiple languages, or ownership of the setup. We compare both options in detail in [custom AI chatbot vs off-the-shelf chatbot tool](/blog/custom-ai-chatbot-vs-off-the-shelf). If you are unsure about the technical difference, read [ChatGPT for customer service vs a RAG chatbot](/blog/chatgpt-for-customer-service-vs-rag-chatbot).
 
 ## What it costs
 

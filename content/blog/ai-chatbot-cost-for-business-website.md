@@ -105,7 +105,7 @@ Also ask who owns the code, the prompts and the knowledge base if you change pro
 
 ## Hosted tool or custom build?
 
-A hosted chatbot tool is often the fastest start for simple FAQ answers. A custom build makes sense when you need specific integrations, tighter control over answers, or ownership of the setup. Our comparison of [ChatGPT for customer service vs a RAG chatbot](/blog/chatgpt-for-customer-service-vs-rag-chatbot) explains the technical difference.
+A hosted chatbot tool is often the fastest start for simple FAQ answers. A custom build makes sense when you need specific integrations, tighter control over answers, or ownership of the setup. For a full comparison, read [custom AI chatbot vs off-the-shelf chatbot tool](/blog/custom-ai-chatbot-vs-off-the-shelf). Our comparison of [ChatGPT for customer service vs a RAG chatbot](/blog/chatgpt-for-customer-service-vs-rag-chatbot) explains the technical difference.
 
 ## Hidden costs to ask about
 
