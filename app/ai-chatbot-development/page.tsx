@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 
 const guides = [
   ["How to add an AI chatbot to your business website", "/blog/add-ai-chatbot-to-business-website"],
+  ["What an AI chatbot costs for a business website", "/blog/ai-chatbot-cost-for-business-website"],
   ["25 questions to test before buying an AI chatbot", "/blog/questions-to-test-ai-chatbot-before-buying"],
   ["ChatGPT, Custom GPT or a website RAG chatbot?", "/blog/chatgpt-for-customer-service-vs-rag-chatbot"],
   ["Connecting a chatbot to live business data", "/blog/connect-ai-chatbot-to-live-database"],
@@ -74,7 +75,7 @@ export default function ChatbotDevelopmentPage() {
       <section style={{ marginTop: "48px" }}>
         <h2>Questions before you start</h2>
         <h3>How much does a custom chatbot cost?</h3>
-        <p>Chatbot pricing is scoped separately from website packages. Sources, integrations, evaluation, hosting and model usage affect the quote. We confirm one-time and ongoing costs before work begins.</p>
+        <p>Chatbot pricing is scoped separately from website packages. Sources, integrations, evaluation, hosting and model usage affect the quote. We confirm one-time and ongoing costs before work begins. See <Link href="/blog/ai-chatbot-cost-for-business-website">what drives AI chatbot cost</Link>.</p>
         <h3>Can you work with a US, UK or European business?</h3>
         <p>Yes, remotely. We agree communication hours, deliverables and review milestones with your team. We do not claim a local office in those markets.</p>
         <h3>Can it answer every question automatically?</h3>
