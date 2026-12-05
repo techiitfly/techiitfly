@@ -43,7 +43,7 @@ Scope is the biggest cost driver. Compare these three examples:
 | Qualify leads and book calls | The above plus forms, calendar or CRM connection | Medium |
 | Answer from live business data | The above plus a secure, read-only data integration and stricter testing | Higher |
 
-Start with one repeated customer question that costs your team time. Our guide to [adding an AI chatbot to a business website](/blog/add-ai-chatbot-to-business-website) shows how to pick that first job.
+Start with one repeated customer question that costs your team time. For small businesses, our guide to an [AI chatbot for a small business website](/blog/ai-chatbot-for-small-business-website) lists good first jobs by industry. Our guide to [adding an AI chatbot to a business website](/blog/add-ai-chatbot-to-business-website) shows how to pick that first job.
 
 ## 2. Content and data preparation
 

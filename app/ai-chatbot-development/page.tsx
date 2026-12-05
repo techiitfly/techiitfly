@@ -19,6 +19,7 @@ export const metadata: Metadata = {
 const guides = [
   ["How to add an AI chatbot to your business website", "/blog/add-ai-chatbot-to-business-website"],
   ["What an AI chatbot costs for a business website", "/blog/ai-chatbot-cost-for-business-website"],
+  ["AI chatbots for small business websites", "/blog/ai-chatbot-for-small-business-website"],
   ["25 questions to test before buying an AI chatbot", "/blog/questions-to-test-ai-chatbot-before-buying"],
   ["ChatGPT, Custom GPT or a website RAG chatbot?", "/blog/chatgpt-for-customer-service-vs-rag-chatbot"],
   ["Connecting a chatbot to live business data", "/blog/connect-ai-chatbot-to-live-database"],
@@ -26,9 +27,32 @@ const guides = [
   ["What happens when a chatbot does not know?", "/blog/ai-hallucination-examples"],
 ];
 
+
+type Faq = { q: string; a: string; link?: { href: string; text: string } };
+const faqs: Faq[] = [
+  { q: "How much does an AI chatbot for a business website cost?", a: "Chatbot pricing is scoped separately from website packages. Sources, integrations, evaluation, hosting and model usage affect the quote. We confirm one-time and ongoing costs before work begins. See", link: { href: "/blog/ai-chatbot-cost-for-business-website", text: "what drives AI chatbot cost" } },
+  { q: "Is an AI chatbot worth it for a small business website?", a: "It can be, when visitors repeatedly ask the same questions that are already answered in your pages or documents. Start with one job, such as opening hours, services or booking questions, and measure it in a pilot. Read our guide to", link: { href: "/blog/ai-chatbot-for-small-business-website", text: "AI chatbots for small business websites" } },
+  { q: "What can a website chatbot answer?", a: "Questions covered by the information you approve: services, policies, FAQs and documents. Live data such as stock or order status needs an agreed, read-only integration. Questions outside that scope should be passed to your team." },
+  { q: "Will a chatbot replace my support team?", a: "No. A chatbot handles repeated, well-documented questions and hands everything else to a person. The goal is fewer repetitive enquiries, not removing human contact." },
+  { q: "Can you work with a US, UK or European business?", a: "Yes, remotely. We agree communication hours, deliverables and review milestones with your team. We do not claim a local office in those markets." },
+  { q: "Can it answer every question automatically?", a: "No. We define supported questions and how unanswered or sensitive enquiries reach a person. A pilot helps establish what is reliable for your particular information." },
+  { q: "Can I try the approach?", a: "Yes. Availability and integration support are confirmed during scoping.", link: { href: "/contact", text: "Contact us about a demonstration using public or anonymised material" } },
+];
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.link ? `${f.a} ${f.link.text}.` : f.a },
+  })),
+};
+
 export default function ChatbotDevelopmentPage() {
   return <>
     <Header />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
     <main className={styles.content} style={{ padding: "150px 24px 80px", maxWidth: "960px", margin: "0 auto", lineHeight: 1.75 }}>
       <nav aria-label="Breadcrumb"><Link href="/">Home</Link> / AI chatbot development</nav>
       <p className="section-label" style={{ marginTop: "28px" }}>EARLY ACCESS · REMOTE ENGINEERING STUDIO</p>
@@ -74,14 +98,12 @@ export default function ChatbotDevelopmentPage() {
       </section>
       <section style={{ marginTop: "48px" }}>
         <h2>Questions before you start</h2>
-        <h3>How much does a custom chatbot cost?</h3>
-        <p>Chatbot pricing is scoped separately from website packages. Sources, integrations, evaluation, hosting and model usage affect the quote. We confirm one-time and ongoing costs before work begins. See <Link href="/blog/ai-chatbot-cost-for-business-website">what drives AI chatbot cost</Link>.</p>
-        <h3>Can you work with a US, UK or European business?</h3>
-        <p>Yes, remotely. We agree communication hours, deliverables and review milestones with your team. We do not claim a local office in those markets.</p>
-        <h3>Can it answer every question automatically?</h3>
-        <p>No. We define supported questions and how unanswered or sensitive enquiries reach a person. A pilot helps establish what is reliable for your particular information.</p>
-        <h3>Can I try the approach?</h3>
-        <p><Link href="/contact">Contact us about a demonstration</Link> using public or anonymised material. Availability and integration support are confirmed during scoping.</p>
+        {faqs.map((f) => (
+          <div key={f.q}>
+            <h3>{f.q}</h3>
+            <p>{f.a}{f.link && <> <Link href={f.link.href}>{f.link.text}</Link>.</>}</p>
+          </div>
+        ))}
       </section>
     </main>
     <Footer />

@@ -1073,6 +1073,13 @@ export default function PuneWebDevPage() {
               >
                 Website maintenance services
               </Link>
+              <span aria-hidden="true">·</span>
+              <Link
+                href="/ai-chatbot-development"
+                style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 600 }}
+              >
+                AI chatbot for your website
+              </Link>
             </div>
           </div>
         </section>

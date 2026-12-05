@@ -1640,6 +1640,13 @@ export default function PricingClient() {
               >
                 Custom Ecommerce Stores
               </Link>
+              . Want visitors to get instant answers? Add a{" "}
+              <Link
+                href="/ai-chatbot-development"
+                style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 600 }}
+              >
+                custom AI chatbot to your business website
+              </Link>
               .
             </p>
           </div>
