@@ -5,8 +5,8 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
-const title = "Custom AI Chatbot Development for Websites | TechIITFly";
-const description = "Explore a custom AI chatbot for your business website, grounded in approved content, multilingual support and scoped live-data integrations. Early-access pilots for US, UK and Europe.";
+const title = "AI Chatbot for a Business Website | TechIITFly";
+const description = "Need an AI chatbot for your business website? Explore an early-access custom pilot for customer support, multilingual questions and scoped business-data integrations.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -30,8 +30,8 @@ export default function ChatbotDevelopmentPage() {
     <main className={styles.content} style={{ padding: "150px 24px 80px", maxWidth: "960px", margin: "0 auto", lineHeight: 1.75 }}>
       <nav aria-label="Breadcrumb"><Link href="/">Home</Link> / AI chatbot development</nav>
       <p className="section-label" style={{ marginTop: "28px" }}>EARLY ACCESS · REMOTE ENGINEERING STUDIO</p>
-      <h1 style={{ fontSize: "clamp(2.4rem, 6vw, 4rem)", lineHeight: 1.15 }}>Custom AI chatbot development for business websites</h1>
-      <p style={{ fontSize: "1.2rem", color: "var(--muted)" }}>Help customers find answers in your business information. TechIITFly is developing a website chatbot that uses your documents, website and connected data, with text, multilingual and voice workflows being explored in our public build series.</p>
+      <h1 style={{ fontSize: "clamp(2.4rem, 6vw, 4rem)", lineHeight: 1.15 }}>A custom AI chatbot for your business website</h1>
+      <p style={{ fontSize: "1.2rem", color: "var(--muted)" }}>Give website visitors a clearer way to find answers in your approved business information. TechIITFly is developing custom website chatbot workflows for customer support, with multilingual responses and scoped data connections evaluated for each pilot.</p>
       <p>We are an India-based team working remotely with businesses worldwide, including the US, UK and Europe. Tell us about your support questions, audience and existing tools so we can assess a suitable pilot.</p>
       <p><strong>Development status:</strong> This product is in development and early-access discussions are open. The build articles document experiments and demonstrations; features, integrations, deployment dates and support terms must be confirmed for each project.</p>
       <p><Link href="/contact" className={styles.cta}>Discuss an early-access pilot →</Link></p>
