@@ -485,6 +485,19 @@ export const IT_PLANS: Plan[] = [
 
 export const ADDONS: AddonItem[] = PRICING_CONFIG.addons;
 
+/** Numeric add-on prices used by the website cost calculator. Keep in sync with PRICING_CONFIG.addons. */
+export const ADDON_PRICES = {
+  extraPage: 49,
+  logo: 79,
+  domainHosting: 99,
+  emailPerMailboxYear: 25,
+  maintenancePerMonth: 49,
+  expressMultiplier: 0.3,
+  contentStandardPage: 20,
+  contentHomePage: 49,
+  aiSearchSetup: 249,
+} as const;
+
 // ─── SEO & AI Search (AEO) Plans ──────────────────────────────────────────────
 export interface SeoOneTimePlan {
   id: string;

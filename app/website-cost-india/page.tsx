@@ -1299,6 +1299,13 @@ export default function WebsiteCostIndiaPage() {
               </Link>
               <span aria-hidden="true">·</span>
               <Link
+                href="/website-cost-calculator"
+                style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}
+              >
+                Website cost calculator
+              </Link>
+              <span aria-hidden="true">·</span>
+              <Link
                 href="/website-development-pune"
                 style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}
               >

@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/pricing",
     "/ai-chatbot-development",
     "/website-development",
+    "/website-cost-calculator",
     "/website-cost-india",
     "/website-maintenance-services",
     "/websites-for-ecommerce",

@@ -1647,6 +1647,13 @@ export default function PricingClient() {
               >
                 custom AI chatbot to your business website
               </Link>
+              . Not sure which package fits? Try our{" "}
+              <Link
+                href="/website-cost-calculator"
+                style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 600 }}
+              >
+                website cost calculator
+              </Link>
               .
             </p>
           </div>

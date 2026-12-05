@@ -119,6 +119,12 @@ export default function Footer() {
             Custom Website Development
           </Link>
           <Link
+            href="/website-cost-calculator"
+            style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
+          >
+            Website Cost Calculator
+          </Link>
+          <Link
             href="/website-maintenance-services"
             style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
           >

@@ -76,6 +76,7 @@ const industries: [string, string][] = [
 ];
 
 const guides: [string, string][] = [
+  ["Website cost calculator: estimate your price", "/website-cost-calculator"],
   ["How much does a small business website cost?", "/blog/small-business-website-cost"],
   ["Next.js vs WordPress for a small business website", "/blog/nextjs-vs-wordpress-small-business-website"],
   ["Questions to ask before hiring a website developer", "/blog/questions-to-ask-before-hiring-a-website-developer"],
