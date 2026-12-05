@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -192,6 +193,7 @@ export default function AboutPage() {
         "@id": "https://www.techiitfly.com/about#aditya-chavhan",
         name: "Aditya Chavhan",
         jobTitle: "Co-founder",
+        image: "https://www.techiitfly.com/images/founders/aditya-chavhan.webp",
         worksFor: {
           "@id": "https://www.techiitfly.com/#organization",
         },
@@ -414,6 +416,7 @@ export default function AboutPage() {
                       borderRadius: "50%",
                       background: "linear-gradient(135deg, rgba(245, 158, 11, 0.16) 0%, rgba(245, 158, 11, 0.04) 100%)",
                       border: "2px solid var(--accent)",
+                      overflow: "hidden",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
@@ -427,7 +430,17 @@ export default function AboutPage() {
                     }}
                     aria-label={`Avatar for ${founder.name}`}
                   >
-                    {founder.initials}
+                    {founder.name === "Aditya Chavhan" ? (
+                      <Image
+                        src="/images/founders/aditya-chavhan.webp"
+                        alt="Aditya Chavhan, co-founder of TechIITFly"
+                        width={84}
+                        height={84}
+                        style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                      />
+                    ) : (
+                      founder.initials
+                    )}
                   </div>
 
                   <h3

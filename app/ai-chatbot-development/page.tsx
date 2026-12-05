@@ -5,8 +5,8 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
-const title = "AI Chatbot Development for Business | TechIITFly";
-const description = "Explore an early-access AI chatbot built around your business documents, website and data. Remote project discussions for US, UK and European businesses.";
+const title = "Custom AI Chatbot Development for Websites | TechIITFly";
+const description = "Explore a custom AI chatbot for your business website, grounded in approved content, multilingual support and scoped live-data integrations. Early-access pilots for US, UK and Europe.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -30,7 +30,7 @@ export default function ChatbotDevelopmentPage() {
     <main className={styles.content} style={{ padding: "150px 24px 80px", maxWidth: "960px", margin: "0 auto", lineHeight: 1.75 }}>
       <nav aria-label="Breadcrumb"><Link href="/">Home</Link> / AI chatbot development</nav>
       <p className="section-label" style={{ marginTop: "28px" }}>EARLY ACCESS · REMOTE ENGINEERING STUDIO</p>
-      <h1 style={{ fontSize: "clamp(2.4rem, 6vw, 4rem)", lineHeight: 1.15 }}>AI chatbot development for your business website</h1>
+      <h1 style={{ fontSize: "clamp(2.4rem, 6vw, 4rem)", lineHeight: 1.15 }}>Custom AI chatbot development for business websites</h1>
       <p style={{ fontSize: "1.2rem", color: "var(--muted)" }}>Help customers find answers in your business information. TechIITFly is developing a website chatbot that uses your documents, website and connected data, with text, multilingual and voice workflows being explored in our public build series.</p>
       <p>We are an India-based team working remotely with businesses worldwide, including the US, UK and Europe. Tell us about your support questions, audience and existing tools so we can assess a suitable pilot.</p>
       <p><strong>Development status:</strong> This product is in development and early-access discussions are open. The build articles document experiments and demonstrations; features, integrations, deployment dates and support terms must be confirmed for each project.</p>
@@ -43,13 +43,14 @@ export default function ChatbotDevelopmentPage() {
           <source src="/blog/ai-chatbot-day-4-demo.mp4" type="video/mp4" />
           Your browser does not support embedded video. <a href="/blog/ai-chatbot-day-4-demo.mp4">Open the demonstration video</a>.
         </video>
-        <p><Link href="/blog/multilingual-ai-chatbot-without-translating">Read the accompanying demonstration write-up</Link> or <Link href="/contact">request a demo with your own business questions</Link>.</p>
+        <p>The video demonstrates a development build; it is not a client case study or a full accuracy benchmark. For a repeatable evaluation, use our <Link href="/blog/questions-to-test-ai-chatbot-before-buying">25-question AI chatbot checklist</Link>. You can also <Link href="/blog/multilingual-ai-chatbot-without-translating">read how the multilingual demo works</Link> or <Link href="/contact">request a demo with your own business questions</Link>.</p>
       </section>
       <section style={{ marginTop: "56px" }}>
-        <h2>Start with a customer problem</h2>
+        <h2>Use a custom AI chatbot for business website support</h2>
+        <p>A website chatbot for customer support can help visitors find answers in approved service pages, policies and documents. A pilot should test what happens when information is missing or a person needs to take over. Our <Link href="/blog/questions-to-test-ai-chatbot-before-buying">buyer checklist</Link> helps teams prepare those checks.</p>
         <ul>
           <li><strong>Customer support:</strong> Help visitors locate published policies, service information and FAQs, with a clear route to your team when an answer is unavailable.</li>
-          <li><strong>Ecommerce enquiries:</strong> Explore product and returns questions alongside your <Link href="/websites-for-ecommerce">ecommerce website</Link>. Live stock requires an agreed integration.</li>
+          <li><strong>Ecommerce enquiries:</strong> A website chatbot for ecommerce can answer product and returns questions using approved content. Live stock requires an agreed integration. Explore our <Link href="/websites-for-ecommerce">ecommerce website</Link> work.</li>
           <li><strong>International enquiries:</strong> Evaluate multilingual responses against your actual content and customer questions before launch.</li>
           <li><strong>Business data:</strong> Assess whether document retrieval or a controlled, read-only database integration is appropriate for your use case.</li>
         </ul>

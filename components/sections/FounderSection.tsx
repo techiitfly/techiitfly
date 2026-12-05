@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { SITE } from "@/content/site";
 import { trackEvent } from "@/lib/tracking";
@@ -100,6 +101,7 @@ export default function FounderSection() {
                   borderRadius: "50%",
                   background: `radial-gradient(circle, ${founder.accent}22 0%, ${founder.accent}08 70%)`,
                   border: `2px solid ${founder.accent}55`,
+                  overflow: "hidden",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
@@ -111,7 +113,17 @@ export default function FounderSection() {
                   marginBottom: "20px",
                 }}
               >
-                {founder.initials}
+                {founder.name === "Aditya Chavhan" ? (
+                  <Image
+                    src="/images/founders/aditya-chavhan.webp"
+                    alt="Aditya Chavhan, co-founder of TechIITFly"
+                    width={80}
+                    height={80}
+                    style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                  />
+                ) : (
+                  founder.initials
+                )}
               </div>
 
               <h3
