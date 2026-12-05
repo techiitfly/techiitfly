@@ -1,10 +1,23 @@
 ---
 title: "Yoga School Website Checklist: 15 Must-Haves (2026)"
+metaTitle: "Yoga School Website Checklist: 15 Must-Haves for 2026"
 description: "A practical checklist for yoga schools, teacher trainings and retreats: what your website needs to build trust, show dates and prices, and get bookings."
 date: "2026-11-11"
-updated: "2026-11-11"
+updated: "2026-12-05"
+displayUpdated: "December 2026"
 slug: "yoga-school-website-checklist"
 category: "Yoga & Wellness"
+faqs:
+  - q: "How many pages does a yoga school website need?"
+    a: "A homepage, one page for each course or retreat, a teachers page, an accommodation and travel page, a FAQ, a contact or apply page and your policies. For many schools this is around 8 to 15 pages."
+  - q: "Do I need online payment on my website?"
+    a: "Not always at the start. Many schools begin with an enquiry form and a deposit link, then add full online booking when they are ready."
+  - q: "Should I list my prices on the website?"
+    a: "In most cases, yes. Clear prices build trust and reduce unsuitable enquiries."
+  - q: "Can a website help students from other countries find my school?"
+    a: "Yes. A clear, fast site with a page for each course helps people find you through search, and gives your social media followers a place to check details and enquire."
+  - q: "Will you build the site, or do I have to do it myself?"
+    a: "We build it for you. You share your content and photos, and we handle the design, setup and launch."
 ---
 
 A student who is planning a 200-hour teacher training or a week-long retreat is making a big decision. They are choosing where to travel, how much to spend and who to trust. Before they message you, they will almost always open your website. If it answers their questions clearly, they enquire. If it leaves them guessing, they open the next school's website.

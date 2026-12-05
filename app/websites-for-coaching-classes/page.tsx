@@ -12,9 +12,11 @@ import { getPageDate } from "@/content/dates";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
-  title: "Websites for Coaching Classes & Tutors",
+  title: {
+    absolute: "Coaching Class Website Design for Tutors | From $499",
+  },
   description:
-    "Websites for coaching institutes and tutors. Turn parent enquiries into admissions with batch timings, fee tables and WhatsApp booking. Live in 7 days.",
+    "Websites for coaching classes, institutes and tutors, from $499. Show batch timings, fees and results, and get parent enquiries on WhatsApp. Live in 7 days.",
   alternates: {
     canonical: "/websites-for-coaching-classes",
   },

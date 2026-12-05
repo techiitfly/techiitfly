@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     absolute: "Web Design & Development Company in Pune | From $499",
   },
   description:
-    "Web design and development company in Pune. Fixed-price websites live in 7 days, from $499. Free 15-minute consultation. Get a quote today.",
+    "Website development company in Pune. Fixed-price websites from $499, live in 7 days, with work for yoga schools and education platforms. Free 15-min call.",
   keywords: [
     "web design company in Pune",
     "website designer in Pune",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: buildOpenGraph({
     title: "Web Design & Development Company in Pune | From $499",
     description:
-      "Web design and development company in Pune. Fixed-price websites live in 7 days, from $499. Free 15-minute consultation. Get a quote today.",
+      "Website development company in Pune. Fixed-price websites from $499, live in 7 days, with work for yoga schools and education platforms. Free 15-min call.",
     path: "/website-development-pune",
     image: "/og/industry-pune.png",
     alt: "Web Design & Development Company in Pune | TechIITFly",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: buildTwitter({
     title: "Web Design & Development Company in Pune | From $499",
     description:
-      "Web design and development company in Pune. Fixed-price websites live in 7 days, from $499. Free 15-minute consultation. Get a quote today.",
+      "Website development company in Pune. Fixed-price websites from $499, live in 7 days, with work for yoga schools and education platforms. Free 15-min call.",
     image: "/og/industry-pune.png",
   }),
 };
@@ -174,7 +174,7 @@ export default function PuneWebDevPage() {
     name: "Web Design & Development",
     serviceType: "Web Design and Development",
     description:
-      "Web design and development company in Pune. Fixed-price websites live in 7 days, from $499. Free 15-minute consultation. Get a quote today.",
+      "Website development company in Pune. Fixed-price websites from $499, live in 7 days, with work for yoga schools and education platforms. Free 15-min call.",
     provider: {
       "@type": "ProfessionalService",
       "@id": "https://www.techiitfly.com/#organization",

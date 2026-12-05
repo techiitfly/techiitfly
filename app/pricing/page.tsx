@@ -8,9 +8,11 @@ import { getPageDate } from "@/content/dates";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
-  title: "Fixed-Price Websites & Mobile Apps | Pricing",
+  title: {
+    absolute: "Website Pricing: Fixed Packages From $499 | TechIITFly",
+  },
   description:
-    "Websites & mobile apps. Delivered on time, at fixed prices. Websites from $499 and mobile apps from $2,999. Free 15-minute consultation.",
+    "Fixed website packages: Starter from $499, Business from $999, Premium from $1,999. Mobile apps from $2,999. See what each plan includes, with no hidden costs.",
   alternates: {
     canonical: "/pricing",
   },

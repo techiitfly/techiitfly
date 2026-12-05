@@ -11,9 +11,11 @@ import YogaFixedZenBackdrop from "@/components/yoga/YogaFixedZenBackdrop";
 import styles from "./yoga.module.css";
 
 export const metadata: Metadata = {
-  title: "Websites for Yoga Schools & Retreats",
+  title: {
+    absolute: "Yoga School Website Design for TTCs & Retreats | From $499",
+  },
   description:
-    "Websites for yoga schools, TTC academies and retreats. Live in 7 days with clear course schedules, teacher bios and direct WhatsApp enquiry buttons.",
+    "Websites for yoga schools, teacher trainings and retreats, from $499. Course dates, prices, teacher bios and WhatsApp enquiries for international students.",
   alternates: {
     canonical: "/websites-for-yoga-schools",
   },
