@@ -12,31 +12,31 @@ const pageDate = getPageDate("/websites-for-ecommerce");
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Custom Ecommerce Website Development | US, UK, Europe & India — techiitfly",
+    absolute: "Custom Ecommerce Website Development — TechIITFly",
   },
   description:
-    "High-converting custom online stores for brands across the US, UK, Europe, and India. Stripe, Apple Pay, PayPal & Razorpay checkout, admin inventory dashboard, and 100% code ownership from $1,999.",
+    "Custom online stores for the US, UK, Europe and India. Stripe, PayPal and Razorpay checkout, an inventory dashboard and full code ownership, from $1,999.",
   keywords: [
     "custom ecommerce website development",
     "online store development agency",
     "headless ecommerce Next.js",
     "Stripe Apple Pay online store",
     "ecommerce website development US UK Europe India",
-    "techiitfly ecommerce",
+    "TechIITFly ecommerce",
   ],
   alternates: {
     canonical: "/websites-for-ecommerce",
   },
   openGraph: buildOpenGraph({
-    title: "Custom Ecommerce Website Development | techiitfly",
+    title: "Custom Ecommerce Website Development | TechIITFly",
     description:
       "Custom online stores with Stripe, Apple Pay, PayPal & Razorpay checkout, inventory admin dashboard, and full code ownership from $1,999.",
     path: "/websites-for-ecommerce",
     image: "/og/ecommerce.png",
-    alt: "Custom Ecommerce Website Development — techiitfly",
+    alt: "Custom Ecommerce Website Development — TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Custom Ecommerce Website Development | techiitfly",
+    title: "Custom Ecommerce Website Development | TechIITFly",
     description:
       "Custom online stores with Stripe, Apple Pay, PayPal & Razorpay checkout, inventory admin dashboard, and full code ownership from $1,999.",
     image: "/og/ecommerce.png",
@@ -256,7 +256,7 @@ export default function WebsitesForEcommercePage() {
               </a>
               <a
                 href={getWhatsAppUrl(
-                  "Hi techiitfly, I'd like a fixed quote for a custom ecommerce website."
+                  "Hi TechIITFly, I'd like a fixed quote for a custom ecommerce website."
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

@@ -26,7 +26,7 @@ function MinimalLogo() {
         viewBox="0 0 150 150"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        aria-label="techiitfly logo"
+        aria-label="TechIITFly logo"
       >
         <defs>
           <linearGradient id="tf-min-box" x1="0" y1="0" x2="1" y2="1">
@@ -52,7 +52,7 @@ function MinimalLogo() {
           letterSpacing: "-0.03em",
         }}
       >
-        techiit<span style={{ color: "var(--accent)" }}>fly</span>
+        TechIIT<span style={{ color: "var(--accent)" }}>Fly</span>
       </span>
     </Link>
   );
@@ -96,7 +96,7 @@ export default function WebsitesLandingClient() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const heroWaUrl = getWhatsAppHref(
-    "Hi techiitfly, I want to get a free quote for a website."
+    "Hi TechIITFly, I want to get a free quote for a website."
   );
 
   return (
@@ -256,7 +256,7 @@ export default function WebsitesLandingClient() {
             >
               Prefer email?{" "}
               <a
-                href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Website enquiry — techiitfly")}`}
+                href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Website enquiry — TechIITFly")}`}
                 onClick={() => trackEvent("email_click", "websites_hero")}
                 style={{
                   color: "var(--accent)",
@@ -619,7 +619,7 @@ export default function WebsitesLandingClient() {
                     Book &amp; pay advance →
                   </Link>
                   <a
-                    href={getWhatsAppHref(`Hi techiitfly, I'm interested in the ${pkg.waLabel}.`)}
+                    href={getWhatsAppHref(`Hi TechIITFly, I'm interested in the ${pkg.waLabel}.`)}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => trackEvent("whatsapp_click", `websites_package_quote_${pkg.name.toLowerCase()}`)}
@@ -911,7 +911,7 @@ export default function WebsitesLandingClient() {
 
             {SITE.contactEmail && (
               <a
-                href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Website enquiry — techiitfly")}`}
+                href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Website enquiry — TechIITFly")}`}
                 onClick={() => trackEvent("email_click", "websites_final_cta")}
                 style={{
                   background: "transparent",
@@ -974,7 +974,7 @@ export default function WebsitesLandingClient() {
           }}
         >
           <div>
-            © 2026 techiitfly · US, UK, Europe &amp; India
+            © 2026 TechIITFly · US, UK, Europe &amp; India
           </div>
           <div style={{ display: "flex", gap: "20px", alignItems: "center" }}>
             <Link

@@ -1,7 +1,7 @@
 ---
 title: "What Is a Token in AI? And Why an AI Model Has Never Read Your Website"
 metaTitle: "What Is a Token in AI? AI Models Explained Simply (Day 2)"
-description: "What is a token in AI, what is an AI model (LLM), and what is a knowledge cutoff? A plain-English guide for business owners, and why an AI chatbot for business must answer from your own data."
+description: "What is a token in AI, what is an LLM, and what is a knowledge cutoff? A plain-English guide for business owners, and why chatbots must answer from your data."
 date: "2026-11-30"
 updated: "2026-11-30"
 displayUpdated: "November 2026"
@@ -10,7 +10,7 @@ category: "AI & Chatbots"
 cover: "/blog/ai-chatbot-day-2.png"
 coverAlt: "What is a token in AI? Day 2 of 45: an AI model has never read your website."
 author: "Aditya Chavhan"
-authorRole: "Co-founder, techiitfly"
+authorRole: "Co-founder, TechIITFly"
 faqs:
   - q: "What is a token in AI?"
     a: "A token is a small piece of text that an AI model reads and writes. A short word is usually one token and a long word may be two or three. In English, 100 tokens is roughly 75 words. AI models are priced by tokens, and more tokens take longer to read."
@@ -20,7 +20,7 @@ faqs:
     a: "It's the date a model's training data ends. After it, the model learns nothing new on its own, so it doesn't know your latest prices, offers or policies unless they are given to it."
   - q: "Does ChatGPT know about my business or read my website?"
     a: "Usually not. A model doesn't visit your website or search Google by itself; it answers from memory. A reliable AI chatbot for business finds your own information and gives it to the model at the moment a customer asks. This is called retrieval-augmented generation (RAG)."
-  - q: "Can techiitfly build an AI chatbot for my business?"
+  - q: "Can TechIITFly build an AI chatbot for my business?"
     a: "Yes, that's what we're building, in public over 45 days: an AI chatbot that answers your customers from your own documents, Google Sheets and website. Message us on WhatsApp to get early access."
 ---
 

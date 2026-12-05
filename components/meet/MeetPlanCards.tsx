@@ -31,11 +31,11 @@ export default function MeetPlanCards({
   const getWaHref = (plan: MeetPlanItem) => {
     let msg = "";
     if (offers.freeTrialDays > 0) {
-      msg = `Hi techiitfly, I'd like to start the ${offers.freeTrialDays}-day free trial for Mathsy Meet (${plan.name}).`;
+      msg = `Hi TechIITFly, I'd like to start the ${offers.freeTrialDays}-day free trial for Mathsy Meet (${plan.name}).`;
     } else if (plan.id === "academy") {
-      msg = `Hi techiitfly, I'd like to discuss the Mathsy Meet Academy plan for my coaching institute.`;
+      msg = `Hi TechIITFly, I'd like to discuss the Mathsy Meet Academy plan for my coaching institute.`;
     } else {
-      msg = `Hi techiitfly, I'd like to get started with Mathsy Meet ${plan.name} (${billing} billing).`;
+      msg = `Hi TechIITFly, I'd like to get started with Mathsy Meet ${plan.name} (${billing} billing).`;
     }
     return `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
   };

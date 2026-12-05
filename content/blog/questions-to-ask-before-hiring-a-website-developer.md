@@ -1,7 +1,7 @@
 ---
-title: "8 Questions to Ask Before Hiring a Website Developer in India (2026)"
-metaTitle: "8 Questions to Ask Before Hiring a Website Developer in India"
-description: "Ask these 8 questions before you hire a website developer in India: GST, domain ownership, source code, revisions, support and payment terms. Plus our fixed prices."
+title: "8 Questions to Ask Before Hiring a Website Developer (2026)"
+metaTitle: "8 Questions to Ask Before Hiring a Website Developer"
+description: "Ask these 8 questions before you hire a website developer in India: GST, domain and code ownership, revisions, support and payment terms. Plus our prices."
 date: "2026-11-13"
 updated: "2026-11-13"
 displayUpdated: "November 2026"
@@ -11,9 +11,9 @@ faqs:
   - q: "How do I choose a website developer in India?"
     a: "Compare more than the price. Ask about GST, domain and hosting ownership, source code, revision rounds, payment terms and support after launch."
   - q: "Should I pay the full amount upfront?"
-    a: "Ask for clear payment stages. At techiitfly you pay 50% to start and 50% on delivery."
+    a: "Ask for clear payment stages. At TechIITFly you pay 50% to start and 50% on delivery."
   - q: "Do I own my website after it is built?"
-    a: "You should. At techiitfly, the complete code, assets and design files are yours after the final payment."
+    a: "You should. At TechIITFly, the complete code, assets and design files are yours after the final payment."
 ---
 
 Many agencies say "it depends" and ask you to book a call before they share a price. A low quote can still turn into a high bill if the important details are missing. Ask these 8 questions before you sign with any website developer.
@@ -37,7 +37,7 @@ Many agencies say "it depends" and ask you to book a call before they share a pr
 - Who writes the content
 - How fast you need it live
 
-## How techiitfly answers these questions
+## How TechIITFly answers these questions
 
 Our prices are fixed and exclude GST.
 
@@ -61,10 +61,10 @@ For the full breakdown, add-on prices and FAQs, read our guide to [website cost 
 Compare more than the price. Ask about GST, domain and hosting ownership, source code, revision rounds, payment terms and support after launch.
 
 **Should I pay the full amount upfront?**
-Ask for clear payment stages. At techiitfly you pay 50% to start and 50% on delivery.
+Ask for clear payment stages. At TechIITFly you pay 50% to start and 50% on delivery.
 
 **Do I own my website after it is built?**
-You should. At techiitfly, the complete code, assets and design files are yours after the final payment.
+You should. At TechIITFly, the complete code, assets and design files are yours after the final payment.
 
 ## Get a fixed quote
 

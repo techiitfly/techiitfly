@@ -30,7 +30,7 @@ export const metadata: Metadata = {
       "Managed website maintenance services for businesses worldwide: security updates, backups, speed checks and content edits from $49/month. Month-to-month billing.",
     path: "/website-maintenance-services",
     image: "/og/pricing.png",
-    alt: "Website Maintenance Services — techiitfly",
+    alt: "Website Maintenance Services — TechIITFly",
   }),
   twitter: buildTwitter({
     title: "Website Maintenance Services | From $49/month",
@@ -47,7 +47,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "What does a website maintenance company do?",
-    a: "A website maintenance company looks after your website so you do not have to. At techiitfly this covers regular security patches, backups, speed checks, fast turnaround for design and text updates, technical support, and domain and hosting care.",
+    a: "A website maintenance company looks after your website so you do not have to. At TechIITFly this covers regular security patches, backups, speed checks, fast turnaround for design and text updates, technical support, and domain and hosting care.",
   },
   {
     q: "How much does website maintenance cost?",
@@ -209,7 +209,7 @@ export default function WebsiteMaintenanceServicesPage() {
               marginBottom: "16px",
             }}
           >
-            techiitfly provides ongoing website maintenance for businesses across the US, UK, Europe, and India. Plans start at $49 per month and cover security updates, backups, speed checks and content edits, billed month to month.
+            TechIITFly provides ongoing website maintenance for businesses across the US, UK, Europe, and India. Plans start at $49 per month and cover security updates, backups, speed checks and content edits, billed month to month.
           </p>
 
           <p

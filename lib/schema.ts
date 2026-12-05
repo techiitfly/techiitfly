@@ -1,12 +1,12 @@
 /**
- * Centralized Schema.org JSON-LD definitions for techiitfly
+ * Centralized Schema.org JSON-LD definitions for TechIITFly
  * Single source of truth for Organization / ProfessionalService
  */
 
 export const ORGANIZATION_ID = "https://www.techiitfly.com/#organization";
 
 /**
- * Social and directory profiles for techiitfly.
+ * Social and directory profiles for TechIITFly.
  * Add new profiles here to automatically update the Organization sameAs schema across the site.
  */
 export const ORGANIZATION_SAME_AS: string[] = [
@@ -31,7 +31,7 @@ export const ORGANIZATION_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "@id": ORGANIZATION_ID,
-  name: "techiitfly",
+  name: "TechIITFly",
   url: "https://www.techiitfly.com",
   logo: "https://www.techiitfly.com/favicon.svg",
   image: "https://www.techiitfly.com/og/home.png",

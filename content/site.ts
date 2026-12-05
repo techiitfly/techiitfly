@@ -53,8 +53,8 @@ export interface SiteConfig {
 export const GA_MEASUREMENT_ID = "G-PM3XQN4Z4Z";
 
 export const SITE: SiteConfig = {
-  name: "techiitfly",
-  brand: "techiitfly",
+  name: "TechIITFly",
+  brand: "TechIITFly",
   tagline: "Websites that bring you customers. Delivered in 7 days.",
   founder: "Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan",
   location: "US, UK, Europe & India · Remote Studio",
@@ -88,7 +88,7 @@ export const SITE: SiteConfig = {
   googleReviewCount: undefined,
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.techiitfly.com",
   metaDescription:
-    "AI chatbots for business websites, built around your documents and data. Explore a multilingual demo and early-access pilots with TechIITFly for US, UK and Europe.",
+    "AI chatbots for business websites, built on your documents and data. Try a multilingual demo or start an early-access pilot. Serving the US, UK and Europe.",
   showIitClaim: false,
   showAppServices: true,
   showItServices: false,
@@ -115,7 +115,7 @@ export function getLegalNoticeText(): {
   aboutSectionText: string;
   contactAddressText: string;
 } {
-  const parts: string[] = ["techiitfly"];
+  const parts: string[] = ["TechIITFly"];
   if (SITE.legalEntityType && SITE.legalEntityType.trim()) {
     parts.push(SITE.legalEntityType.trim());
   }
@@ -142,19 +142,19 @@ export function getConsultUrl(): string {
     return SITE.consultUrl;
   }
   return `https://wa.me/919373917738?text=${encodeURIComponent(
-    "Hi techiitfly, I'd like to book a free 15-minute consultation."
+    "Hi TechIITFly, I'd like to book a free 15-minute consultation."
   )}`;
 }
 
 export function getProjectEmailUrl(): string {
   return `mailto:${SITE.contactEmail}?subject=${encodeURIComponent(
-    "Project enquiry — techiitfly"
+    "Project enquiry — TechIITFly"
   )}`;
 }
 
 export function getWhatsAppUrl(message?: string): string {
   const phone = SITE.phoneRaw.replace(/[^0-9]/g, "");
-  const text = message || "Hi techiitfly, I'd like to discuss a project.";
+  const text = message || "Hi TechIITFly, I'd like to discuss a project.";
   return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
 }
 

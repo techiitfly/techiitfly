@@ -7,7 +7,7 @@ import { SITE } from "@/content/site";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 const META_DESCRIPTION =
-  "Plain-language privacy policy for techiitfly covering enquiries, AI chat and voice widgets, live client database integrations, Mathsy Meet, payments, and analytics.";
+  "Plain-language privacy policy for TechIITFly: enquiries, AI chat and voice widgets, client database integrations, Mathsy Meet, payments and analytics.";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -16,14 +16,14 @@ export const metadata: Metadata = {
     canonical: "/privacy",
   },
   openGraph: buildOpenGraph({
-    title: "Privacy Policy | techiitfly",
+    title: "Privacy Policy | TechIITFly",
     description: META_DESCRIPTION,
     path: "/privacy",
     image: "/og/legal.png",
-    alt: "techiitfly Privacy Policy",
+    alt: "TechIITFly Privacy Policy",
   }),
   twitter: buildTwitter({
-    title: "Privacy Policy | techiitfly",
+    title: "Privacy Policy | TechIITFly",
     description: META_DESCRIPTION,
     image: "/og/legal.png",
   }),
@@ -134,7 +134,7 @@ export default function PrivacyPage() {
             <section style={CARD_STYLE}>
               <h2 style={HEADING_STYLE}>1. Who We Are &amp; Scope</h2>
               <p style={{ color: "var(--muted)", margin: "0 0 12px" }}>
-                techiitfly is a software, web, and AI engineering studio based in Pune, Maharashtra, India,
+                TechIITFly is a software, web, and AI engineering studio based in Pune, Maharashtra, India,
                 co-founded by Yashpal Baldaniya, Rahul Singh Kotiyal, and Aditya Chavhan. We design and
                 build business websites, mobile apps, AI chatbots and AI-powered platforms, SEO/AI search
                 setups, and our live online classroom product,{" "}
@@ -269,7 +269,7 @@ export default function PrivacyPage() {
                 </li>
                 <li>
                   <strong style={{ color: "var(--text)" }}>Client Responsibility:</strong> Businesses deploying
-                  a website, app, or techiitfly chatbot widget remain the Data Controller for their own
+                  a website, app, or TechIITFly chatbot widget remain the Data Controller for their own
                   visitors and customers and are responsible for maintaining their own privacy notice,
                   cookie banner, and regional compliance (including DPDP Act, GDPR, or HIPAA/healthcare rules
                   where applicable).
@@ -302,7 +302,7 @@ export default function PrivacyPage() {
               <p style={{ color: "var(--muted)", margin: 0 }}>
                 All sensitive financial credentials (credit/debit card numbers, CVVs, UPI handles/PINs, and
                 net-banking passwords) are handled directly on Razorpay&apos;s PCI-DSS compliant checkout
-                infrastructure. techiitfly never sees or stores your payment card or bank credentials.
+                infrastructure. TechIITFly never sees or stores your payment card or bank credentials.
               </p>
             </section>
 

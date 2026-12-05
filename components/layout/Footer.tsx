@@ -27,7 +27,7 @@ export default function Footer() {
         {/* Brand & Tagline */}
         <div style={{ maxWidth: "320px" }}>
           <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "10px" }}>
-            {/* techiitfly logo icon */}
+            {/* TechIITFly logo icon */}
             <svg width="26" height="26" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
               <defs>
                 <linearGradient id="ftr-box" x1="0" y1="0" x2="1" y2="1">
@@ -53,7 +53,7 @@ export default function Footer() {
                 letterSpacing: "-0.03em",
               }}
             >
-              techiit<span style={{ color: "var(--accent)" }}>fly</span>
+              TechIIT<span style={{ color: "var(--accent)" }}>Fly</span>
             </span>
           </Link>
           <p
@@ -296,7 +296,7 @@ export default function Footer() {
           color: "var(--muted)",
         }}
       >
-        <span>© 2026 techiitfly · US, UK, Europe &amp; India</span>
+        <span>© 2026 TechIITFly · US, UK, Europe &amp; India</span>
         <div style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "16px" }}>
           <Link
             href="/terms"

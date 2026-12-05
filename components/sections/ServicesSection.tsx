@@ -68,7 +68,7 @@ export default function ServicesSection() {
     ],
     ctaText: "Get early access",
     ctaHref: `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
-      "Hi techiitfly, I'd like early access to your AI chatbot."
+      "Hi TechIITFly, I'd like early access to your AI chatbot."
     )}`,
     secondaryHref: "/ai-chatbot-development",
     secondaryText: "Explore AI chatbot development →",
@@ -87,7 +87,7 @@ export default function ServicesSection() {
     ],
     ctaText: "Discuss your idea",
     ctaHref: `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
-      "Hi techiitfly, I'd like to discuss an AI-powered platform for my business."
+      "Hi TechIITFly, I'd like to discuss an AI-powered platform for my business."
     )}`,
     isExternal: true,
   });
@@ -104,7 +104,7 @@ export default function ServicesSection() {
       ],
       ctaText: "Get a quote",
       ctaHref: `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
-        "Hi techiitfly, I'm interested in a mobile app project."
+        "Hi TechIITFly, I'm interested in a mobile app project."
       )}`,
       isExternal: true,
     });
@@ -121,7 +121,7 @@ export default function ServicesSection() {
     ],
     ctaText: "Get a quote",
     ctaHref: `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
-      "Hi techiitfly, I'd like to discuss website maintenance & support."
+      "Hi TechIITFly, I'd like to discuss website maintenance & support."
     )}`,
     secondaryHref: "/website-maintenance-services",
     secondaryText: "Website maintenance services →",

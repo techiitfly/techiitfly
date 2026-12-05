@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: "Website Cost in India (2026): Prices from $499",
   },
   description:
-    "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Get a quote in 24 hours.",
+    "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Quote in 24 hours.",
   keywords: [
     "website development charges",
     "website design cost",
@@ -23,17 +23,17 @@ export const metadata: Metadata = {
     canonical: "/website-cost-india",
   },
   openGraph: buildOpenGraph({
-    title: "Website Cost in India (2026): Prices from $499 | techiitfly",
+    title: "Website Cost in India (2026): Prices from $499 | TechIITFly",
     description:
-      "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Get a quote in 24 hours.",
+      "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Quote in 24 hours.",
     path: "/website-cost-india",
     image: "/og/pricing.png",
-    alt: "Website Cost in India (2026) — techiitfly",
+    alt: "Website Cost in India (2026) — TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Website Cost in India (2026): Prices from $499 | techiitfly",
+    title: "Website Cost in India (2026): Prices from $499 | TechIITFly",
     description:
-      "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Get a quote in 24 hours.",
+      "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Quote in 24 hours.",
     image: "/og/pricing.png",
   }),
 };
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 const FAQ_ITEMS = [
   {
     q: "How much does a website cost in India?",
-    a: "At techiitfly, a Starter website starts at $499, a Business website at $999 and a Premium website or online store at $1,999. Prices exclude GST.",
+    a: "At TechIITFly, a Starter website starts at $499, a Business website at $999 and a Premium website or online store at $1,999. Prices exclude GST.",
   },
   {
     q: "How much does a 5-page website cost?",
@@ -75,9 +75,9 @@ export default function WebsiteCostIndiaPage() {
   const webPageJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Website Cost in India (2026): Prices from $499 | techiitfly",
+    name: "Website Cost in India (2026): Prices from $499 | TechIITFly",
     description:
-      "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Get a quote in 24 hours.",
+      "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Quote in 24 hours.",
     url: `${SITE.siteUrl}/website-cost-india`,
     dateModified: pageDate.iso,
   };
@@ -116,7 +116,7 @@ export default function WebsiteCostIndiaPage() {
         name: "How much does a website cost in India?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "At techiitfly, a Starter website starts at $499, a Business website at $999 and a Premium website or online store at $1,999. Prices exclude GST.",
+          text: "At TechIITFly, a Starter website starts at $499, a Business website at $999 and a Premium website or online store at $1,999. Prices exclude GST.",
         },
       },
       {
@@ -234,7 +234,7 @@ export default function WebsiteCostIndiaPage() {
               marginBottom: "16px",
             }}
           >
-            At techiitfly we quote a fixed price after a free 15-minute call, so you know the total before work starts.
+            At TechIITFly we quote a fixed price after a free 15-minute call, so you know the total before work starts.
           </p>
 
           <p
@@ -975,7 +975,7 @@ export default function WebsiteCostIndiaPage() {
                 Are <strong style={{ color: "var(--text)" }}>domain and hosting</strong> included, and who owns them?
               </li>
               <li>
-                Do you get the <strong style={{ color: "var(--text)" }}>source code</strong> after final payment? (With techiitfly you do.)
+                Do you get the <strong style={{ color: "var(--text)" }}>source code</strong> after final payment? (With TechIITFly you do.)
               </li>
               <li>
                 How many <strong style={{ color: "var(--text)" }}>revision rounds</strong> are included?
@@ -1047,7 +1047,7 @@ export default function WebsiteCostIndiaPage() {
                         borderLeft: "2px solid var(--accent)",
                       }}
                     >
-                      techiitfly
+                      TechIITFly
                     </th>
                   </tr>
                 </thead>

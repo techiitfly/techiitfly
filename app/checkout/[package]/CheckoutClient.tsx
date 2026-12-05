@@ -57,7 +57,7 @@ export default function CheckoutClient({ packageSlug }: CheckoutClientProps) {
 
   const advanceFormatted = plan.advanceFormatted;
   const whatsappUrl = `https://wa.me/${SITE.phoneRaw.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
-    `Hi techiitfly, I'd like to book the ${plan.name} package and pay the advance of ${advanceFormatted}.`
+    `Hi TechIITFly, I'd like to book the ${plan.name} package and pay the advance of ${advanceFormatted}.`
   )}`;
 
   return (

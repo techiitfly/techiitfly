@@ -14,7 +14,7 @@ interface BotCostumeSVGProps {
 
 /**
  * Compact 3D Glossy Animated AI Robot Mascot that dynamically dresses up
- * for every techiitfly industry category and reacts to cursor, scroll, theme, hover & idle state.
+ * for every TechIITFly industry category and reacts to cursor, scroll, theme, hover & idle state.
  */
 export function BotCostumeSVG({
   persona,

@@ -35,22 +35,22 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.techiitfly.com"),
   title: {
     default: "AI Chatbots for Business | TechIITFly",
-    template: "%s | techiitfly",
+    template: "%s | TechIITFly",
   },
   description: SITE.metaDescription,
-  keywords: ["AI chatbots for business", "website AI chatbot", "custom chatbot development", "multilingual chatbot", "techiitfly"],
+  keywords: ["AI chatbots for business", "website AI chatbot", "custom chatbot development", "multilingual chatbot", "TechIITFly"],
   authors: [
     { name: "Yashpal Baldaniya", url: "https://www.techiitfly.com/about" },
     { name: "Rahul Singh Kotiyal", url: "https://www.techiitfly.com/about" },
     { name: "Aditya Chavhan", url: "https://www.techiitfly.com/about" },
   ],
-  creator: "techiitfly",
+  creator: "TechIITFly",
   openGraph: buildOpenGraph({
     title: "AI Chatbots for Business | TechIITFly",
     description: SITE.metaDescription,
     path: "/",
     image: "/og/home.png",
-    alt: "techiitfly — Global Web Engineering & AI Studio",
+    alt: "TechIITFly — Global Web Engineering & AI Studio",
   }),
   twitter: buildTwitter({
     title: "AI Chatbots for Business | TechIITFly",

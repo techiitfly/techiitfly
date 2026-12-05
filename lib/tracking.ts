@@ -40,11 +40,11 @@ export function getWhatsAppHref(defaultMessage?: string): string {
   const utm = getStoredUtmSource();
   const phone = SITE.phoneRaw.replace(/[^0-9]/g, "");
   if (utm && utm.trim() !== "") {
-    const adMsg = `Hi techiitfly, I saw your ad (${utm}) and want a website.`;
+    const adMsg = `Hi TechIITFly, I saw your ad (${utm}) and want a website.`;
     return `https://wa.me/${phone}?text=${encodeURIComponent(adMsg)}`;
   }
   const text =
-    defaultMessage || "Hi techiitfly, I'd like to discuss a project.";
+    defaultMessage || "Hi TechIITFly, I'd like to discuss a project.";
   return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
 }
 

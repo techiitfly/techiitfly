@@ -5,8 +5,8 @@ interface FaqItem {
 
 const FAQS: FaqItem[] = [
   {
-    q: "Who founded and runs techiitfly?",
-    a: "techiitfly was co-founded by Yashpal Baldaniya (IIT Bombay alumnus), Rahul Singh Kotiyal (IIT Bombay alumnus), and Aditya Chavhan (NIT Durgapur alumnus). We are engineers building fast, mobile-friendly websites and apps for businesses with fixed prices and a 7-day delivery guarantee.",
+    q: "Who founded and runs TechIITFly?",
+    a: "TechIITFly was co-founded by Yashpal Baldaniya (IIT Bombay alumnus), Rahul Singh Kotiyal (IIT Bombay alumnus), and Aditya Chavhan (NIT Durgapur alumnus). We are engineers building fast, mobile-friendly websites and apps for businesses with fixed prices and a 7-day delivery guarantee.",
   },
   {
     q: "How much does a website cost?",

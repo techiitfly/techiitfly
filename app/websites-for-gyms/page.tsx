@@ -8,9 +8,9 @@ import { getPageDate } from "@/content/dates";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
-  title: "Websites for Gyms & Fitness Centers | From $499",
+  title: "Gym & Fitness Center Websites | From $499",
   description:
-    "Website development for gyms, fitness clubs and CrossFit boxes across the US, UK, Europe, and India. Membership pricing tables, trainer profiles, class schedules and 1-tap booking. Live in 7 days.",
+    "Websites for gyms and fitness clubs in the US, UK, Europe and India: membership tables, trainer profiles, class schedules and booking. Live in 7 days.",
   keywords: [
     "websites for gyms",
     "gym website development",
@@ -25,17 +25,17 @@ export const metadata: Metadata = {
     canonical: "/websites-for-gyms",
   },
   openGraph: buildOpenGraph({
-    title: "Websites for Gyms & Fitness Centers | From $499",
+    title: "Gym & Fitness Center Websites | From $499",
     description:
-      "Website development for gyms, fitness clubs and CrossFit boxes across the US, UK, Europe, and India. Membership pricing tables, trainer profiles, class schedules and 1-tap booking. Live in 7 days.",
+      "Websites for gyms and fitness clubs in the US, UK, Europe and India: membership tables, trainer profiles, class schedules and booking. Live in 7 days.",
     path: "/websites-for-gyms",
     image: "/og/pricing.png",
-    alt: "Websites for Gyms & Fitness Centers | techiitfly",
+    alt: "Websites for Gyms & Fitness Centers | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Websites for Gyms & Fitness Centers | From $499",
+    title: "Gym & Fitness Center Websites | From $499",
     description:
-      "Website development for gyms, fitness clubs and CrossFit boxes across the US, UK, Europe, and India. Membership pricing tables, trainer profiles, class schedules and 1-tap booking. Live in 7 days.",
+      "Websites for gyms and fitness clubs in the US, UK, Europe and India: membership tables, trainer profiles, class schedules and booking. Live in 7 days.",
     image: "/og/pricing.png",
   }),
 };
@@ -305,7 +305,7 @@ export default function WebsitesForGymsPage() {
               margin: "0 auto 20px",
             }}
           >
-            techiitfly builds fast, mobile-friendly websites for gyms, CrossFit boxes, and fitness clubs.
+            TechIITFly builds fast, mobile-friendly websites for gyms, CrossFit boxes, and fitness clubs.
             Showcase membership plans, batch timetables, certified trainers, and convert local fitness seekers
             with 1-tap WhatsApp free trial passes. Fixed prices from $499, live in 7 days.
           </p>
@@ -347,7 +347,7 @@ export default function WebsitesForGymsPage() {
             </a>
 
             <a
-              href={getWhatsAppUrl("Hi techiitfly, I'd like to discuss a website for my gym / fitness center.")}
+              href={getWhatsAppUrl("Hi TechIITFly, I'd like to discuss a website for my gym / fitness center.")}
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -908,7 +908,7 @@ export default function WebsitesForGymsPage() {
                   </div>
 
                   <a
-                    href={getWhatsAppUrl(`Hi techiitfly, I'm interested in the ${pkg.name} for my gym.`)}
+                    href={getWhatsAppUrl(`Hi TechIITFly, I'm interested in the ${pkg.name} for my gym.`)}
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{
@@ -1207,7 +1207,7 @@ export default function WebsitesForGymsPage() {
 
             <div style={{ display: "flex", justifyContent: "center", gap: "14px", flexWrap: "wrap", marginBottom: "24px" }}>
               <a
-                href={getWhatsAppUrl("Hi techiitfly, I'd like a fixed quote for my gym website.")}
+                href={getWhatsAppUrl("Hi TechIITFly, I'd like a fixed quote for my gym website.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

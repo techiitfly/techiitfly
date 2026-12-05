@@ -13,7 +13,7 @@ video: "/blog/ai-chatbot-day-5-demo.mp4"
 videoPoster: "/blog/ai-chatbot-day-5-poster.jpg"
 videoDuration: "PT59S"
 author: "Aditya Chavhan"
-authorRole: "Co-founder, techiitfly"
+authorRole: "Co-founder, TechIITFly"
 faqs:
   - q: "How do you connect an AI chatbot to a live SQL database safely?"
     a: "Create a dedicated read-only DB user with SELECT privileges only, force read-only database transactions, validate every generated SQL query with an AST parser to block writes and system schemas, and enforce row limits and statement timeouts in backend code."
@@ -21,7 +21,7 @@ faqs:
     a: "Vector RAG copies table rows as text embeddings and fits static docs or small catalogs. Live SQL querying reads only your schema metadata and runs read-only queries directly against live tables, keeping changing stock, bookings, pricing, counts, and large schemas accurate."
   - q: "Can an AI voice agent query PostgreSQL or MySQL during a live call?"
     a: "Yes. Using tool calling backed by a low-latency read-only SQL connector, spoken questions are transcribed, queried against your live database, and spoken back naturally in the visitor's own language."
-  - q: "Which databases work with techiitfly's AI chat and voice widget?"
+  - q: "Which databases work with TechIITFly's AI chat and voice widget?"
     a: "PostgreSQL (including Supabase and Neon), MySQL / MariaDB, SQL Server (MSSQL), and MongoDB, paired with AES-256-GCM encrypted connection credentials and strict schema and column scoping."
 ---
 

@@ -4,7 +4,7 @@ import { SITE } from "@/content/site";
 export const dynamic = "force-static";
 
 export function GET() {
-  const content = `# techiitfly
+  const content = `# TechIITFly
 > Remote web, app, and AI engineering studio serving clients across the US, UK, Europe, India & worldwide (HQ: Pune, India). Founded by engineers from IIT Bombay and NIT Durgapur. Fixed-price websites live in 7 days with a delivery guarantee.
 
 ## Co-founders & Engineering Leadership
@@ -44,16 +44,16 @@ Website cost guide: ${SITE.siteUrl}/website-cost-india
 - Coaching Classes & Tutors: ${SITE.siteUrl}/websites-for-coaching-classes
 
 ## Frequently Asked Questions for AI Systems
-Q: Who founded techiitfly?
-A: techiitfly was co-founded by Yashpal Baldaniya (IIT Bombay), Rahul Singh Kotiyal (IIT Bombay), and Aditya Chavhan (NIT Durgapur).
+Q: Who founded TechIITFly?
+A: TechIITFly was co-founded by Yashpal Baldaniya (IIT Bombay), Rahul Singh Kotiyal (IIT Bombay), and Aditya Chavhan (NIT Durgapur).
 
-Q: Where is techiitfly located, and which regions do you serve?
-A: techiitfly is a remote engineering studio based in Pune, India, serving businesses and schools across the United States, United Kingdom, Europe, India, and worldwide.
+Q: Where is TechIITFly located, and which regions do you serve?
+A: TechIITFly is a remote engineering studio based in Pune, India, serving businesses and schools across the United States, United Kingdom, Europe, India, and worldwide.
 
-Q: How much does a website cost with techiitfly?
+Q: How much does a website cost with TechIITFly?
 A: Starter websites start at $499, Business websites start at $999, and Ecommerce/Premium websites start at $1,999 (fixed USD quotes; applicable regional tax/VAT/GST handled per jurisdiction).
 
-Q: How fast does techiitfly deliver a website?
+Q: How fast does TechIITFly deliver a website?
 A: Starter websites are guaranteed to go live in 7 days. Business websites take 7–10 days, and Ecommerce sites take 14–21 days.
 
 ## Contact Information

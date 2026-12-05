@@ -40,7 +40,7 @@ export default function PayClient() {
 
   const payQuoteUrl = SITE.payments.payQuoteUrl;
   const whatsappUrl = `https://wa.me/${SITE.phoneRaw.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
-    "Hi techiitfly, I have received my quote and would like to pay my project advance."
+    "Hi TechIITFly, I have received my quote and would like to pay my project advance."
   )}`;
 
   return (

@@ -61,7 +61,7 @@ export default function ComparisonTable() {
               marginBottom: "12px",
             }}
           >
-            Why businesses choose techiitfly
+            Why businesses choose TechIITFly
           </h2>
           <p
             style={{
@@ -122,7 +122,7 @@ export default function ComparisonTable() {
                     borderLeft: "2px solid var(--accent)",
                   }}
                 >
-                  techiitfly ★
+                  TechIITFly ★
                 </th>
               </tr>
             </thead>

@@ -58,7 +58,7 @@ export default function Contact() {
           phone: formState.phone,
           projectType: formState.projectType,
           message: formState.message,
-          from_name: "techiitfly Website Enquiry",
+          from_name: "TechIITFly Website Enquiry",
         }),
       });
 
@@ -239,7 +239,7 @@ export default function Contact() {
 
               {/* Option 2: WhatsApp "Discuss a website or project" (Primary WhatsApp) */}
               <a
-                href={getWhatsAppHref("Hi techiitfly, I'd like to discuss a website or project.")}
+                href={getWhatsAppHref("Hi TechIITFly, I'd like to discuss a website or project.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackEvent("whatsapp_click", "contact_discuss_project")}
@@ -300,7 +300,7 @@ export default function Contact() {
           {/* Email Card */}
           {SITE.contactEmail && (
             <a
-              href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Project enquiry — techiitfly")}`}
+              href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Project enquiry — TechIITFly")}`}
               onClick={() => trackEvent("email_click", "contact_card")}
               style={{
                 background: "var(--bg)",

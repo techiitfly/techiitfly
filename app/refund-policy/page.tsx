@@ -10,22 +10,22 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: "Refund & Cancellation Policy",
   description:
-    "Plain-language refund and cancellation policy for techiitfly project advances, scope approvals, 7-day delivery commitments, and client support.",
+    "Plain-language refund and cancellation policy for TechIITFly project advances, scope approvals, 7-day delivery commitments, and client support.",
   alternates: {
     canonical: "/refund-policy",
   },
   openGraph: buildOpenGraph({
-    title: "Refund & Cancellation Policy | techiitfly",
+    title: "Refund & Cancellation Policy | TechIITFly",
     description:
-      "Plain-language refund and cancellation policy for techiitfly project advances, scope approvals, 7-day delivery commitments, and client support.",
+      "Plain-language refund and cancellation policy for TechIITFly project advances, scope approvals, 7-day delivery commitments, and client support.",
     path: "/refund-policy",
     image: "/og/legal.png",
-    alt: "techiitfly Refund & Cancellation Policy",
+    alt: "TechIITFly Refund & Cancellation Policy",
   }),
   twitter: buildTwitter({
-    title: "Refund & Cancellation Policy | techiitfly",
+    title: "Refund & Cancellation Policy | TechIITFly",
     description:
-      "Plain-language refund and cancellation policy for techiitfly project advances, scope approvals, 7-day delivery commitments, and client support.",
+      "Plain-language refund and cancellation policy for TechIITFly project advances, scope approvals, 7-day delivery commitments, and client support.",
     image: "/og/legal.png",
   }),
 };

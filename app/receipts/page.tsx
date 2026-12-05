@@ -10,7 +10,7 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: "Live Receipts — Automated Core Web Vitals & Audits",
   description:
-    "Daily automated PageSpeed and Core Web Vitals audit receipts for live production platforms engineered by techiitfly.",
+    "Daily automated PageSpeed and Core Web Vitals audit receipts for live production platforms engineered by TechIITFly.",
   alternates: {
     canonical: "/receipts",
   },
@@ -19,17 +19,17 @@ export const metadata: Metadata = {
     follow: false,
   },
   openGraph: buildOpenGraph({
-    title: "Live Receipts — Automated Core Web Vitals & Audits | techiitfly",
+    title: "Live Receipts — Automated Core Web Vitals & Audits | TechIITFly",
     description:
-      "Daily automated PageSpeed and Core Web Vitals audit receipts for live production platforms engineered by techiitfly.",
+      "Daily automated PageSpeed and Core Web Vitals audit receipts for live production platforms engineered by TechIITFly.",
     path: "/receipts",
     image: "/og/checkout.png",
-    alt: "Live Receipts — Automated Core Web Vitals & Audits | techiitfly",
+    alt: "Live Receipts — Automated Core Web Vitals & Audits | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Live Receipts — Automated Core Web Vitals & Audits | techiitfly",
+    title: "Live Receipts — Automated Core Web Vitals & Audits | TechIITFly",
     description:
-      "Daily automated PageSpeed and Core Web Vitals audit receipts for live production platforms engineered by techiitfly.",
+      "Daily automated PageSpeed and Core Web Vitals audit receipts for live production platforms engineered by TechIITFly.",
     image: "/og/checkout.png",
   }),
 };

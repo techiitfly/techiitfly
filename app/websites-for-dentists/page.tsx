@@ -13,22 +13,22 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: "Websites for Dentists & Dental Clinics",
   description:
-    "Websites for dentists and dental practices across the US, UK, Europe, and India with treatment pages, clinic hours, appointment booking and WhatsApp integration. Live in 7 days, fixed price.",
+    "Websites for dentists in the US, UK, Europe and India: treatment pages, clinic hours, appointment booking and WhatsApp. Live in 7 days at a fixed price.",
   alternates: {
     canonical: "/websites-for-dentists",
   },
   openGraph: buildOpenGraph({
-    title: "Websites for Dentists & Dental Clinics | techiitfly",
+    title: "Websites for Dentists & Dental Clinics | TechIITFly",
     description:
-      "Websites for dentists and dental practices across the US, UK, Europe, and India with treatment pages, clinic hours, appointment booking and WhatsApp integration. Live in 7 days, fixed price.",
+      "Websites for dentists in the US, UK, Europe and India: treatment pages, clinic hours, appointment booking and WhatsApp. Live in 7 days at a fixed price.",
     path: "/websites-for-dentists",
     image: "/og/pricing.png",
-    alt: "Websites for Dentists & Dental Clinics | techiitfly",
+    alt: "Websites for Dentists & Dental Clinics | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Websites for Dentists & Dental Clinics | techiitfly",
+    title: "Websites for Dentists & Dental Clinics | TechIITFly",
     description:
-      "Websites for dentists and dental practices across the US, UK, Europe, and India with treatment pages, clinic hours, appointment booking and WhatsApp integration. Live in 7 days, fixed price.",
+      "Websites for dentists in the US, UK, Europe and India: treatment pages, clinic hours, appointment booking and WhatsApp. Live in 7 days at a fixed price.",
     image: "/og/pricing.png",
   }),
 };
@@ -217,7 +217,7 @@ export default function WebsitesForDentistsPage() {
 
           <div style={{ display: "flex", justifyContent: "center", gap: "14px", flexWrap: "wrap", marginBottom: "48px" }}>
             <a
-              href={getWhatsAppUrl("Hi techiitfly, I'd like to discuss a website for my dental clinic.")}
+              href={getWhatsAppUrl("Hi TechIITFly, I'd like to discuss a website for my dental clinic.")}
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -623,7 +623,7 @@ export default function WebsitesForDentistsPage() {
                   marginTop: "8px",
                 }}
               >
-                What You Get With techiitfly
+                What You Get With TechIITFly
               </h2>
               <p
                 style={{
@@ -758,7 +758,7 @@ export default function WebsitesForDentistsPage() {
                 <span>→</span>
               </Link>
               <a
-                href={getWhatsAppUrl("Hi techiitfly, I'd like to get a quote for a dental clinic website starting from $499.")}
+                href={getWhatsAppUrl("Hi TechIITFly, I'd like to get a quote for a dental clinic website starting from $499.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -1133,7 +1133,7 @@ export default function WebsitesForDentistsPage() {
               }}
             >
               <a
-                href={getWhatsAppUrl("Hi techiitfly, I'd like to book a free 15-minute consultation on WhatsApp for my dental clinic website.")}
+                href={getWhatsAppUrl("Hi TechIITFly, I'd like to book a free 15-minute consultation on WhatsApp for my dental clinic website.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

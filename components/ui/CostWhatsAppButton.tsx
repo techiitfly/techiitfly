@@ -3,7 +3,7 @@
 import { getWhatsAppHref, trackEvent } from "@/lib/tracking";
 
 export default function CostWhatsAppButton() {
-  const href = getWhatsAppHref("Hi techiitfly, I'd like to book a free 15-minute consultation.");
+  const href = getWhatsAppHref("Hi TechIITFly, I'd like to book a free 15-minute consultation.");
 
   return (
     <a

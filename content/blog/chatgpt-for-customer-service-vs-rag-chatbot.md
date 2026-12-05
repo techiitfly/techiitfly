@@ -10,7 +10,7 @@ category: "AI & Chatbots"
 cover: "/blog/ai-chatbot-day-6.png"
 coverAlt: "Why ChatGPT alone can't answer your customers: Day 6 of 45."
 author: "Aditya Chavhan"
-authorRole: "Co-founder, techiitfly"
+authorRole: "Co-founder, TechIITFly"
 faqs:
   - q: "Can I use ChatGPT or an OpenAI Custom GPT for customer service on my website?"
     a: "Consumer ChatGPT and OpenAI Custom GPTs live inside OpenAI's ecosystem and cannot be embedded natively as a custom chat widget on your own website. For live customer support on your domain, businesses use an API-backed RAG chatbot synced to their website pages, pricing sheets, and policies."

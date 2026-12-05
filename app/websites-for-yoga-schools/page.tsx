@@ -18,15 +18,15 @@ export const metadata: Metadata = {
     canonical: "/websites-for-yoga-schools",
   },
   openGraph: buildOpenGraph({
-    title: "Websites for Yoga Schools & Retreats | techiitfly",
+    title: "Websites for Yoga Schools & Retreats | TechIITFly",
     description:
       "Website design for yoga schools and retreats with curriculum showcases, WhatsApp lead capture, and international enquiry forms.",
     path: "/websites-for-yoga-schools",
     image: "/og/industry-yoga.png",
-    alt: "Websites for Yoga Schools & Retreats | techiitfly",
+    alt: "Websites for Yoga Schools & Retreats | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Websites for Yoga Schools & Retreats | techiitfly",
+    title: "Websites for Yoga Schools & Retreats | TechIITFly",
     description:
       "Website design for yoga schools and retreats with curriculum showcases, WhatsApp lead capture, and international enquiry forms.",
     image: "/og/industry-yoga.png",
@@ -393,7 +393,7 @@ export default function YogaSchoolsPage() {
               }}
             >
               <a
-                href={getWhatsAppUrl("Hi techiitfly, I'd like to discuss a website for our yoga school.")}
+                href={getWhatsAppUrl("Hi TechIITFly, I'd like to discuss a website for our yoga school.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.yogaBtnPrimary}
@@ -1323,7 +1323,7 @@ export default function YogaSchoolsPage() {
                 }}
               >
                 <a
-                  href={getWhatsAppUrl("Hi techiitfly, I'd like to discuss a website for our yoga school.")}
+                  href={getWhatsAppUrl("Hi TechIITFly, I'd like to discuss a website for our yoga school.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.yogaBtnPrimary}

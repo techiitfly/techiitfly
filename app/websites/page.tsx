@@ -14,14 +14,14 @@ export const metadata: Metadata = {
     follow: false,
   },
   openGraph: buildOpenGraph({
-    title: "Websites Live in 7 Days — Guaranteed | techiitfly",
+    title: "Websites Live in 7 Days — Guaranteed | TechIITFly",
     description: `Fixed prices from ${STARTER_PRICE_FORMATTED}. Mobile-friendly, WhatsApp-ready, launched on your domain.`,
     path: "/websites",
     image: "/og/websites.png",
-    alt: "Websites Live in 7 Days — Guaranteed | techiitfly",
+    alt: "Websites Live in 7 Days — Guaranteed | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Websites Live in 7 Days — Guaranteed | techiitfly",
+    title: "Websites Live in 7 Days — Guaranteed | TechIITFly",
     description: `Fixed prices from ${STARTER_PRICE_FORMATTED}. Mobile-friendly, WhatsApp-ready, launched on your domain.`,
     image: "/og/websites.png",
   }),

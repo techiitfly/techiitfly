@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "live teaching tools for educators",
   ],
   openGraph: buildOpenGraph({
-    title: "Mathsy Meet — Live Maths Classroom for Tutors | techiitfly",
+    title: "Mathsy Meet — Live Maths Classroom for Tutors | TechIITFly",
     description:
       "Teach maths online with a built-in compass, protractor and ruler, screen sharing and live polls. Students join from a link. Try a free demo class.",
     path: "/mathsy-meet",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     alt: "Mathsy Meet — Live Maths Classroom for Tutors",
   }),
   twitter: buildTwitter({
-    title: "Mathsy Meet — Live Maths Classroom for Tutors | techiitfly",
+    title: "Mathsy Meet — Live Maths Classroom for Tutors | TechIITFly",
     description:
       "Teach maths online with a built-in compass, protractor and ruler, screen sharing and live polls. Students join from a link. Try a free demo class.",
     image: "/og/mathsy-meet.png",

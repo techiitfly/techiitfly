@@ -10,12 +10,12 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
+    absolute: "About TechIITFly | Web & AI Engineering Studio",
   },
   description:
-    "Meet the three co-founders of techiitfly, a remote web and AI engineering studio serving clients across the US, UK, Europe, and India. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
+    "Meet the co-founders of TechIITFly, a remote web and AI studio for clients in the US, UK, Europe and India. Two IIT Bombay alumni and one from NIT Durgapur.",
   keywords: [
-    "about techiitfly",
+    "about TechIITFly",
     "global web development studio",
     "AI chatbot development company",
     "AI chatbot for business",
@@ -30,17 +30,17 @@ export const metadata: Metadata = {
     canonical: "/about",
   },
   openGraph: buildOpenGraph({
-    title: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
+    title: "About TechIITFly | Web & AI Engineering Studio",
     description:
-      "Meet the three co-founders of techiitfly, a remote web and AI engineering studio serving clients across the US, UK, Europe, and India. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
+      "Meet the co-founders of TechIITFly, a remote web and AI studio for clients in the US, UK, Europe and India. Two IIT Bombay alumni and one from NIT Durgapur.",
     path: "/about",
     image: "/og/home.png",
-    alt: "About techiitfly — Websites, AI Chatbots and AI-Powered Platforms",
+    alt: "About TechIITFly — Websites, AI Chatbots and AI-Powered Platforms",
   }),
   twitter: buildTwitter({
-    title: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
+    title: "About TechIITFly | Web & AI Engineering Studio",
     description:
-      "Meet the three co-founders of techiitfly, a remote web and AI engineering studio serving clients across the US, UK, Europe, and India. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
+      "Meet the co-founders of TechIITFly, a remote web and AI studio for clients in the US, UK, Europe and India. Two IIT Bombay alumni and one from NIT Durgapur.",
     image: "/og/home.png",
   }),
 };
@@ -131,9 +131,9 @@ export default function AboutPage() {
         "@type": "AboutPage",
         "@id": "https://www.techiitfly.com/about#webpage",
         url: "https://www.techiitfly.com/about",
-        name: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
+        name: "About TechIITFly | Web & AI Engineering Studio",
         description:
-          "Meet the three co-founders of techiitfly, a remote web and AI engineering studio serving clients across the US, UK, Europe, and India. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
+          "Meet the co-founders of TechIITFly, a remote web and AI studio for clients in the US, UK, Europe and India. Two IIT Bombay alumni and one from NIT Durgapur.",
         about: {
           "@id": "https://www.techiitfly.com/#organization",
         },
@@ -251,7 +251,7 @@ export default function AboutPage() {
                 marginBottom: "20px",
               }}
             >
-              About techiitfly
+              About TechIITFly
             </h1>
             <p
               style={{
@@ -263,7 +263,7 @@ export default function AboutPage() {
                 margin: "0 0 16px",
               }}
             >
-              techiitfly is a remote engineering studio (headquartered in Pune, India) serving businesses across the US, UK, Europe, and India with fast, mobile-friendly websites, AI chatbots and
+              TechIITFly is a remote engineering studio (headquartered in Pune, India) serving businesses across the US, UK, Europe, and India with fast, mobile-friendly websites, AI chatbots and
               AI-powered platforms for businesses. Our AI chatbots answer your customers from your own documents,
               Google Sheets and website, and our AI platforms put the same idea to work inside your business. Websites
               are fixed-price, and Starter websites go live in 7 days. Three co-founders run the company.
@@ -280,7 +280,7 @@ export default function AboutPage() {
             </p>
           </header>
 
-          {/* techiitfly at a glance */}
+          {/* TechIITFly at a glance */}
           <section style={{ marginBottom: "64px" }}>
             <h2
               style={{
@@ -292,7 +292,7 @@ export default function AboutPage() {
                 marginBottom: "20px",
               }}
             >
-              techiitfly at a glance
+              TechIITFly at a glance
             </h2>
 
             <div

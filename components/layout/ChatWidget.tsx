@@ -519,7 +519,7 @@ export default function ChatWidget() {
               "--bot-accent-glow": persona.accentGlow,
             } as React.CSSProperties
           }
-          aria-label="techiitfly AI Chatbot"
+          aria-label="TechIITFly AI Chatbot"
         >
           {/* Scroll / Wake-Up / High-Five Micro-Reaction Pill */}
           {microNote && !isGreetingVisible && !isChatOpen && (
@@ -533,7 +533,7 @@ export default function ChatWidget() {
             <div className="mascot-speech-bubble" onClick={handleToggleRealChat}>
               <div className="bubble-header">
                 <span className="bubble-bot-tag">
-                  <span className="live-sparkle">{persona.emoji}</span> techiitfly • {persona.badge}
+                  <span className="live-sparkle">{persona.emoji}</span> TechIITFly • {persona.badge}
                 </span>
                 <button
                   type="button"
@@ -581,7 +581,7 @@ export default function ChatWidget() {
               onMouseEnter={() => setIsHovered(true)}
               onMouseLeave={() => setIsHovered(false)}
               aria-label={isChatOpen ? "Close chat" : "Open chat"}
-              title={isChatOpen ? "Close chat" : "Click to chat with techiitfly AI!"}
+              title={isChatOpen ? "Close chat" : "Click to chat with TechIITFly AI!"}
             >
               {/* Sleepy floating Zzz */}
               {isSleepy && !isChatOpen && (

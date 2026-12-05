@@ -1,7 +1,7 @@
 ---
 title: "AI Hallucination Examples: Why Chatbots Make Things Up (and How to Stop It)"
 metaTitle: "AI Hallucination Examples From a Real Chatbot (Day 3)"
-description: "Real AI hallucination examples from our own chatbot: it guessed a visitor's city, then admitted it. Why AI chatbots make things up, and how we stop confident wrong answers."
+description: "Real AI hallucination examples from our own chatbot: it guessed a visitor's city, then admitted it. Why chatbots make things up and how we stop wrong answers."
 date: "2026-12-01"
 updated: "2026-12-01"
 displayUpdated: "December 2026"
@@ -10,7 +10,7 @@ category: "AI & Chatbots"
 cover: "/blog/ai-chatbot-day-3.png"
 coverAlt: "AI hallucination examples: why bots make things up. Day 3 of 45."
 author: "Aditya Chavhan"
-authorRole: "Co-founder, techiitfly"
+authorRole: "Co-founder, TechIITFly"
 faqs:
   - q: "What is an AI hallucination?"
     a: "An AI hallucination is when an AI states something false with the same confidence it uses for facts. It happens because a language model writes the most likely next words; when it's missing a fact, it fills the gap instead of saying it doesn't know."
@@ -20,7 +20,7 @@ faqs:
     a: "An AI model learned patterns from text and doesn't look facts up by itself. If the information isn't given to it when a customer asks, it still answers with something plausible. Prices, dates, places and names are where this goes wrong most."
   - q: "How do you prevent AI hallucinations in a business chatbot?"
     a: "You can't make them impossible, but you can make them rare and visible: answer only from the business's own content, check every number in an answer against that content, ask the visitor a question when the answer depends on them, and review answers visitors mark as unhelpful."
-  - q: "Can techiitfly build an AI chatbot for my business?"
+  - q: "Can TechIITFly build an AI chatbot for my business?"
     a: "Yes. We're building an AI chatbot in public over 45 days that answers customers from your own website, documents and Google Sheets, and checks itself for confident wrong answers. Message us on WhatsApp to get early access."
 ---
 

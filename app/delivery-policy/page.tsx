@@ -10,22 +10,22 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: "Service Delivery Policy",
   description:
-    "Plain-language Service Delivery Policy for techiitfly. We provide digital website and app services with fixed-timeline delivery.",
+    "Plain-language Service Delivery Policy for TechIITFly. We provide digital website and app services with fixed-timeline delivery.",
   alternates: {
     canonical: "/delivery-policy",
   },
   openGraph: buildOpenGraph({
-    title: "Service Delivery Policy | techiitfly",
+    title: "Service Delivery Policy | TechIITFly",
     description:
-      "Plain-language Service Delivery Policy for techiitfly. We provide digital website and app services with fixed-timeline delivery.",
+      "Plain-language Service Delivery Policy for TechIITFly. We provide digital website and app services with fixed-timeline delivery.",
     path: "/delivery-policy",
     image: "/og/legal.png",
-    alt: "techiitfly Service Delivery Policy",
+    alt: "TechIITFly Service Delivery Policy",
   }),
   twitter: buildTwitter({
-    title: "Service Delivery Policy | techiitfly",
+    title: "Service Delivery Policy | TechIITFly",
     description:
-      "Plain-language Service Delivery Policy for techiitfly. We provide digital website and app services with fixed-timeline delivery.",
+      "Plain-language Service Delivery Policy for TechIITFly. We provide digital website and app services with fixed-timeline delivery.",
     image: "/og/legal.png",
   }),
 };
@@ -120,7 +120,7 @@ export default function DeliveryPolicyPage() {
                 margin: 0,
               }}
             >
-              techiitfly provides digital software design, website development, and cloud deployment services. We do
+              TechIITFly provides digital software design, website development, and cloud deployment services. We do
               not manufacture, sell, or ship physical goods. Delivery is completed digitally either by launching the
               project directly on your verified domain name, deploying to your cloud host, or handing over source code
               and digital credentials.

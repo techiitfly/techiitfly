@@ -15,15 +15,15 @@ export const metadata: Metadata = {
     canonical: "/xray",
   },
   openGraph: buildOpenGraph({
-    title: "Compare Your Website With Competitors | techiitfly",
+    title: "Compare Your Website With Competitors | TechIITFly",
     description:
       "Compare your website speed, Core Web Vitals, SEO and AI-readiness against competitors using Google PageSpeed data. Free instant benchmark tool.",
     path: "/xray",
     image: "/og/xray.png",
-    alt: "Compare Your Website With Competitors | techiitfly",
+    alt: "Compare Your Website With Competitors | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Compare Your Website With Competitors | techiitfly",
+    title: "Compare Your Website With Competitors | TechIITFly",
     description:
       "Compare your website speed, Core Web Vitals, SEO and AI-readiness against competitors using Google PageSpeed data. Free instant benchmark tool.",
     image: "/og/xray.png",

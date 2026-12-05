@@ -8,22 +8,22 @@ import { getPageDate } from "@/content/dates";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
-  title: "Pricing — Websites & Mobile Apps at Fixed Prices",
+  title: "Fixed-Price Websites & Mobile Apps | Pricing",
   description:
     "Websites & mobile apps. Delivered on time, at fixed prices. Websites from $499 and mobile apps from $2,999. Free 15-minute consultation.",
   alternates: {
     canonical: "/pricing",
   },
   openGraph: buildOpenGraph({
-    title: "Pricing — Websites & Mobile Apps at Fixed Prices | techiitfly",
+    title: "Fixed-Price Websites & Mobile Apps | Pricing | TechIITFly",
     description:
       "Websites & mobile apps. Delivered on time, at fixed prices. Websites from $499 and mobile apps from $2,999.",
     path: "/pricing",
     image: "/og/pricing.png",
-    alt: "techiitfly Pricing — Websites & Mobile Apps at Fixed Prices",
+    alt: "TechIITFly Fixed-Price Websites & Mobile Apps | Pricing",
   }),
   twitter: buildTwitter({
-    title: "Pricing — Websites & Mobile Apps at Fixed Prices | techiitfly",
+    title: "Fixed-Price Websites & Mobile Apps | Pricing | TechIITFly",
     description:
       "Websites & mobile apps. Delivered on time, at fixed prices. Websites from $499 and mobile apps from $2,999.",
     image: "/og/pricing.png",
@@ -36,7 +36,7 @@ export default function PricingPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Pricing — Websites & Mobile Apps | techiitfly",
+    name: "Pricing — Websites & Mobile Apps | TechIITFly",
     description:
       "Websites & mobile apps. Delivered on time, at fixed prices. Fixed pricing packages starting from $499 for websites and $2,999 for mobile apps.",
     url: `${SITE.siteUrl}/pricing`,

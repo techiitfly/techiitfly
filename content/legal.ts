@@ -22,7 +22,7 @@ export function getLegalText(): {
     sections: LegalSection[];
   };
 } {
-  const parts1_1: string[] = ["techiitfly"];
+  const parts1_1: string[] = ["TechIITFly"];
   if (SITE.legalEntityType && SITE.legalEntityType.trim()) {
     parts1_1.push(SITE.legalEntityType.trim());
   }
@@ -35,7 +35,7 @@ export function getLegalText(): {
   }
   const entity1_1 = parts1_1.join(", ");
 
-  const parts19_4: string[] = ["techiitfly"];
+  const parts19_4: string[] = ["TechIITFly"];
   if (SITE.registeredAddress && SITE.registeredAddress.trim()) {
     parts19_4.push(SITE.registeredAddress.trim());
   }
@@ -48,7 +48,7 @@ export function getLegalText(): {
       number: "1",
       title: "About these Terms",
       paragraphs: [
-        `1.1 These Terms & Conditions ("Terms") apply to the website techiitfly.com (the "Website") and to all services and products provided by ${entity1_1} ("techiitfly", "we", "us").`,
+        `1.1 These Terms & Conditions ("Terms") apply to the website techiitfly.com (the "Website") and to all services and products provided by ${entity1_1} ("TechIITFly", "we", "us").`,
         `1.2 By using the Website, booking a consultation, accepting a quote, or paying an advance, you ("Client", "you") agree to these Terms.`,
         `1.3 If a signed quote or project agreement conflicts with these Terms, the signed document applies for that project.`,
       ],
@@ -229,10 +229,10 @@ export function getLegalText(): {
       number: "16",
       title: "Our product (Mathsy Meet)",
       paragraphs: [
-        `16.1 Mathsy Meet is a software product owned by techiitfly. Using it does not transfer ownership of the software to you.`,
+        `16.1 Mathsy Meet is a software product owned by TechIITFly. Using it does not transfer ownership of the software to you.`,
         `16.2 Access is licensed, not sold, under a separate subscription or licence agreement that sets out pricing, usage limits, support and data terms. That agreement applies in addition to these Terms.`,
         `16.3 Free demos, trials and walkthroughs are provided as-is and may be changed or ended at any time.`,
-        `16.4 Custom features. Solo Tutor and Pro Tutor subscribers can request custom features, which are quoted and charged separately. For the Academy plan, custom features are included as agreed in writing during onboarding. Custom features become part of Mathsy Meet and remain owned by techiitfly, unless we agree otherwise in writing.`,
+        `16.4 Custom features. Solo Tutor and Pro Tutor subscribers can request custom features, which are quoted and charged separately. For the Academy plan, custom features are included as agreed in writing during onboarding. Custom features become part of Mathsy Meet and remain owned by TechIITFly, unless we agree otherwise in writing.`,
       ],
     },
     {
@@ -271,7 +271,7 @@ export function getLegalText(): {
     termsVersion: SITE.termsVersion,
     lastUpdated: "5 October 2026",
     intro:
-      "These Terms explain how techiitfly works with its customers: what we deliver, when, what it costs, and what happens if something goes wrong. Please read them before booking a project or using our products.",
+      "These Terms explain how TechIITFly works with its customers: what we deliver, when, what it costs, and what happens if something goes wrong. Please read them before booking a project or using our products.",
     sections,
     refundPolicy: {
       title: "Refund & Cancellation Policy",

@@ -1,7 +1,7 @@
 ---
 title: "How to Add an AI Chatbot to Your Business Website: A Practical Plan"
 metaTitle: "How to Add an AI Chatbot to a Business Website"
-description: "A practical guide to adding an AI chatbot to a business website: choose a use case, prepare trusted content, scope integrations, plan human handoff and test before launch."
+description: "A practical guide to adding an AI chatbot to your business website: pick a use case, prepare trusted content, scope integrations, plan human handoff and test."
 date: "2026-12-05"
 updated: "2026-12-05"
 displayUpdated: "December 2026"

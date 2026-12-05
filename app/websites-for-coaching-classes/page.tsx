@@ -19,15 +19,15 @@ export const metadata: Metadata = {
     canonical: "/websites-for-coaching-classes",
   },
   openGraph: buildOpenGraph({
-    title: "Websites for Coaching Classes & Tutors | techiitfly",
+    title: "Websites for Coaching Classes & Tutors | TechIITFly",
     description:
       "Website design for coaching institutes and educators. Batch timings, teacher profiles, syllabus downloads, and direct admission inquiries.",
     path: "/websites-for-coaching-classes",
     image: "/og/industry-coaching.png",
-    alt: "Websites for Coaching Classes & Tutors | techiitfly",
+    alt: "Websites for Coaching Classes & Tutors | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Websites for Coaching Classes & Tutors | techiitfly",
+    title: "Websites for Coaching Classes & Tutors | TechIITFly",
     description:
       "Website design for coaching institutes and educators. Batch timings, teacher profiles, syllabus downloads, and direct admission inquiries.",
     image: "/og/industry-coaching.png",
@@ -190,7 +190,7 @@ export default function CoachingClassesPage() {
               <span>↗</span>
             </a>
             <a
-              href={getWhatsAppUrl("Hi techiitfly, I'd like to discuss a website for my coaching classes.")}
+              href={getWhatsAppUrl("Hi TechIITFly, I'd like to discuss a website for my coaching classes.")}
               target="_blank"
               rel="noopener noreferrer"
               style={{

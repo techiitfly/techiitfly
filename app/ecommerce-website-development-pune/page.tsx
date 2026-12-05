@@ -30,7 +30,7 @@ export const metadata: Metadata = {
       "Ecommerce website development company in Pune. Online stores with payment gateway and admin dashboard from $1,999, live in 14–21 days. Free 15-minute call.",
     path: "/ecommerce-website-development-pune",
     image: "/og/industry-pune.png",
-    alt: "Ecommerce Website Development in Pune | techiitfly",
+    alt: "Ecommerce Website Development in Pune | TechIITFly",
   }),
   twitter: buildTwitter({
     title: "Ecommerce Website Development in Pune | From $1,999",
@@ -281,7 +281,7 @@ export default function EcommercePunePage() {
               margin: "0 auto 20px",
             }}
           >
-            techiitfly is an ecommerce website development company in Pune. We build online stores with a payment
+            TechIITFly is an ecommerce website development company in Pune. We build online stores with a payment
             gateway, an admin dashboard and advanced SEO, at a fixed price. Online stores start at $1,999 (excluding
             GST) and go live in 14–21 days.
           </p>
@@ -646,7 +646,7 @@ export default function EcommercePunePage() {
           </div>
         </section>
 
-        {/* Why Pune businesses choose techiitfly */}
+        {/* Why Pune businesses choose TechIITFly */}
         <section
           style={{
             padding: "80px 24px",
@@ -667,7 +667,7 @@ export default function EcommercePunePage() {
                   marginBottom: "12px",
                 }}
               >
-                Why Pune businesses choose techiitfly
+                Why Pune businesses choose TechIITFly
               </h2>
             </div>
 

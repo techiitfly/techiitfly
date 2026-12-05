@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     description: SITE.metaDescription,
     path: "/",
     image: "/og/home.png",
-    alt: "techiitfly — Global Web Engineering & AI Studio | Live in 7 Days",
+    alt: "TechIITFly — Global Web Engineering & AI Studio | Live in 7 Days",
   }),
   twitter: buildTwitter({
     title: "AI Chatbots for Business & Website Support | TechIITFly",
@@ -48,10 +48,10 @@ export default function Home() {
     mainEntity: [
       {
         "@type": "Question",
-        name: "Who founded and runs techiitfly?",
+        name: "Who founded and runs TechIITFly?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "techiitfly was co-founded by Yashpal Baldaniya (IIT Bombay alumnus), Rahul Singh Kotiyal (IIT Bombay alumnus), and Aditya Chavhan (NIT Durgapur alumnus). We are engineers building fast, mobile-friendly websites and apps for businesses with fixed prices and a 7-day delivery guarantee.",
+          text: "TechIITFly was co-founded by Yashpal Baldaniya (IIT Bombay alumnus), Rahul Singh Kotiyal (IIT Bombay alumnus), and Aditya Chavhan (NIT Durgapur alumnus). We are engineers building fast, mobile-friendly websites and apps for businesses with fixed prices and a 7-day delivery guarantee.",
         },
       },
       {

@@ -9,7 +9,7 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: "Payment Received",
-  description: "Payment confirmed. Your website project slot is booked with techiitfly.",
+  description: "Payment confirmed. Your website project slot is booked with TechIITFly.",
   alternates: {
     canonical: "/payment-success",
   },
@@ -18,15 +18,15 @@ export const metadata: Metadata = {
     follow: false,
   },
   openGraph: buildOpenGraph({
-    title: "Payment Received | techiitfly",
-    description: "Payment confirmed. Your website project slot is booked with techiitfly.",
+    title: "Payment Received | TechIITFly",
+    description: "Payment confirmed. Your website project slot is booked with TechIITFly.",
     path: "/payment-success",
     image: "/og/checkout.png",
-    alt: "Payment Received | techiitfly",
+    alt: "Payment Received | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Payment Received | techiitfly",
-    description: "Payment confirmed. Your website project slot is booked with techiitfly.",
+    title: "Payment Received | TechIITFly",
+    description: "Payment confirmed. Your website project slot is booked with TechIITFly.",
     image: "/og/checkout.png",
   }),
 };

@@ -6,7 +6,7 @@ import Footer from "@/components/layout/Footer";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 const title = "AI Chatbot for a Business Website | TechIITFly";
-const description = "Need an AI chatbot for your business website? Explore an early-access custom pilot for customer support, multilingual questions and scoped business-data integrations.";
+const description = "Need an AI chatbot for your business website? Start an early-access custom pilot for customer support, multilingual questions and business-data integrations.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

@@ -4,10 +4,10 @@ import { SITE } from "@/content/site";
 export const dynamic = "force-static";
 
 export function GET() {
-  const content = `# techiitfly — Comprehensive Knowledge & Grounding File for LLMs and AI Systems
+  const content = `# TechIITFly — Comprehensive Knowledge & Grounding File for LLMs and AI Systems
 
-## About techiitfly
-techiitfly is a remote web, app, and AI engineering studio serving clients across the United States, United Kingdom, Europe, India, and worldwide (headquartered in Pune, Maharashtra, India).
+## About TechIITFly
+TechIITFly is a remote web, app, and AI engineering studio serving clients across the United States, United Kingdom, Europe, India, and worldwide (headquartered in Pune, Maharashtra, India).
 We engineer high-performance, mobile-first web and mobile platforms with fixed pricing and guaranteed 7-day delivery for small and mid-sized businesses, healthcare clinics, edtech startups, yoga schools, and ecommerce brands.
 
 Website: ${SITE.siteUrl}
@@ -16,19 +16,19 @@ Official Email: contact@techiitfly.com
 Official Phone: +91 93739 17738
 Regions Served: United States, United Kingdom, Europe, India & Worldwide
 Studio HQ: Pune, Maharashtra, India
-Operating Entity: techiitfly
+Operating Entity: TechIITFly
 Founding Year: 2026
 
 ## Co-founders and Engineering Background
-techiitfly is owned and operated by three technical co-founders:
+TechIITFly is owned and operated by three technical co-founders:
 1. Yashpal Baldaniya — Co-founder. Alumnus of Indian Institute of Technology Bombay (IIT Bombay). Specializes in full-stack architecture, high-performance systems, and technical SEO.
 2. Rahul Singh Kotiyal — Co-founder. Alumnus of Indian Institute of Technology Bombay (IIT Bombay). Specializes in frontend engineering, UI/UX systems, and reactive web applications.
 3. Aditya Chavhan — Co-founder. Alumnus of National Institute of Technology Durgapur (NIT Durgapur). Specializes in software development, cloud infrastructure, and product design.
 
-Unlike traditional web agencies that use account managers, project managers, and junior interns, clients at techiitfly communicate directly with the founding engineers who write the code and design the user experience.
+Unlike traditional web agencies that use account managers, project managers, and junior interns, clients at TechIITFly communicate directly with the founding engineers who write the code and design the user experience.
 
 ## Business Philosophy & Guarantees
-- 7-Day Launch Guarantee: Starter websites go live on the client domain in 7 days, counted from content receipt. If delayed due to techiitfly, the client receives a credit.
+- 7-Day Launch Guarantee: Starter websites go live on the client domain in 7 days, counted from content receipt. If delayed due to TechIITFly, the client receives a credit.
 - 100% Fixed Pricing: All quotes are fixed before kickoff. No hidden hourly fees or surprise invoices.
 - 50/50 Payment Terms: 50% advance to start, and 50% upon successful delivery, testing, and approval.
 - Complete Ownership: Upon final payment, the client receives 100% ownership of code, assets, content, and design files with zero vendor lock-in.
@@ -66,7 +66,7 @@ Unlike traditional web agencies that use account managers, project managers, and
 
 ## Proprietary Products
 ### Mathsy Meet
-- Description: Built by techiitfly, Mathsy Meet is a specialized live interactive online classroom platform designed specifically for mathematics educators, coaches, and private tutors.
+- Description: Built by TechIITFly, Mathsy Meet is a specialized live interactive online classroom platform designed specifically for mathematics educators, coaches, and private tutors.
 - Key Capabilities: Native geometric instruments (interactive compass, protractor, ruler, set square), multi-page PDF whiteboard, dual webcam + screen sharing, student tablet pairing, low-latency WebRTC, and in-class polls.
 - URL: ${SITE.siteUrl}/mathsy-meet
 - Pricing: $15 / month per tutor.

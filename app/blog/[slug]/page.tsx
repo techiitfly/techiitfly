@@ -39,7 +39,7 @@ export async function generateMetadata({
       description: post.description,
       path: `/blog/${post.slug}`,
       image: post.cover || "/og/home.png",
-      alt: post.coverAlt || `${exactTitle} | techiitfly`,
+      alt: post.coverAlt || `${exactTitle} | TechIITFly`,
       type: "article",
     }),
     twitter: buildTwitter({
@@ -155,7 +155,7 @@ export default async function BlogPostPage({
       : {
           "@type": "ProfessionalService",
           "@id": "https://www.techiitfly.com/#organization",
-          name: "techiitfly",
+          name: "TechIITFly",
         },
     ...(post.cover ? { image: `${SITE.siteUrl}${post.cover}` } : {}),
     publisher: {
@@ -408,7 +408,7 @@ export default async function BlogPostPage({
                   color: "var(--text)",
                 }}
               >
-                {post.author ? `${post.author} · ${post.authorRole || "techiitfly"}` : "techiitfly"}
+                {post.author ? `${post.author} · ${post.authorRole || "TechIITFly"}` : "TechIITFly"}
               </span>
               <div
                 style={{
@@ -553,7 +553,7 @@ export default async function BlogPostPage({
                           location={`blog_${post.slug}`}
                           message={
                             post.category === "AI & Chatbots"
-                              ? "Hi techiitfly, I read your AI chatbot series and have a question."
+                              ? "Hi TechIITFly, I read your AI chatbot series and have a question."
                               : undefined
                           }
                         />
@@ -932,7 +932,7 @@ export default async function BlogPostPage({
                   marginBottom: "4px",
                 }}
               >
-                About techiitfly
+                About TechIITFly
               </div>
               <p
                 style={{

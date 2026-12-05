@@ -14,15 +14,15 @@ export const metadata: Metadata = {
     canonical: "/blog",
   },
   openGraph: buildOpenGraph({
-    title: "Blog | techiitfly",
+    title: "Blog | TechIITFly",
     description:
       "Guides on websites, apps and AI for small businesses, plus our build-in-public series on creating an AI chatbot.",
     path: "/blog",
     image: "/og/home.png",
-    alt: "techiitfly Blog",
+    alt: "TechIITFly Blog",
   }),
   twitter: buildTwitter({
-    title: "Blog | techiitfly",
+    title: "Blog | TechIITFly",
     description:
       "Guides on websites, apps and AI for small businesses, plus our build-in-public series on creating an AI chatbot.",
     image: "/og/home.png",

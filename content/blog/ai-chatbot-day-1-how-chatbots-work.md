@@ -1,7 +1,7 @@
 ---
 title: "Everyone Is Using AI Chatbots. Almost Nobody Knows How They Actually Work."
-metaTitle: "How AI Chatbots Actually Work, Explained Simply (Day 1 of 45)"
-description: "Day 1 of our 45-day series on building our own AI chatbot. What an AI app is, why a chatbot is autocomplete on a huge scale, and why that matters for your business."
+metaTitle: "How AI Chatbots Actually Work, Explained Simply (Day 1)"
+description: "Day 1 of our 45-day series on building an AI chatbot: what an AI app is, why a chatbot is autocomplete at huge scale, and why it matters for your business."
 date: "2026-11-29"
 updated: "2026-11-29"
 displayUpdated: "November 2026"
@@ -10,19 +10,19 @@ category: "AI & Chatbots"
 cover: "/blog/ai-chatbot-day-1.png"
 coverAlt: "Day 1 of 45: Everyone is using AI chatbots. Almost nobody knows how they actually work."
 author: "Aditya Chavhan"
-authorRole: "Co-founder, techiitfly"
+authorRole: "Co-founder, TechIITFly"
 faqs:
   - q: "How does an AI chatbot work, in simple terms?"
     a: "A chatbot works like autocomplete on a very large scale. It has learned from a huge amount of text and writes its answer one small piece at a time by predicting what should come next."
   - q: "Why do AI chatbots give wrong answers about a business?"
     a: "A general chatbot predicts what sounds right, not what is right. It has never seen a business's price list or policies, so it guesses unless it is given the business's own information."
-  - q: "Is the techiitfly AI chatbot available yet?"
+  - q: "Is the TechIITFly AI chatbot available yet?"
     a: "Not yet. The core works in our test setup, and we are building it in public over 45 days. Message us on WhatsApp to get early access when it opens."
 ---
 
 I'm building one right now, and for the next 45 days I'll show you exactly how, mistakes included.
 
-Hi, I'm Aditya, a co-founder of techiitfly. We build websites and platforms for businesses, and now we're building our own AI chatbot. I've decided to do it in public. Every day for 45 days I'll write one short post about one piece of it, in plain words, without the jargon.
+Hi, I'm Aditya, a co-founder of TechIITFly. We build websites and platforms for businesses, and now we're building our own AI chatbot. I've decided to do it in public. Every day for 45 days I'll write one short post about one piece of it, in plain words, without the jargon.
 
 Why? Because most business owners I talk to are in one of two camps. Some think AI chatbots are magic. Others think they're useless. Both camps are a little wrong, and both are about to make expensive decisions. So let's start at the very beginning.
 
@@ -46,7 +46,7 @@ It does this so well that it feels like a conversation. But here's the part most
 
 That one fact shapes everything we're building.
 
-## What we're building at techiitfly
+## What we're building at TechIITFly
 
 Our chatbot is meant to stop guessing. A business gives it instructions (how to talk, what to say, what never to say) and its own information: PDFs, Word files, spreadsheets, Google Sheets and Docs, and its website. The bot answers from that information, and when the information changes, the bot keeps up on its own.
 

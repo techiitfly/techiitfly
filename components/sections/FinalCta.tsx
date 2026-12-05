@@ -84,7 +84,7 @@ export default function FinalCta() {
 
           {/* 2. WhatsApp */}
           <a
-            href={getWhatsAppHref("Hi techiitfly, I'd like to discuss a website project.")}
+            href={getWhatsAppHref("Hi TechIITFly, I'd like to discuss a website project.")}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackEvent("whatsapp_click", "final_cta")}
@@ -153,7 +153,7 @@ export default function FinalCta() {
           </a>
         </div>
 
-        {/* Line under: "Also from techiitfly: Mathsy Meet, an online classroom for maths tutors →" */}
+        {/* Line under: "Also from TechIITFly: Mathsy Meet, an online classroom for maths tutors →" */}
         <div
           style={{
             paddingTop: "24px",

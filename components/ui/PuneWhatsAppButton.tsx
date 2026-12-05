@@ -22,7 +22,7 @@ export default function PuneWhatsAppButton({
     action === "consult"
       ? getConsultUrl()
       : getWhatsAppUrl(
-          message || "Hi techiitfly, I'm looking for a web design company in Pune."
+          message || "Hi TechIITFly, I'm looking for a web design company in Pune."
         );
 
   const handleClick = () => {

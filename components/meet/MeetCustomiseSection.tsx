@@ -6,7 +6,7 @@ import { trackEvent } from "@/lib/tracking";
 export default function MeetCustomiseSection() {
   const phone = SITE.phoneRaw.replace(/[^0-9]/g, "");
   const waHref = `https://wa.me/${phone}?text=${encodeURIComponent(
-    "Hi techiitfly, I'd like a custom feature in Mathsy Meet: "
+    "Hi TechIITFly, I'd like a custom feature in Mathsy Meet: "
   )}`;
 
   const examples = [

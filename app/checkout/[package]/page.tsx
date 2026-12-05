@@ -23,8 +23,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { package: slug } = await params;
   const name =
     slug === "starter" ? "Starter" : slug === "business" ? "Business" : slug === "premium" ? "Premium" : "Website";
-  const title = `Book ${name} Website Package | techiitfly`;
-  const description = `Book your ${name} website project with techiitfly. Fixed price, 7-day turnaround, and transparent terms.`;
+  const title = `Book ${name} Website Package | TechIITFly`;
+  const description = `Book your ${name} website project with TechIITFly. Fixed price, 7-day turnaround, and transparent terms.`;
 
   return {
     title: `Book ${name} Website Package`,

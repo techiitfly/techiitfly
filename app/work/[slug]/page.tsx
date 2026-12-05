@@ -30,7 +30,7 @@ export async function generateMetadata({
       ? "Mathsy Learning Platform Case Study"
       : `${project.title} Website Case Study`;
   const ogImage = `/og/work-${project.slug}.png`;
-  const ogTitle = `${pageTitle} | techiitfly`;
+  const ogTitle = `${pageTitle} | TechIITFly`;
 
   return {
     title: pageTitle,
@@ -43,7 +43,7 @@ export async function generateMetadata({
       description: project.summary,
       path: `/work/${project.slug}`,
       image: ogImage,
-      alt: `${pageTitle} | techiitfly`,
+      alt: `${pageTitle} | TechIITFly`,
       type: "article",
     }),
     twitter: buildTwitter({

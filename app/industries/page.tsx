@@ -9,22 +9,22 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 import YogaZenAnimation from "@/components/yoga/YogaZenAnimation";
 
 export const metadata: Metadata = {
-  title: "Websites for Ecommerce, Yoga, Clinics & Coaching Classes",
+  title: "Websites for Ecommerce, Yoga, Clinics, Coaching",
   description:
     "Websites for ecommerce stores, yoga schools, dental clinics, and coaching classes. Fast delivery, fixed prices, and direct WhatsApp lead capture.",
   alternates: {
     canonical: "/industries",
   },
   openGraph: buildOpenGraph({
-    title: "Websites for Ecommerce, Yoga, Clinics & Coaching Classes | techiitfly",
+    title: "Websites for Ecommerce, Yoga, Clinics, Coaching | TechIITFly",
     description:
       "Websites for ecommerce stores, yoga schools, dental clinics, and coaching classes. Fast delivery, fixed prices, and direct WhatsApp lead capture.",
     path: "/industries",
     image: "/og/home.png",
-    alt: "Websites for Every Industry | techiitfly",
+    alt: "Websites for Every Industry | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Websites for Ecommerce, Yoga, Clinics & Coaching Classes | techiitfly",
+    title: "Websites for Ecommerce, Yoga, Clinics, Coaching | TechIITFly",
     description:
       "Websites for ecommerce stores, yoga schools, dental clinics, and coaching classes. Fast delivery, fixed prices, and direct WhatsApp lead capture.",
     image: "/og/home.png",
@@ -527,7 +527,7 @@ export default function IndustriesPage() {
                 Book a free call ↗
               </a>
               <a
-                href={getWhatsAppUrl("Hi techiitfly, I have a question about a website for my business.")}
+                href={getWhatsAppUrl("Hi TechIITFly, I have a question about a website for my business.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

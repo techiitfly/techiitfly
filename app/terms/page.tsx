@@ -10,22 +10,22 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "Plain-language Terms & Conditions for techiitfly website and app development services, project timelines, deliverables, and payment policies.",
+    "Plain-language Terms & Conditions for TechIITFly website and app development services, project timelines, deliverables, and payment policies.",
   alternates: {
     canonical: "/terms",
   },
   openGraph: buildOpenGraph({
-    title: "Terms & Conditions | techiitfly",
+    title: "Terms & Conditions | TechIITFly",
     description:
-      "Plain-language Terms & Conditions for techiitfly website and app development services, project timelines, deliverables, and payment policies.",
+      "Plain-language Terms & Conditions for TechIITFly website and app development services, project timelines, deliverables, and payment policies.",
     path: "/terms",
     image: "/og/legal.png",
-    alt: "techiitfly Terms & Conditions",
+    alt: "TechIITFly Terms & Conditions",
   }),
   twitter: buildTwitter({
-    title: "Terms & Conditions | techiitfly",
+    title: "Terms & Conditions | TechIITFly",
     description:
-      "Plain-language Terms & Conditions for techiitfly website and app development services, project timelines, deliverables, and payment policies.",
+      "Plain-language Terms & Conditions for TechIITFly website and app development services, project timelines, deliverables, and payment policies.",
     image: "/og/legal.png",
   }),
 };
@@ -36,9 +36,9 @@ export default function TermsPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Terms & Conditions | techiitfly",
+    name: "Terms & Conditions | TechIITFly",
     description:
-      "Plain-language Terms & Conditions for techiitfly website and app development services, project timelines, deliverables, and payment policies.",
+      "Plain-language Terms & Conditions for TechIITFly website and app development services, project timelines, deliverables, and payment policies.",
     url: `${SITE.siteUrl}/terms`,
     dateModified: pageDate.iso,
   };

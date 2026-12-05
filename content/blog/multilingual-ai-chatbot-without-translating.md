@@ -13,7 +13,7 @@ video: "/blog/ai-chatbot-day-4-demo.mp4"
 videoPoster: "/blog/ai-chatbot-day-4-poster.jpg"
 videoDuration: "PT1M1S"
 author: "Aditya Chavhan"
-authorRole: "Co-founder, techiitfly"
+authorRole: "Co-founder, TechIITFly"
 ---
 
 Yesterday on [Day 3](/blog/ai-hallucination-examples), someone asked our test chatbot one simple question: "Can you speak French?"

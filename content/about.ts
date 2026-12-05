@@ -1,4 +1,4 @@
-// Founder bio & story for techiitfly
+// Founder bio & story for TechIITFly
 // When story or photo is empty, the founder block is cleanly hidden in the UI.
 export const founderName = "Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan";
 export const founderPhoto: string = ""; // e.g. "/images/aditya.webp"

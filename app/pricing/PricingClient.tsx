@@ -13,7 +13,7 @@ function TechiitflyLogo({ size = 36 }: { size?: number }) {
       viewBox="0 0 150 150"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      aria-label="techiitfly logo"
+      aria-label="TechIITFly logo"
     >
       <defs>
         <linearGradient id="tf-box" x1="0" y1="0" x2="1" y2="1">
@@ -55,7 +55,7 @@ import MeetPlanCards from "@/components/meet/MeetPlanCards";
 // ─── WhatsApp number ──────────────────────────────────────────────────────────
 const WHATSAPP = SITE.phone.replace(/[^0-9]/g, "");
 function waLink(plan: string) {
-  const msg = `Hi techiitfly, I'm interested in: ${plan}`;
+  const msg = `Hi TechIITFly, I'm interested in: ${plan}`;
   return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 }
 
@@ -417,7 +417,7 @@ function PlanCard({ plan, index }: { plan: Plan; index: number }) {
         <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
           <a
             href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
-              `Hi techiitfly, I'm interested in a mobile app — ${plan.name}.`
+              `Hi TechIITFly, I'm interested in a mobile app — ${plan.name}.`
             )}`}
             target="_blank"
             rel="noopener noreferrer"
@@ -991,7 +991,7 @@ export default function PricingClient() {
                           {/* WhatsApp CTA: Book this */}
                           <a
                             href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
-                              `Hi techiitfly, I'd like the ${plan.name}.`
+                              `Hi TechIITFly, I'd like the ${plan.name}.`
                             )}`}
                             target="_blank"
                             rel="noopener noreferrer"
@@ -1697,7 +1697,7 @@ export default function PricingClient() {
                   color: "var(--text)",
                 }}
               >
-                techiit<span style={{ color: "var(--accent)" }}>fly</span>
+                TechIIT<span style={{ color: "var(--accent)" }}>Fly</span>
               </span>
             </div>
 
@@ -1754,7 +1754,7 @@ export default function PricingClient() {
               </motion.a>
               {SITE.contactEmail && (
                 <a
-                  href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Project enquiry — techiitfly")}`}
+                  href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Project enquiry — TechIITFly")}`}
                   style={{
                     display: "inline-flex",
                     alignItems: "center",

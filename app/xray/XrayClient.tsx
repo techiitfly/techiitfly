@@ -644,7 +644,7 @@ export default function XrayClient() {
     const u = userSite ? userSite.domain : normalizeDomain(userUrl) || "my website";
     const compCount = rankedSites.filter((s) => !s.isUser).length;
     const rankText = userRank > 0 ? `I rank #${userRank}.` : "I want to improve it.";
-    const msg = `Hi techiitfly, I compared my site ${u} with ${compCount} competitor${
+    const msg = `Hi TechIITFly, I compared my site ${u} with ${compCount} competitor${
       compCount === 1 ? "" : "s"
     } on Site X-Ray. ${rankText} Can you help?`;
     return `https://wa.me/919373917738?text=${encodeURIComponent(msg)}`;
@@ -780,7 +780,7 @@ export default function XrayClient() {
           <div className="print-header">
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
               <div style={{ fontSize: "1.8rem", margin: 0, fontWeight: 700 }}>
-                techiitfly · Site X-Ray Benchmark Dossier
+                TechIITFly · Site X-Ray Benchmark Dossier
               </div>
               <span style={{ fontSize: "0.9rem", color: "#666" }}>
                 Audited: {new Date().toLocaleDateString()}
@@ -1517,7 +1517,7 @@ export default function XrayClient() {
                                   </span>
                                   <a
                                     href={`https://wa.me/919373917738?text=${encodeURIComponent(
-                                      `Hi techiitfly, PageSpeed couldn't test ${site.domain}. Can you run a manual audit for me?`
+                                      `Hi TechIITFly, PageSpeed couldn't test ${site.domain}. Can you run a manual audit for me?`
                                     )}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
@@ -1660,7 +1660,7 @@ export default function XrayClient() {
                           <div style={{ marginTop: "8px" }}>
                             <a
                               href={`https://wa.me/919373917738?text=${encodeURIComponent(
-                                `Hi techiitfly, PageSpeed couldn't test ${site.domain}. Can you run a manual audit for me?`
+                                `Hi TechIITFly, PageSpeed couldn't test ${site.domain}. Can you run a manual audit for me?`
                               )}`}
                               target="_blank"
                               rel="noopener noreferrer"
@@ -2253,7 +2253,7 @@ export default function XrayClient() {
                       margin: "0 0 16px",
                     }}
                   >
-                    techiitfly Engineering Standard
+                    TechIITFly Engineering Standard
                   </h3>
 
                   <div style={{ display: "flex", gap: "14px", marginBottom: "18px" }}>

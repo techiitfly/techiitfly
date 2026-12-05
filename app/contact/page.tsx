@@ -10,22 +10,22 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with techiitfly. Fixed-price websites, AI chatbots, and web applications for clients across the US, UK, Europe, and India.",
+    "Get in touch with TechIITFly. Fixed-price websites, AI chatbots, and web applications for clients across the US, UK, Europe, and India.",
   alternates: {
     canonical: "/contact",
   },
   openGraph: buildOpenGraph({
-    title: "Contact Us | techiitfly",
+    title: "Contact Us | TechIITFly",
     description:
-      "Get in touch with techiitfly. Fixed-price websites, AI chatbots, and web applications for clients across the US, UK, Europe, and India.",
+      "Get in touch with TechIITFly. Fixed-price websites, AI chatbots, and web applications for clients across the US, UK, Europe, and India.",
     path: "/contact",
     image: "/og/contact.png",
-    alt: "Contact techiitfly",
+    alt: "Contact TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Contact Us | techiitfly",
+    title: "Contact Us | TechIITFly",
     description:
-      "Get in touch with techiitfly. Fixed-price websites, AI chatbots, and web applications for clients across the US, UK, Europe, and India.",
+      "Get in touch with TechIITFly. Fixed-price websites, AI chatbots, and web applications for clients across the US, UK, Europe, and India.",
     image: "/og/contact.png",
   }),
 };

@@ -21,7 +21,7 @@ export default function PaymentSuccessClient() {
     });
   }, [amount, paymentId]);
 
-  const whatsappMessage = "Hi techiitfly, I've paid the booking advance. Sending my content now.";
+  const whatsappMessage = "Hi TechIITFly, I've paid the booking advance. Sending my content now.";
   const whatsappUrl = `https://wa.me/${SITE.phoneRaw.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
     whatsappMessage
   )}`;
@@ -79,7 +79,7 @@ export default function PaymentSuccessClient() {
             margin: "0 auto",
           }}
         >
-          Thank you for trusting techiitfly. We have received your advance payment and your project is scheduled for
+          Thank you for trusting TechIITFly. We have received your advance payment and your project is scheduled for
           kickoff.
         </p>
       </div>
@@ -336,7 +336,7 @@ export default function PaymentSuccessClient() {
             textDecoration: "none",
           }}
         >
-          ← Return to techiitfly Home
+          ← Return to TechIITFly Home
         </Link>
       </div>
     </div>

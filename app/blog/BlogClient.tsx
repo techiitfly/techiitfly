@@ -393,7 +393,7 @@ function BlogListDisplay({ posts, selectedCategory }: BlogListProps) {
                         color: "var(--muted)",
                       }}
                     >
-                      By the techiitfly team
+                      By the TechIITFly team
                     </span>
                   </div>
 

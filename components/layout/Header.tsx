@@ -206,7 +206,7 @@ export default function Header() {
     >
       {/* Logo */}
       <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "10px" }}>
-        {/* techiitfly logo icon */}
+        {/* TechIITFly logo icon */}
         <svg width="30" height="30" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
           <defs>
             <linearGradient id="hdr-box" x1="0" y1="0" x2="1" y2="1">
@@ -232,7 +232,7 @@ export default function Header() {
             letterSpacing: "-0.03em",
           }}
         >
-          techiit<span style={{ color: "var(--accent)" }}>fly</span>
+          TechIIT<span style={{ color: "var(--accent)" }}>Fly</span>
         </span>
       </Link>
 

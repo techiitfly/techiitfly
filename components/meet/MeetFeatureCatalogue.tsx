@@ -89,7 +89,7 @@ export default function MeetFeatureCatalogue() {
   ];
 
   const requestFeatureUrl = getWhatsAppUrl(
-    "Hi techiitfly, I have a feature request for Mathsy Meet."
+    "Hi TechIITFly, I have a feature request for Mathsy Meet."
   );
 
   return (
@@ -160,7 +160,7 @@ export default function MeetFeatureCatalogue() {
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
           <div>
             <div style={{ fontSize: "1.8rem", fontWeight: 700, margin: 0, color: "#111827" }}>
-              techiitfly · Mathsy Meet
+              TechIITFly · Mathsy Meet
             </div>
             <p style={{ margin: "4px 0 0", color: "#4b5563", fontSize: "0.95rem" }}>
               Complete Feature Catalogue &amp; Roadmap

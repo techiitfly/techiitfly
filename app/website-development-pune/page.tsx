@@ -33,7 +33,7 @@ export const metadata: Metadata = {
       "Web design and development company in Pune. Fixed-price websites live in 7 days, from $499. Free 15-minute consultation. Get a quote today.",
     path: "/website-development-pune",
     image: "/og/industry-pune.png",
-    alt: "Web Design & Development Company in Pune | techiitfly",
+    alt: "Web Design & Development Company in Pune | TechIITFly",
   }),
   twitter: buildTwitter({
     title: "Web Design & Development Company in Pune | From $499",
@@ -281,7 +281,7 @@ export default function PuneWebDevPage() {
               margin: "0 auto 16px",
             }}
           >
-            techiitfly is a <strong>web design company in Pune</strong> and full-service{" "}
+            TechIITFly is a <strong>web design company in Pune</strong> and full-service{" "}
             <strong>website development company in Pune</strong>. We build fast, mobile-friendly websites for
             businesses at fixed prices, and Starter websites go live in 7 days. Prices start at $499 (excluding
             GST).
@@ -330,7 +330,7 @@ export default function PuneWebDevPage() {
               text="Chat on WhatsApp"
               variant="secondary"
               action="whatsapp"
-              message="Hi techiitfly, I'm looking for a web design company in Pune."
+              message="Hi TechIITFly, I'm looking for a web design company in Pune."
               location="pune_hero_whatsapp"
             />
           </div>
@@ -521,7 +521,7 @@ export default function PuneWebDevPage() {
                     text={`Choose ${pkg.name}`}
                     variant={pkg.id === "business" ? "primary" : "secondary"}
                     action="whatsapp"
-                    message={`Hi techiitfly, I'm interested in the ${pkg.name} website package in Pune.`}
+                    message={`Hi TechIITFly, I'm interested in the ${pkg.name} website package in Pune.`}
                     location={`pune_pkg_${pkg.id}`}
                   />
                 </div>
@@ -648,7 +648,7 @@ export default function PuneWebDevPage() {
           </div>
         </section>
 
-        {/* Why Pune businesses choose techiitfly */}
+        {/* Why Pune businesses choose TechIITFly */}
         <section
           style={{
             padding: "80px 24px",
@@ -670,7 +670,7 @@ export default function PuneWebDevPage() {
                   marginBottom: "12px",
                 }}
               >
-                Why Pune businesses choose techiitfly
+                Why Pune businesses choose TechIITFly
               </h2>
               <p
                 style={{
@@ -1008,7 +1008,7 @@ export default function PuneWebDevPage() {
                 text="Chat on WhatsApp"
                 variant="primary"
                 action="whatsapp"
-                message="Hi techiitfly, I'd like to get a fixed quote for website development in Pune."
+                message="Hi TechIITFly, I'd like to get a fixed quote for website development in Pune."
                 location="pune_bottom_quote"
               />
             </div>
