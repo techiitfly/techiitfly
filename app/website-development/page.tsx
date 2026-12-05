@@ -76,6 +76,7 @@ const industries: [string, string][] = [
 ];
 
 const guides: [string, string][] = [
+  ["How much does a small business website cost?", "/blog/small-business-website-cost"],
   ["Questions to ask before hiring a website developer", "/blog/questions-to-ask-before-hiring-a-website-developer"],
   ["Website maintenance checklist after launch", "/blog/website-maintenance-checklist"],
   ["How to add an AI chatbot to your business website", "/blog/add-ai-chatbot-to-business-website"],
@@ -142,7 +143,7 @@ export default function WebsiteDevelopmentPage() {
 
         <section style={{ marginTop: "48px" }}>
           <h2>Website development packages</h2>
-          <p>Every package has a fixed price agreed in writing. Prices are in USD; see <Link href="/pricing">full pricing and add-ons</Link>.</p>
+          <p>Every package has a fixed price agreed in writing. Prices are in USD; see <Link href="/pricing">full pricing and add-ons</Link> or our guide to <Link href="/blog/small-business-website-cost">small business website cost</Link>.</p>
           <div style={{ overflowX: "auto" }}>
             <table style={{ width: "100%", borderCollapse: "collapse", margin: "18px 0" }}>
               <thead>
