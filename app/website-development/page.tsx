@@ -77,6 +77,7 @@ const industries: [string, string][] = [
 
 const guides: [string, string][] = [
   ["How much does a small business website cost?", "/blog/small-business-website-cost"],
+  ["Next.js vs WordPress for a small business website", "/blog/nextjs-vs-wordpress-small-business-website"],
   ["Questions to ask before hiring a website developer", "/blog/questions-to-ask-before-hiring-a-website-developer"],
   ["Website maintenance checklist after launch", "/blog/website-maintenance-checklist"],
   ["How to add an AI chatbot to your business website", "/blog/add-ai-chatbot-to-business-website"],

@@ -56,7 +56,7 @@ If you are comparing quotes, line them up against these factors. A cheaper quote
 
 **Small studio with fixed packages.** A middle ground: a team, a written scope and a fixed price, without agency overheads. This is the model we use at TechIITFly.
 
-Whoever you choose, read our list of [questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) before you pay.
+Deciding on the platform too? Read [Next.js vs WordPress for a small business website](/blog/nextjs-vs-wordpress-small-business-website). Whoever you choose, read our list of [questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) before you pay.
 
 ## Real prices: our packages as a reference
 
