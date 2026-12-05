@@ -41,7 +41,7 @@ It is probably **not** worth it yet when you get only a few enquiries a week, wh
 |---|---|
 | Clinic or dental practice | Opening hours, services, insurance questions, how to book |
 | Gym or yoga studio | Class schedules, membership options, trial sessions |
-| Online store | Shipping times, returns, product questions from approved content |
+| Online store | Shipping times, returns, product questions from approved content ([ecommerce chatbot guide](/blog/ai-chatbot-for-ecommerce-website)) |
 | Coaching or training | Course details, fees, batch timings, enrolment steps |
 | Agency or consultant | Services, process, typical timelines, how to request a quote |
 | Local service business | Service areas, availability, what is included |

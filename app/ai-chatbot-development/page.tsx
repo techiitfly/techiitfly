@@ -21,6 +21,7 @@ const guides = [
   ["What an AI chatbot costs for a business website", "/blog/ai-chatbot-cost-for-business-website"],
   ["AI chatbots for small business websites", "/blog/ai-chatbot-for-small-business-website"],
   ["Custom AI chatbot vs off-the-shelf chatbot tool", "/blog/custom-ai-chatbot-vs-off-the-shelf"],
+  ["AI chatbot for an ecommerce website", "/blog/ai-chatbot-for-ecommerce-website"],
   ["25 questions to test before buying an AI chatbot", "/blog/questions-to-test-ai-chatbot-before-buying"],
   ["ChatGPT, Custom GPT or a website RAG chatbot?", "/blog/chatgpt-for-customer-service-vs-rag-chatbot"],
   ["Connecting a chatbot to live business data", "/blog/connect-ai-chatbot-to-live-database"],

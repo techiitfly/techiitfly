@@ -694,6 +694,9 @@ export default function WebsitesForEcommercePage() {
               <Link href="/website-maintenance-services" style={{ color: "var(--muted)", textDecoration: "underline" }}>
                 Website Maintenance ($49/mo)
               </Link>
+              <Link href="/blog/ai-chatbot-for-ecommerce-website" style={{ color: "var(--muted)", textDecoration: "underline" }}>
+                AI Chatbot for Ecommerce
+              </Link>
               <Link href="/industries" style={{ color: "var(--muted)", textDecoration: "underline" }}>
                 All Industries
               </Link>
