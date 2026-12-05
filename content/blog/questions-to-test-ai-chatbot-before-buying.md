@@ -99,6 +99,8 @@ Prioritise mistakes involving prices, availability, private information and clai
 
 Ask which features are ready, how source updates work, what is included in setup, how usage is billed, who handles maintenance and what happens when the bot cannot answer. Agree a written scope and evaluation examples specific to your business.
 
+If you are still planning the implementation, read our practical guide on [how to add an AI chatbot to your business website](/blog/add-ai-chatbot-to-business-website), including source content, integrations, human handoff and launch checks.
+
 TechIITFly is developing website chatbots and offering early-access project discussions. Explore our [AI chatbot development page](/ai-chatbot-development), compare [ChatGPT, Custom GPTs and website RAG chatbots](/blog/chatgpt-for-customer-service-vs-rag-chatbot), or [request a tailored demo](/contact).
 
 **Try this next:** send us five real customer questions and links to the public pages that answer them. We can discuss whether a pilot fits your needs without asking you to share private customer records.
