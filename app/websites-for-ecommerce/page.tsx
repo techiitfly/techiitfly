@@ -703,6 +703,15 @@ export default function WebsitesForEcommercePage() {
               <Link href="/xray" style={{ color: "var(--muted)", textDecoration: "underline" }}>
                 Free Website Audit
               </Link>
+              <Link href="/website-development" style={{ color: "var(--muted)", textDecoration: "underline" }}>
+                Custom Website Development
+              </Link>
+              <Link href="/website-cost-calculator" style={{ color: "var(--muted)", textDecoration: "underline" }}>
+                Website Cost Calculator
+              </Link>
+              <Link href="/ecommerce-website-development-pune" style={{ color: "var(--muted)", textDecoration: "underline" }}>
+                Ecommerce Websites in Pune
+              </Link>
             </div>
           </div>
         </section>

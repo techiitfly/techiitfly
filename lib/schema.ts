@@ -32,8 +32,9 @@ export const ORGANIZATION_SCHEMA = {
   "@type": "ProfessionalService",
   "@id": ORGANIZATION_ID,
   name: "TechIITFly",
+  alternateName: ["techiitfly.com", "Tech IIT Fly"],
   url: "https://www.techiitfly.com",
-  logo: "https://www.techiitfly.com/favicon.svg",
+  logo: "https://www.techiitfly.com/icon.png",
   image: "https://www.techiitfly.com/og/home.png",
   description:
     "India-based remote engineering studio developing AI chatbots for business websites and serving clients worldwide. Chatbot pilots are scoped separately from website packages.",
@@ -126,6 +127,20 @@ export const ORGANIZATION_SCHEMA = {
       },
     },
   ],
+};
+
+/**
+ * WebSite schema: tells Google the site name shown in search results.
+ */
+export const WEBSITE_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.techiitfly.com/#website",
+  name: "TechIITFly",
+  alternateName: ["techiitfly.com", "Tech IIT Fly"],
+  url: "https://www.techiitfly.com/",
+  publisher: { "@id": ORGANIZATION_ID },
+  inLanguage: "en",
 };
 
 /**

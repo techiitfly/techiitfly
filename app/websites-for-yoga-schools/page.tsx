@@ -1252,7 +1252,7 @@ export default function YogaSchoolsPage() {
               >
                 Looking for custom design tiers or ongoing care? Explore our{" "}
                 <Link
-                  href="/websites"
+                  href="/website-development"
                   style={{ color: "var(--yoga-sage)", fontWeight: 600, textDecoration: "underline" }}
                 >
                   7-day website packages

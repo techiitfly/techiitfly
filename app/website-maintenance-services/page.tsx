@@ -805,10 +805,17 @@ export default function WebsiteMaintenanceServicesPage() {
               </Link>
               <span aria-hidden="true">·</span>
               <Link
-                href="/websites"
+                href="/website-development"
                 style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}
               >
-                Custom websites
+                Custom website development
+              </Link>
+              <span aria-hidden="true">·</span>
+              <Link
+                href="/blog/website-maintenance-checklist"
+                style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}
+              >
+                Website maintenance checklist
               </Link>
               <span aria-hidden="true">·</span>
               <Link

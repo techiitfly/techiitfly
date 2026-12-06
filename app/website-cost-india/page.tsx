@@ -1306,6 +1306,13 @@ export default function WebsiteCostIndiaPage() {
               </Link>
               <span aria-hidden="true">·</span>
               <Link
+                href="/blog/small-business-website-cost"
+                style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}
+              >
+                Small business website cost (worldwide guide)
+              </Link>
+              <span aria-hidden="true">·</span>
+              <Link
                 href="/website-development-pune"
                 style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}
               >

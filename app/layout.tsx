@@ -29,7 +29,7 @@ import { SITE } from "@/content/site";
 import Analytics from "@/components/analytics/Analytics";
 import ChatWidget from "@/components/layout/ChatWidget";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
-import { ORGANIZATION_SCHEMA } from "@/lib/schema";
+import { ORGANIZATION_SCHEMA, WEBSITE_SCHEMA } from "@/lib/schema";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.techiitfly.com"),
@@ -85,6 +85,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_SCHEMA) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE_SCHEMA) }}
         />
         {/* Theme: default dark, avoids FOUC */}
         <script

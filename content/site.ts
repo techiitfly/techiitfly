@@ -88,7 +88,7 @@ export const SITE: SiteConfig = {
   googleReviewCount: undefined,
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.techiitfly.com",
   metaDescription:
-    "AI chatbots for business websites, built on your documents and data. Try a multilingual demo or start an early-access pilot. Serving the US, UK and Europe.",
+    "TechIITFly builds AI chatbots for business websites and fast custom websites from $499 for small businesses in the US, UK, Europe and India. Free 15-min call.",
   showIitClaim: false,
   showAppServices: true,
   showItServices: false,

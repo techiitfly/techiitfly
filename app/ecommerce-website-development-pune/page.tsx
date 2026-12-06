@@ -1063,6 +1063,20 @@ export default function EcommercePunePage() {
               >
                 Website development in Pune
               </Link>
+              <span aria-hidden="true">·</span>
+              <Link
+                href="/websites-for-ecommerce"
+                style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 600 }}
+              >
+                Ecommerce websites for international stores
+              </Link>
+              <span aria-hidden="true">·</span>
+              <Link
+                href="/website-cost-calculator"
+                style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 600 }}
+              >
+                Website cost calculator
+              </Link>
             </div>
           </div>
         </section>

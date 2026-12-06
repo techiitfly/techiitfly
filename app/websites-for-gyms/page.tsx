@@ -1295,7 +1295,7 @@ export default function WebsitesForGymsPage() {
                 Pricing
               </Link>
               <span aria-hidden="true">·</span>
-              <Link href="/websites" style={{ color: "var(--accent)", textDecoration: "underline" }}>
+              <Link href="/website-development" style={{ color: "var(--accent)", textDecoration: "underline" }}>
                 7-day website packages
               </Link>
               <span aria-hidden="true">·</span>

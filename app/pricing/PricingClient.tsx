@@ -1791,7 +1791,7 @@ export default function PricingClient() {
 
             <div style={{ marginTop: "24px", textAlign: "center" }}>
               <Link
-                href="/websites"
+                href="/website-development"
                 style={{
                   fontFamily: "var(--font-geist-sans)",
                   fontSize: "0.95rem",

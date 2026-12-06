@@ -113,6 +113,18 @@ export default function Footer() {
             Pricing &amp; Add-ons
           </Link>
           <Link
+            href="/ai-chatbot-development"
+            style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
+          >
+            AI Chatbot Development
+          </Link>
+          <Link
+            href="/websites-for-ecommerce"
+            style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
+          >
+            Ecommerce Websites
+          </Link>
+          <Link
             href="/website-development"
             style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
           >
