@@ -5,6 +5,11 @@ import Link from "next/link";
 import { SITE } from "@/content/site";
 import { trackEvent } from "@/lib/tracking";
 
+const FOUNDER_PHOTOS: Record<string, string> = {
+  "Yashpal Baldaniya": "/images/founders/yashpal-baldaniya.webp",
+  "Aditya Chavhan": "/images/founders/aditya-chavhan.webp",
+};
+
 const FOUNDERS = [
   {
     initials: "YB",
@@ -113,10 +118,10 @@ export default function FounderSection() {
                   marginBottom: "20px",
                 }}
               >
-                {founder.name === "Aditya Chavhan" ? (
+                {FOUNDER_PHOTOS[founder.name] ? (
                   <Image
-                    src="/images/founders/aditya-chavhan.webp"
-                    alt="Aditya Chavhan, co-founder of TechIITFly"
+                    src={FOUNDER_PHOTOS[founder.name]}
+                    alt={`${founder.name}, co-founder of TechIITFly`}
                     width={80}
                     height={80}
                     style={{ width: "100%", height: "100%", objectFit: "cover" }}

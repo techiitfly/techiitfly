@@ -45,6 +45,11 @@ export const metadata: Metadata = {
   }),
 };
 
+const FOUNDER_PHOTOS: Record<string, string> = {
+  "Yashpal Baldaniya": "/images/founders/yashpal-baldaniya.webp",
+  "Aditya Chavhan": "/images/founders/aditya-chavhan.webp",
+};
+
 const CO_FOUNDERS = [
   {
     initials: "YB",
@@ -161,6 +166,7 @@ export default function AboutPage() {
         "@id": "https://www.techiitfly.com/about#yashpal-baldaniya",
         name: "Yashpal Baldaniya",
         jobTitle: "Co-founder",
+        image: "https://www.techiitfly.com/images/founders/yashpal-baldaniya.webp",
         worksFor: {
           "@id": "https://www.techiitfly.com/#organization",
         },
@@ -430,10 +436,10 @@ export default function AboutPage() {
                     }}
                     aria-label={`Avatar for ${founder.name}`}
                   >
-                    {founder.name === "Aditya Chavhan" ? (
+                    {FOUNDER_PHOTOS[founder.name] ? (
                       <Image
-                        src="/images/founders/aditya-chavhan.webp"
-                        alt="Aditya Chavhan, co-founder of TechIITFly"
+                        src={FOUNDER_PHOTOS[founder.name]}
+                        alt={`${founder.name}, co-founder of TechIITFly`}
                         width={84}
                         height={84}
                         style={{ width: "100%", height: "100%", objectFit: "cover" }}
