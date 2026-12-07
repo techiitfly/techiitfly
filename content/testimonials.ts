@@ -31,4 +31,10 @@ export const TESTIMONIALS: Testimonial[] = [
     business: "Mathsy",
     video: "/testimonials/mathsy-voice-demo.mp4",
   },
+  {
+    quote: "Before the chatbot, people had to dig through our site to find information. They would contact us on WhatsApp just to get basic answers, and then disconnect. Since we added the chatbot, we only receive genuine leads, and our conversion rate has gone up by 80%.",
+    name: "Team Mathsy",
+    role: "Online maths & science tuition",
+    business: "Mathsy",
+  },
 ];
