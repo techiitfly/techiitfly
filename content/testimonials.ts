@@ -18,4 +18,10 @@ export const TESTIMONIALS: Testimonial[] = [
     business: "YogaGarhi",
     video: "/testimonials/yogagarhi-voice-demo.mp4",
   },
+  {
+    quote: "Before the chatbot, engagement on our website was low. Now we are getting more impressions, and visitors are interacting with the chatbot. Our experience has been very good.",
+    name: "Team YogaGarhi",
+    role: "Yoga teacher training",
+    business: "YogaGarhi",
+  },
 ];
