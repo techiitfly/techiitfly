@@ -118,3 +118,6 @@ Yes. A clear, fast site with a page for each course helps people find you throug
 
 **Will you build the site, or do I have to do it myself?**
 We build it for you. You share your content and photos, and we handle the design, setup and launch.
+
+
+Related: [Small business website cost in 2026](/blog/small-business-website-cost) · [AI chatbot for a small business website](/blog/ai-chatbot-for-small-business-website)

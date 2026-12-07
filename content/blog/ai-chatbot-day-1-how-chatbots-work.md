@@ -65,3 +65,6 @@ So follow along, and tell me: **what's one thing you've always wondered about ho
 [Button: Ask me a question on WhatsApp]
 
 *Tomorrow: an AI model has never read your website. Not once. So how does it answer?*
+
+
+Related: [What is a token in AI?](/blog/what-is-an-ai-model-tokens-explained) · [AI hallucination examples](/blog/ai-hallucination-examples) · [AI chatbot for a small business website](/blog/ai-chatbot-for-small-business-website)
