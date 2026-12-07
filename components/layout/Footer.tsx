@@ -75,7 +75,7 @@ export default function Footer() {
               marginTop: "10px",
             }}
           >
-            7-day delivery guarantee · US, UK, Europe &amp; India
+            7-day Starter delivery · US, UK, Europe &amp; India
           </p>
         </div>
 

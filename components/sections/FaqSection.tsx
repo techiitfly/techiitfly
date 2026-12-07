@@ -6,7 +6,7 @@ interface FaqItem {
 const FAQS: FaqItem[] = [
   {
     q: "Who founded and runs TechIITFly?",
-    a: "TechIITFly was co-founded by Yashpal Baldaniya (IIT Bombay alumnus), Rahul Singh Kotiyal (IIT Bombay alumnus), and Aditya Chavhan (NIT Durgapur alumnus). We are engineers building fast, mobile-friendly websites and apps for businesses with fixed prices and a 7-day delivery guarantee.",
+    a: "TechIITFly was co-founded by Yashpal Baldaniya (IIT Bombay alumnus), Rahul Singh Kotiyal (IIT Bombay alumnus), and Aditya Chavhan (NIT Durgapur alumnus). We are engineers building fast, mobile-friendly websites and apps for businesses with fixed prices and 7-day Starter delivery (within agreed scope).",
   },
   {
     q: "How much does a website cost?",
@@ -14,7 +14,7 @@ const FAQS: FaqItem[] = [
   },
   {
     q: "How fast is it really?",
-    a: "Starter websites (up to 5 pages) launch in 7 days guaranteed, counted from the day we receive your content. Business websites typically launch in 7–10 days.",
+    a: "Starter websites (Starter, up to 5 pages, within agreed scope) launch in 7 days, counted from the day we receive your content. Business websites typically launch in 7–10 days.",
   },
   {
     q: "How many revisions do I get?",

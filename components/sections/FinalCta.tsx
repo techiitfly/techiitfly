@@ -42,7 +42,7 @@ export default function FinalCta() {
             margin: "0 auto 36px",
           }}
         >
-          Fast, mobile-friendly websites with guaranteed delivery. No sales pressure — just honest advice and a fixed quote in 24 hours.
+          Fast, mobile-friendly websites with 7-day Starter delivery (within agreed scope). No sales pressure — just honest advice and a fixed quote in 24 hours.
         </p>
 
         {/* 3 Buttons: Book a free call · WhatsApp · Email */}

@@ -51,7 +51,7 @@ const COACHING_FAQS = [
   },
   {
     q: "How fast will our coaching class website be ready?",
-    a: "Your website (up to 5 pages) goes live in 7 days guaranteed once we receive your text, course details, and logo.",
+    a: "Your website (Starter, up to 5 pages, within agreed scope) goes live in 7 days once we receive your text, course details, and logo.",
   },
 ];
 
@@ -155,7 +155,7 @@ export default function CoachingClassesPage() {
             }}
           >
             Help parents and students find your courses, understand your curriculum, and enquire instantly.
-            Fast, mobile-friendly websites with guaranteed 7-day delivery.
+            Fast, mobile-friendly websites with 7-day Starter delivery (Starter, up to 5 pages, within agreed scope).
           </p>
           <p
             style={{

@@ -20,7 +20,7 @@ Pre-launch verification checklist, credentials registry, and production settings
 ## 2. Payments (Razorpay Integration)
 - [ ] `NEXT_PUBLIC_RAZORPAY_KEY_ID`: Live Razorpay Key ID (`rzp_live_...`).
 - [ ] Webhook URL registered on Razorpay dashboard: `https://www.techiitfly.com/api/razorpay/webhook`.
-- [ ] Checkout fixed amounts aligned with `content/pricing.ts` (Starter ₹12,999, Business ₹24,999, Premium ₹44,999).
+- [ ] Checkout quotes aligned with `content/pricing.ts` (USD: Starter $499, Business $999, Premium $1,999). Razorpay bills the INR equivalent of the USD quote (see `CheckoutClient.tsx`).
 
 ---
 

@@ -8,7 +8,7 @@ export function GET() {
 
 ## About TechIITFly
 TechIITFly is a remote web, app, and AI engineering studio serving clients across the United States, United Kingdom, Europe, India, and worldwide (headquartered in Pune, Maharashtra, India).
-We engineer high-performance, mobile-first web and mobile platforms with fixed pricing and guaranteed 7-day delivery for small and mid-sized businesses, healthcare clinics, edtech startups, yoga schools, and ecommerce brands.
+We engineer high-performance, mobile-first web and mobile platforms with fixed pricing and 7-day Starter delivery (Starter, up to 5 pages, within agreed scope) for small and mid-sized businesses, healthcare clinics, edtech startups, yoga schools, and ecommerce brands.
 
 Website: ${SITE.siteUrl}
 Canonical URL: https://www.techiitfly.com
@@ -28,11 +28,11 @@ TechIITFly is owned and operated by three technical co-founders:
 Unlike traditional web agencies that use account managers, project managers, and junior interns, clients at TechIITFly communicate directly with the founding engineers who write the code and design the user experience.
 
 ## Business Philosophy & Guarantees
-- 7-Day Launch Guarantee: Starter websites go live on the client domain in 7 days, counted from content receipt. If delayed due to TechIITFly, the client receives a credit.
+- 7-Day Starter Launch: Starter websites (Starter, up to 5 pages, within agreed scope) go live on the client domain in 7 days, counted from content receipt. If delayed due to TechIITFly, the client receives a credit.
 - 100% Fixed Pricing: All quotes are fixed before kickoff. No hidden hourly fees or surprise invoices.
 - 50/50 Payment Terms: 50% advance to start, and 50% upon successful delivery, testing, and approval.
 - Complete Ownership: Upon final payment, the client receives 100% ownership of code, assets, content, and design files with zero vendor lock-in.
-- Performance Standard: Built with Next.js, React, Tailwind CSS, TypeScript, and modern web vitals ensuring 95-100% scores on Google PageSpeed Insights.
+- Performance Standard: Built with Next.js, React, Tailwind CSS, TypeScript, and modern web vitals designed for strong Google PageSpeed Insights scores.
 
 ## Service Packages and Pricing (USD)
 ### 1. Starter Website Package
@@ -74,7 +74,7 @@ Unlike traditional web agencies that use account managers, project managers, and
 ## Case Studies and Proven Portfolio
 1. YogaGarhi (https://www.yogagarhi.com):
    - Client: YogaGarhi School of Yoga (Bali & Rishikesh).
-   - Solution: High-converting, internationalized retreat booking website with 100% PageSpeed performance, SEO schema for course dates, and WhatsApp consultation funnels.
+   - Solution: High-converting, internationalized retreat booking website with fast mobile performance, SEO schema for course dates, and WhatsApp consultation funnels.
    - Case Study URL: ${SITE.siteUrl}/work/yogagarhi
 
 2. Yogic Path:

@@ -63,7 +63,7 @@ const GYM_FAQS = [
   },
   {
     q: "How fast will our gym website go live, and what do we need to provide?",
-    a: "Starter gym websites launch in 7 days guaranteed once we receive your photos, trainer details, pricing tiers, and contact information. We handle all design, copywriting, mobile speed optimization, and deployment.",
+    a: "Starter gym websites (Starter, up to 5 pages, within agreed scope) launch in 7 days once we receive your photos, trainer details, pricing tiers, and contact information. We handle all design, copywriting, mobile speed optimization, and deployment.",
   },
 ];
 
@@ -764,7 +764,7 @@ export default function WebsitesForGymsPage() {
                   lineHeight: 1.6,
                 }}
               >
-                Upfront quotes before work starts. Starter websites go live on your domain in 7 days guaranteed.
+                Upfront quotes before work starts. Starter websites go live on your domain in 7 days (Starter, up to 5 pages, within agreed scope).
               </p>
             </div>
 
@@ -995,7 +995,7 @@ export default function WebsitesForGymsPage() {
               {
                 day: "Day 6",
                 title: "Google Local SEO & Speed Optimization",
-                desc: "We implement ExerciseGym Schema markup, connect Google Maps, and harden performance for 100% Google PageSpeed scores.",
+                desc: "We implement ExerciseGym Schema markup, connect Google Maps, and harden performance for fast mobile load times.",
               },
               {
                 day: "Day 7",

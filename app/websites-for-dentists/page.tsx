@@ -56,7 +56,7 @@ const DENTIST_FAQS = [
   },
   {
     q: "How long does it take, and what do you need from us to start?",
-    a: "Your completed website launches live in 7 days guaranteed. All we need is your clinic name, consulting hours, doctor qualifications (such as DDS, DMD, BDS, or MDS), a list of treatments offered, and clinic photos or logo. We handle all design, copywriting structure, mobile optimization, and technical deployment.",
+    a: "Starter websites launch live in 7 days (Starter, up to 5 pages, within agreed scope). All we need is your clinic name, consulting hours, doctor qualifications (such as DDS, DMD, BDS, or MDS), a list of treatments offered, and clinic photos or logo. We handle all design, copywriting structure, mobile optimization, and technical deployment.",
   },
 ];
 
@@ -206,7 +206,7 @@ export default function WebsitesForDentistsPage() {
               marginBottom: "32px",
             }}
           >
-            <span>✓ 7-Day Launch Guarantee</span>
+            <span>✓ 7-Day Starter Launch</span>
             <span>·</span>
             <span>✓ 1-Tap WhatsApp Booking</span>
             <span>·</span>
@@ -653,7 +653,7 @@ export default function WebsitesForDentistsPage() {
                 { title: "Google Maps Embed", desc: "Interactive map integration so local patients can navigate straight to your clinic entrance with 1-tap driving directions." },
                 { title: "Basic SEO & Schema", desc: "On-page local SEO setup, Dentist / MedicalClinic structured data schema, and meta tags so your clinic gets properly indexed and discovered." },
                 { title: "Full Code Ownership", desc: "You own 100% of your website code, domain name, and clinic assets with zero proprietary lock-in and no recurring builder fees." },
-                { title: "Guaranteed 7-Day Delivery", desc: "Your completed website goes live on your custom domain in 7 days guaranteed once content and clinic details are received." },
+                { title: "7-Day Starter Delivery", desc: "Your completed Starter website goes live on your custom domain in 7 days once content and clinic details are received (up to 5 pages, within agreed scope)." },
               ].map((item) => (
                 <div
                   key={item.title}
@@ -710,7 +710,7 @@ export default function WebsitesForDentistsPage() {
                 lineHeight: 1.6,
               }}
             >
-              Fixed, upfront price with zero surprise charges, zero recurring platform fees, and a 7-day launch guarantee.
+              Fixed, upfront price with zero surprise charges, zero recurring platform fees, and a 7-day Starter launch (within agreed scope).
             </p>
           </div>
 

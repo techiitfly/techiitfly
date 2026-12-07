@@ -34,7 +34,7 @@ export default function Guarantee() {
             textAlign: "center",
           }}
         >
-          <span className="section-label">GUARANTEED DELIVERY</span>
+          <span className="section-label">7-DAY DELIVERY</span>
 
           <h2
             style={{
@@ -47,7 +47,7 @@ export default function Guarantee() {
               marginBottom: "14px",
             }}
           >
-            Live in 7 days. Guaranteed.
+            Starter live in 7 days.
           </h2>
 
           <p
@@ -61,7 +61,7 @@ export default function Guarantee() {
               margin: "0 auto 20px",
             }}
           >
-            Up to 5 pages, counted from the day we receive your content. If we miss the date, your first 3 months of maintenance are free.
+            Starter: up to 5 pages, counted from the day we receive your content. If we miss the date, your first 3 months of maintenance are free.
           </p>
 
           {/* Capacity Line from availability.ts */}

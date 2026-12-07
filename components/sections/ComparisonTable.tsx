@@ -12,7 +12,7 @@ export default function ComparisonTable() {
       diy: "Your own time",
       freelancer: "Unclear",
       agency: "4–12 weeks",
-      techiitfly: "7 days, guaranteed",
+      techiitfly: "7 days (Starter, within agreed scope)",
     },
     {
       feature: "Done for you",
@@ -22,7 +22,7 @@ export default function ComparisonTable() {
       techiitfly: "Yes",
     },
     {
-      feature: "Delivery guarantee",
+      feature: "Delivery timeline",
       diy: "No",
       freelancer: "Rarely",
       agency: "Rarely",

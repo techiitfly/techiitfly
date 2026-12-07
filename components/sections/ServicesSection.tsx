@@ -29,7 +29,7 @@ export default function ServicesSection() {
       bullets: [
         "Up to 5–15+ pages tailored to your business",
         "Mobile-first, WhatsApp button & lead capture",
-        "7-day delivery guarantee & full code ownership",
+        "7-day Starter delivery & full code ownership",
       ],
       ctaText: "Get a quote",
       ctaHref: getConsultUrl(),

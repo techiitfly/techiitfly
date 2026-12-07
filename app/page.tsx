@@ -51,7 +51,7 @@ export default function Home() {
         name: "Who founded and runs TechIITFly?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "TechIITFly was co-founded by Yashpal Baldaniya (IIT Bombay alumnus), Rahul Singh Kotiyal (IIT Bombay alumnus), and Aditya Chavhan (NIT Durgapur alumnus). We are engineers building fast, mobile-friendly websites and apps for businesses with fixed prices and a 7-day delivery guarantee.",
+          text: "TechIITFly was co-founded by Yashpal Baldaniya (IIT Bombay alumnus), Rahul Singh Kotiyal (IIT Bombay alumnus), and Aditya Chavhan (NIT Durgapur alumnus). We are engineers building fast, mobile-friendly websites and apps for businesses with fixed prices and 7-day Starter delivery (within agreed scope).",
         },
       },
       {
@@ -67,7 +67,7 @@ export default function Home() {
         name: "How fast is it really?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Starter websites (up to 5 pages) launch in 7 days guaranteed, counted from the day we receive your content. Business websites typically launch in 7–10 days.",
+          text: "Starter websites (Starter, up to 5 pages, within agreed scope) launch in 7 days, counted from the day we receive your content. Business websites typically launch in 7–10 days.",
         },
       },
       {

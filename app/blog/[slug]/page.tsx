@@ -943,7 +943,7 @@ export default async function BlogPostPage({
                   margin: 0,
                 }}
               >
-                We build high-performance, mobile-first websites with guaranteed 7-day delivery for businesses, clinics, and education brands across the US, UK, Europe, and India.
+                We build high-performance, mobile-first websites with 7-day Starter delivery (Starter, up to 5 pages, within agreed scope) for businesses, clinics, and education brands across the US, UK, Europe, and India.
               </p>
             </div>
           </div>
@@ -982,7 +982,7 @@ export default async function BlogPostPage({
                 lineHeight: 1.6,
               }}
             >
-              We build fast, mobile-friendly websites with guaranteed 7-day delivery. Get in touch for a fixed-price quote and honest advice.
+              We build fast, mobile-friendly websites with 7-day Starter delivery (Starter, up to 5 pages, within agreed scope). Get in touch for a fixed-price quote and honest advice.
             </p>
             <div style={{ display: "flex", justifyContent: "center", gap: "14px", flexWrap: "wrap", alignItems: "center" }}>
               <BlogWhatsAppButton

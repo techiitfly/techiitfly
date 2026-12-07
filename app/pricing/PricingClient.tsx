@@ -743,7 +743,7 @@ export default function PricingClient() {
               lineHeight: 1.6,
             }}
           >
-            Prices in USD. Fixed-price quotes and guaranteed delivery with no hidden fees.
+            Prices in USD. Fixed-price quotes and clear delivery timelines with no hidden fees.
           </motion.p>
 
           <p

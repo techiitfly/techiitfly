@@ -112,7 +112,7 @@ export default function Contact() {
               margin: "0 auto",
             }}
           >
-            Fast, mobile-friendly websites for growing businesses — fixed-price quotes, live in 7 days, guaranteed.
+            Fast, mobile-friendly websites for growing businesses — fixed-price quotes, Starter live in 7 days (within agreed scope).
           </p>
         </div>
 

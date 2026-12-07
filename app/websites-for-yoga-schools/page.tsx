@@ -181,7 +181,7 @@ const YOGA_FAQS = [
   },
   {
     q: "How fast will our yoga school website be ready?",
-    a: "Your website goes live on your domain within 7 days guaranteed, counted from when we receive your course syllabi, teacher bios, and studio photos.",
+    a: "Your Starter website (Starter, up to 5 pages, within agreed scope) goes live on your domain within 7 days, counted from when we receive your course syllabi, teacher bios, and studio photos.",
   },
   {
     q: "Can students book online classes and submit enquiries from abroad?",
@@ -379,7 +379,7 @@ export default function YogaSchoolsPage() {
               }}
             >
               Turn website visitors into booked students. Clean, serene aesthetics with clear course dates, teacher
-              credentials, and instant WhatsApp enquiry paths. Live in 7 days, guaranteed.
+              credentials, and instant WhatsApp enquiry paths. Live in 7 days (Starter, up to 5 pages, within agreed scope).
             </p>
 
             {/* Hero CTAs: Primary WhatsApp + Secondary Free Call */}

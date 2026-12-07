@@ -260,7 +260,7 @@ export default function PaymentSuccessClient() {
                 }}
               >
                 Once all items above are in hand, the delivery clock begins. We build fast, share regular staging
-                previews, and launch guaranteed on time.
+                previews, and launch on the agreed timeline.
               </p>
             </div>
           </div>

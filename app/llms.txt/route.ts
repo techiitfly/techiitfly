@@ -5,7 +5,7 @@ export const dynamic = "force-static";
 
 export function GET() {
   const content = `# TechIITFly
-> Remote web, app, and AI engineering studio serving clients across the US, UK, Europe, India & worldwide (HQ: Pune, India). Founded by engineers from IIT Bombay and NIT Durgapur. Fixed-price websites live in 7 days with a delivery guarantee.
+> Remote web, app, and AI engineering studio serving clients across the US, UK, Europe, India & worldwide (HQ: Pune, India). Founded by engineers from IIT Bombay and NIT Durgapur. Fixed-price Starter websites live in 7 days (Starter, up to 5 pages, within agreed scope).
 
 ## Co-founders & Engineering Leadership
 - Yashpal Baldaniya — Co-founder, IIT Bombay alumnus
@@ -14,10 +14,10 @@ export function GET() {
 You work directly with the technical founders who engineer your site — no middlemen or account managers. Read more: ${SITE.siteUrl}/about
 
 ## Core Value Proposition
-- 7-Day Delivery Guarantee: Starter websites launch in 7 business days from receiving content.
+- 7-Day Starter Delivery: Starter websites (Starter, up to 5 pages, within agreed scope) launch in 7 business days from receiving content.
 - 100% Fixed Prices: Transparent quote upfront before any work starts. No surprise invoices.
 - Complete Ownership: Full ownership of code, assets, and design files transferred on final payment.
-- High Performance: 100% Google PageSpeed scores, mobile-first design, fast Next.js/React engineering.
+- High Performance: fast mobile load times, mobile-first design, fast Next.js/React engineering.
 
 ## Packages & Pricing (USD)
 - Starter Website (from $499): Up to 5 pages, mobile-friendly design, contact form, WhatsApp button, basic SEO, live in 7 days.
@@ -54,7 +54,7 @@ Q: How much does a website cost with TechIITFly?
 A: Starter websites start at $499, Business websites start at $999, and Ecommerce/Premium websites start at $1,999 (fixed USD quotes; applicable regional tax/VAT/GST handled per jurisdiction).
 
 Q: How fast does TechIITFly deliver a website?
-A: Starter websites are guaranteed to go live in 7 days. Business websites take 7–10 days, and Ecommerce sites take 14–21 days.
+A: Starter websites (Starter, up to 5 pages, within agreed scope) go live in 7 days. Business websites take 7–10 days, and Ecommerce sites take 14–21 days.
 
 ## Contact Information
 - Website: ${SITE.siteUrl}

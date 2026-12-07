@@ -156,7 +156,7 @@ export default function WebsitesLandingClient() {
         }}
       >
         <div style={{ maxWidth: "820px", margin: "0 auto" }}>
-          <span className="section-label">SPEED &amp; GUARANTEED DELIVERY</span>
+          <span className="section-label">SPEED &amp; 7-DAY DELIVERY</span>
           <h1
             style={{
               fontFamily: "var(--font-instrument-serif)",
@@ -169,7 +169,7 @@ export default function WebsitesLandingClient() {
               letterSpacing: "-0.02em",
             }}
           >
-            Your website live in 7 days. Guaranteed.
+            Starter website live in 7 days (Starter, up to 5 pages, within agreed scope).
           </h1>
           <p
             style={{
@@ -696,7 +696,7 @@ export default function WebsitesLandingClient() {
               letterSpacing: "0.06em",
             }}
           >
-            Guaranteed On-Time Delivery
+            On-Time Starter Delivery
           </div>
           <h2
             style={{
@@ -707,7 +707,7 @@ export default function WebsitesLandingClient() {
               marginBottom: "12px",
             }}
           >
-            The 7-Day Launch Guarantee
+            The 7-Day Starter Launch
           </h2>
           <p
             style={{

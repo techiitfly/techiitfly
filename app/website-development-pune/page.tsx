@@ -298,7 +298,7 @@ export default function PuneWebDevPage() {
           >
             Whether you need an experienced <strong>website designer in Pune</strong> for clean, brand-defining UI or a
             dedicated <strong>web developer in Pune</strong> for fast, conversion-optimized code, our founding team of
-            IIT Bombay &amp; NIT alumni delivers guaranteed timelines and complete ownership.
+            IIT Bombay &amp; NIT alumni delivers clear, agreed timelines and complete ownership.
           </p>
           <p
             style={{
@@ -348,7 +348,7 @@ export default function PuneWebDevPage() {
           >
             <span>Direct contact in Pune</span>
             <span>·</span>
-            <span>7-day launch guarantee</span>
+            <span>7-day Starter launch</span>
             <span>·</span>
             <span>Fixed quote in 24 hours</span>
           </div>
@@ -390,7 +390,7 @@ export default function PuneWebDevPage() {
                   margin: "0 auto",
                 }}
               >
-                Clear inclusions, guaranteed turnaround, and no surprise invoices.
+                Clear inclusions, agreed turnaround, and no surprise invoices.
               </p>
             </div>
 
