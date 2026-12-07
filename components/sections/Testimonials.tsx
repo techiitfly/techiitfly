@@ -62,7 +62,64 @@ export default function Testimonials() {
             gap: "24px",
           }}
         >
-          {TESTIMONIALS.map((t, idx) => (
+          {TESTIMONIALS.map((t, idx) => t.video ? (
+            <div
+              key={idx}
+              className="testimonial-split"
+              style={{
+                gridColumn: "1 / -1",
+                display: "grid",
+                gridTemplateColumns: "minmax(0, 1.3fr) minmax(0, 1fr)",
+                gap: "32px",
+                alignItems: "center",
+                background: "var(--surface)",
+                border: "1px solid var(--border)",
+                borderRadius: "var(--radius-md)",
+                padding: "28px",
+              }}
+            >
+              <video
+                src={t.video}
+                poster={t.video.replace(/\.mp4$/, ".jpg")}
+                controls
+                playsInline
+                preload="metadata"
+                style={{ width: "100%", borderRadius: "var(--radius-md)", border: "1px solid var(--border)" }}
+              />
+              <div>
+                <p
+                  style={{
+                    fontFamily: "var(--font-geist-sans)",
+                    fontSize: "1.05rem",
+                    lineHeight: 1.6,
+                    color: "var(--text)",
+                    marginBottom: "16px",
+                  }}
+                >
+                  {t.quote}
+                </p>
+                <div
+                  style={{
+                    fontFamily: "var(--font-geist-sans)",
+                    fontSize: "0.92rem",
+                    fontWeight: 600,
+                    color: "var(--text)",
+                  }}
+                >
+                  {t.url ? (
+                    <a href={t.url} target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline" }}>
+                      {t.name}
+                    </a>
+                  ) : (
+                    t.name
+                  )}
+                </div>
+                <div style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.76rem", color: "var(--muted)" }}>
+                  {t.role} · {t.business}
+                </div>
+              </div>
+            </div>
+          ) : (
             <div
               key={idx}
               style={{
@@ -87,15 +144,6 @@ export default function Testimonials() {
               >
                 &ldquo;{t.quote}&rdquo;
               </p>
-              {t.video && (
-                <video
-                  src={t.video}
-                  controls
-                  playsInline
-                  preload="metadata"
-                  style={{ width: "100%", borderRadius: "var(--radius-md)", border: "1px solid var(--border)" }}
-                />
-              )}
               <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
                 {t.photo && (
                   <div
