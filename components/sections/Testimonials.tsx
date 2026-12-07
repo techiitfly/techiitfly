@@ -87,6 +87,15 @@ export default function Testimonials() {
               >
                 &ldquo;{t.quote}&rdquo;
               </p>
+              {t.video && (
+                <video
+                  src={t.video}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  style={{ width: "100%", borderRadius: "var(--radius-md)", border: "1px solid var(--border)" }}
+                />
+              )}
               <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
                 {t.photo && (
                   <div
