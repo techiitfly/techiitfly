@@ -24,4 +24,11 @@ export const TESTIMONIALS: Testimonial[] = [
     role: "Yoga teacher training",
     business: "YogaGarhi",
   },
+  {
+    quote: "Live demo: a visitor talks to the Mathsy AI chatbot by voice and gets spoken answers on the site.",
+    name: "Mathsy",
+    role: "Live demo",
+    business: "Mathsy",
+    video: "/testimonials/mathsy-voice-demo.mp4",
+  },
 ];
