@@ -1,0 +1,91 @@
+---
+title: "Tutoring Business Website Checklist: 12 Things to Include (2026)"
+metaTitle: "Tutoring Business Website: 12 Must-Haves for Tutors (2026)"
+description: "What a tutoring or tuition centre website needs to win parents' trust and bookings: subjects, tutors, pricing, safeguarding, booking and more. For US and UK tutors."
+date: "2026-12-08"
+updated: "2026-12-08"
+displayUpdated: "December 2026"
+slug: "tutoring-business-website-checklist"
+category: "Website Guides"
+faqs:
+  - q: "Does a private tutor need a website?"
+    a: "It helps. Parents often search online and check a tutor's website before they get in touch. A simple site with your subjects, experience, prices and a booking form makes you easier to find and easier to trust."
+  - q: "How many pages does a tutoring website need?"
+    a: "A small tutoring business can start with around 5 pages: home, subjects, tutors or about, prices and booking or contact. A tuition centre with several subjects and locations may need 8 to 15 pages."
+  - q: "Should I show my tutoring prices online?"
+    a: "In most cases, yes. Clear prices or a starting price reduce back-and-forth and help parents decide faster."
+  - q: "Can parents book and pay for lessons on the website?"
+    a: "Yes. You can start with an enquiry form or a free trial request and add online booking and payments later."
+  - q: "How much does a tutoring website cost?"
+    a: "At TechIITFly, website packages start from $499 for up to 5 pages, with a fixed written quote after a free call."
+---
+
+When a parent looks for a tutor, they are trusting you with their child's progress and, often, their child's safety. Most parents will look at your website before they call or message. If it answers their questions and feels trustworthy, they get in touch. If it is vague, they move on to the next tutor.
+
+This checklist is for private tutors, tutoring companies and tuition centres, including GCSE and A-level tutors in the UK and K-12 and test prep tutors in the US. It covers what to put on your website so that parents and students can find you, trust you and book.
+
+## The short version
+
+A good tutoring website clearly lists your subjects and levels, introduces your tutors, explains how lessons work and what they cost, shows how you keep students safe, and makes booking a trial lesson easy on a phone.
+
+## Part 1: Clarity
+
+### 1. A homepage that says who you help
+In one line, say what you teach, to whom and where. For example: "Maths and science tutoring for ages 11 to 18, online and in person." Put a clear button such as "Book a free trial lesson" near the top.
+
+### 2. A page for each subject or level
+Parents search for specific things, such as "GCSE maths tutor", "SAT prep" or "reading tutor for year 3". A separate page for each main subject or exam gives each one a chance to appear in search results and lets you speak directly to that parent.
+
+### 3. Online, in person or both
+Say clearly whether lessons are online, at your centre, at the student's home, or a mix. If you teach in person, name the areas you cover.
+
+### 4. How lessons work
+Explain lesson length, group or one-to-one, how often, what happens in the first session and how progress is shared with parents. This removes a lot of uncertainty.
+
+## Part 2: Trust
+
+### 5. Tutor profiles
+Show a photo, qualifications, subjects, teaching experience and a short, friendly introduction for each tutor. Parents want to know who will be teaching their child.
+
+### 6. Safeguarding and checks
+Explain your approach to safety. In the UK, many parents look for DBS-checked tutors. In the US, parents may ask about background checks. Only state checks that you have actually completed.
+
+### 7. Real reviews and results
+Add genuine reviews from parents and students, with their permission. If you share exam results, keep them accurate and avoid promising specific grades.
+
+### 8. Clear prices and policies
+Show prices or a starting price, any package or block discounts, and your cancellation and rescheduling policy. Clear terms prevent awkward conversations later.
+
+## Part 3: Booking and practical details
+
+### 9. An easy booking or enquiry form
+Ask only what you need: student's year or grade, subject, goals and preferred times. Offer a free trial or consultation if you provide one. Reply quickly; parents often contact several tutors at once.
+
+### 10. Availability and term dates
+Show when you teach, such as after-school slots, weekends and holiday courses, and when new places open before exam season.
+
+### 11. Fast and easy on a phone
+Many parents search on their phone between other tasks. The site should load quickly, and the booking button should be easy to tap.
+
+### 12. Search basics
+Give every page a clear title and description, use headings that match what parents search for, and include your area if you teach in person. Add a FAQ section that answers common questions about levels, pricing and how lessons work.
+
+## Optional extras
+
+- **Online payments** for lesson packs or courses.
+- **A parent area** for progress notes and homework.
+- **A chatbot** that answers common questions about subjects, availability and prices, and passes enquiries to you. See our guide on whether an [AI chatbot is worth it for a small business website](/blog/ai-chatbot-for-small-business-website).
+
+## How much does a tutoring website cost?
+
+TechIITFly's website packages start from $499 for a Starter site with up to 5 pages, which suits many individual tutors. A tuition centre with several subjects, a custom design and an admin panel usually fits the Business package, from $999 for up to 10 pages. Online booking or payments fit the Premium package, from $1,999. You get a fixed written quote after a free call.
+
+Try the free [website cost calculator](/website-cost-calculator) for a quick estimate, or see what we include in our [websites for coaching classes and tutors](/websites-for-coaching-classes).
+
+## Want a website that brings in more trial bookings?
+
+Tell us what you teach and who you teach, and we will suggest the simplest site that does the job.
+
+[Button: Ask about a tutoring website]
+
+Related: [Websites for coaching classes and tutors](/websites-for-coaching-classes) · [Small business website cost in 2026](/blog/small-business-website-cost) · [Questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) · [Pricing](/pricing)
