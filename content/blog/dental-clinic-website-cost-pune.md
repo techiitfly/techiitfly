@@ -85,3 +85,5 @@ Usually the domain is renewed yearly, and hosting may have its own cost. Ask for
 
 **Can I add features later?**
 Yes. Many clinics start with a simple site and add things like online booking once they know what patients use most.
+
+Want a quick budget first? Try our free [website cost calculator](/website-cost-calculator) for an instant estimate.

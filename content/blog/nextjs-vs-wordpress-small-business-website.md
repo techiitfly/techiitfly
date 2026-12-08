@@ -88,3 +88,5 @@ Before choosing a developer for either, read our [questions to ask before hiring
 ## What we use at TechIITFly
 
 We build custom websites with Next.js for small businesses in the US, UK, Europe and India, because it gives our clients fast, secure sites with little upkeep. Our Business and Premium packages include an admin panel so you can edit content yourself. See our [custom website development for small businesses](/website-development) page for packages and prices, or [contact us](/contact) if you are unsure which approach suits you.
+
+Want a quick budget first? Try our free [website cost calculator](/website-cost-calculator) for an instant estimate.

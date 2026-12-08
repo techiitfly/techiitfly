@@ -1,9 +1,9 @@
 ---
 title: "Website Maintenance Checklist: What Your Website Needs After Launch"
-metaTitle: "Website Maintenance Checklist (2026): What to Check and When"
+metaTitle: "Website Maintenance Checklist for Small Businesses (2026)"
 description: "A simple website maintenance checklist for business owners: security updates, backups, speed checks, content edits and renewals. Plans from $49 per month."
 date: "2026-11-13"
-updated: "2026-12-05"
+updated: "2026-12-08"
 displayUpdated: "December 2026"
 slug: "website-maintenance-checklist"
 category: "Website Guides"

@@ -91,3 +91,5 @@ Your Google Business Profile is what appears on the map, but a website with matc
 
 **How often should I update the site?**
 Review timings, doctor details and the contact form every few months, and add new treatment pages or FAQs as patients ask new questions.
+
+Want a quick budget first? Try our free [website cost calculator](/website-cost-calculator) for an instant estimate.

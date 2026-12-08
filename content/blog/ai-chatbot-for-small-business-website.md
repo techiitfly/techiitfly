@@ -1,9 +1,9 @@
 ---
 title: "AI Chatbot for a Small Business Website: Use Cases, Setup and Costs"
-metaTitle: "AI Chatbot for a Small Business Website: A Practical Guide"
-description: "Is an AI chatbot worth it for a small business website? See practical use cases, what to prepare, how setup works, cost factors and mistakes to avoid."
+metaTitle: "AI Chatbot for Small Business Websites: Is It Worth It? (2026)"
+description: "Is an AI chatbot worth it for your small business website? Use cases by industry, what to prepare, setup steps, cost factors and mistakes to avoid. For US, UK and EU owners."
 date: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-08"
 displayUpdated: "December 2026"
 slug: "ai-chatbot-for-small-business-website"
 category: "AI & Chatbots"
@@ -18,6 +18,10 @@ faqs:
     a: "It can, with an agreed integration to your booking calendar, CRM or store. Each integration adds build and testing work, so many small businesses start with answering questions and passing bookings to a form or a person."
   - q: "Will an AI chatbot give wrong answers?"
     a: "It can if it is not grounded in your approved information or is not tested. Limit it to approved sources, test it with real customer questions, and give it a clear fallback that hands the visitor to a person."
+  - q: "Can I add an AI chatbot to a WordPress, Wix, Squarespace or Shopify website?"
+    a: "Usually yes. Most website chatbots are added with a small code snippet, so they work on most website platforms. Check that the chatbot can be limited to your own approved information before you choose one."
+  - q: "Can a website chatbot answer in more than one language?"
+    a: "Yes. A chatbot can answer in the visitor's language while using information you wrote in one language, which is useful for businesses with international customers. Test each language with real questions before going live."
 ---
 
 Small business owners often hear that an AI chatbot will "handle customer service 24/7". The reality is more modest and more useful: a well-scoped chatbot answers the repeated questions your team already answers every day, using the information you approve, and hands everything else to a person.
@@ -87,6 +91,10 @@ For a small business, the easiest way to keep costs predictable is to start with
 - **Feeding it outdated content.** Old prices and policies become confident wrong answers. See [AI hallucination examples](/blog/ai-hallucination-examples) for why this happens.
 - **Skipping the pilot.** Real customer questions are always different from the ones you expect.
 - **Ignoring other languages.** If many customers write in another language, test that early. Our article on [multilingual AI chatbots](/blog/multilingual-ai-chatbot-without-translating) covers the trade-offs.
+
+## See a small business chatbot in action
+
+Two of our clients use website chatbots built on their own information: [YogaGarhi](/work/yogagarhi), a yoga teacher training school, and [Mathsy](/work/mathsy), an online maths and science tuition business. You can also try the multilingual demo on our [AI chatbot development page](/ai-chatbot-development#demo). Before you choose any chatbot, run it through our [25 questions to test an AI chatbot before buying](/blog/questions-to-test-ai-chatbot-before-buying).
 
 ## How TechIITFly can help
 

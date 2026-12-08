@@ -1,9 +1,9 @@
 ---
 title: "25 Questions to Test an AI Chatbot Before Buying"
-metaTitle: "25 AI Chatbot Evaluation Questions for Business Buyers"
+metaTitle: "25 Questions to Test an AI Chatbot Before You Buy (Checklist)"
 description: "Test a website AI chatbot before buying: 25 practical questions covering prices, missing information, multilingual answers, privacy and human handoff."
 date: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-08"
 slug: "questions-to-test-ai-chatbot-before-buying"
 category: "AI & Chatbots"
 author: "Aditya Chavhan"

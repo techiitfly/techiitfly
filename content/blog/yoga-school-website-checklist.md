@@ -1,9 +1,9 @@
 ---
 title: "Yoga School Website Checklist: 15 Must-Haves (2026)"
-metaTitle: "Yoga School Website Checklist: 15 Must-Haves for 2026"
+metaTitle: "Yoga Studio & Yoga School Website Checklist: 15 Must-Haves"
 description: "A practical checklist for yoga schools, teacher trainings and retreats: what your website needs to build trust, show dates and prices, and get bookings."
 date: "2026-11-11"
-updated: "2026-12-05"
+updated: "2026-12-08"
 displayUpdated: "December 2026"
 slug: "yoga-school-website-checklist"
 category: "Yoga & Wellness"
@@ -121,3 +121,5 @@ We build it for you. You share your content and photos, and we handle the design
 
 
 Related: [Small business website cost in 2026](/blog/small-business-website-cost) · [AI chatbot for a small business website](/blog/ai-chatbot-for-small-business-website)
+
+Want a quick budget first? Try our free [website cost calculator](/website-cost-calculator) for an instant estimate.

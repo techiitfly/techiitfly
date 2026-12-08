@@ -11,9 +11,9 @@ import { getOrganizationReference } from "@/lib/schema";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 const path = "/website-cost-calculator";
-const title = "Website Cost Calculator: Instant Price Estimate";
+const title = "Website Cost Calculator: Free Website Design Price Estimator";
 const description =
-  "Free website cost calculator for small businesses. Choose pages, design, features and extras to see an instant estimate in USD, based on real fixed prices.";
+  "Free website cost calculator for small businesses in the US, UK and Europe. Pick pages, design and features for an instant website design price estimate, including redesigns.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | TechIITFly` },
@@ -41,6 +41,14 @@ const faqs = [
   {
     q: "What if I need more pages than the package includes?",
     a: `Extra pages cost ${"$" + ADDON_PRICES.extraPage} each. For larger sites, the calculator suggests the next package when that makes more sense.`,
+  },
+  {
+    q: "How much does a website redesign cost?",
+    a: `A redesign is priced like a new build, because the pages, design and code are rebuilt. A small redesign of up to 5 pages starts from ${starter.price}, and a larger custom redesign from ${business.price}. If we can reuse your existing text and photos, you can skip the content writing extras in the calculator.`,
+  },
+  {
+    q: "Is a website cost estimator the same as a quote?",
+    a: "No. An estimator gives you a realistic budget range in a minute. A quote is fixed in writing after a short call, once the pages, features and content are agreed. Our calculator uses the same prices we quote from, so the two are usually close.",
   },
   {
     q: "Does the estimate include an AI chatbot?",
@@ -112,6 +120,23 @@ export default function WebsiteCostCalculatorPage() {
               <li><strong>Other extras:</strong> logo ${ADDON_PRICES.logo}, domain + hosting ${ADDON_PRICES.domainHosting} for the first year, business email ${ADDON_PRICES.emailPerMailboxYear} per mailbox per year, AI Search Setup ${ADDON_PRICES.aiSearchSetup}, express delivery +30% of the build price.</li>
             </ul>
             <p>Every project gets a fixed written quote after a free call, and you own the code, content and design after the final payment. Full details are on our <Link href="/pricing">pricing page</Link>.</p>
+          </section>
+
+          <section style={{ marginTop: "48px" }}>
+            <h2>Website cost by type of business</h2>
+            <p>Most small business websites fit one of three packages. These are typical starting points, not limits; the calculator above shows the estimate for your exact choices.</p>
+            <ul>
+              <li><strong>Yoga studio or yoga school:</strong> a 5-page site with classes, schedule, teachers and an enquiry form usually fits Starter, from {starter.price}. Course pages, retreats and online bookings move it to Business or Premium. See <Link href="/websites-for-yoga-schools">websites for yoga studios and schools</Link>.</li>
+              <li><strong>Dental practice or clinic:</strong> treatments, team, patient information and appointment requests usually fit Business, from {business.price}, because each treatment benefits from its own page. See <Link href="/websites-for-dentists">websites for dentists</Link>.</li>
+              <li><strong>Tutor or tuition centre:</strong> a private tutor can start with Starter, from {starter.price}; a centre with several subjects and tutors often fits Business. See <Link href="/websites-for-coaching-classes">websites for tutors and coaching classes</Link> and our <Link href="/blog/tutoring-business-website-checklist">tutoring website checklist</Link>.</li>
+              <li><strong>Gym or fitness studio:</strong> memberships, classes and trainers usually fit Starter or Business; class bookings or online payments fit Premium, from {premium.price}. See <Link href="/websites-for-gyms">websites for gyms</Link>.</li>
+              <li><strong>Online store:</strong> products, cart and payments fit Premium, from {premium.price}. See <Link href="/websites-for-ecommerce">ecommerce websites</Link>.</li>
+            </ul>
+          </section>
+
+          <section style={{ marginTop: "48px" }}>
+            <h2>Website redesign cost</h2>
+            <p>If you already have a website, the calculator works for a redesign too: choose the number of pages the new site needs and the features you want to keep or add. Reusing your current text and photos lowers the cost. Not sure whether you need a full redesign or a refresh? Read <Link href="/blog/signs-your-small-business-website-needs-a-redesign">9 signs your small business website needs a redesign</Link>.</p>
           </section>
 
           <section style={{ marginTop: "48px" }}>
