@@ -133,3 +133,27 @@ export function trackEvent(
     }
   }
 }
+
+
+/** True only on the production site, so local and preview visits are not counted. */
+export function isLiveHost(): boolean {
+  if (typeof window === "undefined") return false;
+  const h = window.location.hostname;
+  return h === "techiitfly.com" || h === "www.techiitfly.com";
+}
+
+/**
+ * Record a lead (WhatsApp, email, phone click or contact form) as the GA4
+ * recommended event "generate_lead". Mark it as a key event in GA4 Admin.
+ */
+export function trackLead(method: string, label?: string) {
+  if (typeof window === "undefined" || !isLiveHost()) return;
+  const gtagFn = (window as unknown as { gtag?: Function }).gtag;
+  if (typeof gtagFn !== "function") return;
+  gtagFn("event", "generate_lead", {
+    method,
+    link_text: label || undefined,
+    page_path: window.location.pathname,
+    utm_source: getStoredUtmSource() || "direct",
+  });
+}

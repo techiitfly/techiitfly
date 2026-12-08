@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { getStoredUtmSource } from "@/lib/tracking";
+import { getStoredUtmSource, isLiveHost, trackLead } from "@/lib/tracking";
 import { GA_MEASUREMENT_ID } from "@/content/site";
 
 export default function Analytics() {
@@ -19,6 +19,26 @@ export default function Analytics() {
       return;
     }
 
+    // Only measure the live site: skip localhost, previews and other hosts
+    if (!isLiveHost()) {
+      return;
+    }
+
+    // Count every WhatsApp, email and phone click as a lead (GA4 "generate_lead")
+    const onLeadClick = (e: MouseEvent) => {
+      const link = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!link) return;
+      const href = link.getAttribute("href") || "";
+      let method: string | null = null;
+      if (/wa\.me|whatsapp\.com/i.test(href)) method = "whatsapp";
+      else if (href.startsWith("mailto:")) method = "email";
+      else if (href.startsWith("tel:")) method = "phone";
+      if (!method) return;
+      const label = (link.getAttribute("aria-label") || link.textContent || "").trim().slice(0, 60);
+      trackLead(method, label);
+    };
+    document.addEventListener("click", onLeadClick, { capture: true });
+
     let loaded = false;
 
     const loadScripts = () => {
@@ -29,10 +49,16 @@ export default function Analytics() {
       const primaryGoogleId = ga4Id || adsId;
       if (primaryGoogleId) {
         window.dataLayer = window.dataLayer || [];
-        function gtag(...args: unknown[]) {
-          window.dataLayer?.push(args);
+        // gtag.js only reads Arguments objects from the dataLayer, so reuse the
+        // stub from layout.tsx (or define the same one) instead of pushing arrays.
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        if (typeof w.gtag !== "function") {
+          w.gtag = function () {
+            // eslint-disable-next-line prefer-rest-params
+            window.dataLayer?.push(arguments);
+          };
         }
-        (window as unknown as { gtag: typeof gtag }).gtag = gtag;
+        const gtag = w.gtag as (...args: unknown[]) => void;
 
         if (ga4Id) gtag("config", ga4Id);
         if (adsId) gtag("config", adsId);
@@ -92,6 +118,7 @@ export default function Analytics() {
     }
 
     return () => {
+      document.removeEventListener("click", onLeadClick, { capture: true });
       events.forEach((evt) => window.removeEventListener(evt, trigger));
       if (timerId) clearTimeout(timerId);
       if (idleId && "cancelIdleCallback" in window) {

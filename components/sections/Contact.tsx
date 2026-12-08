@@ -3,7 +3,7 @@
 import { useState, FormEvent } from "react";
 import Link from "next/link";
 import { SITE, getConsultUrl } from "@/content/site";
-import { getWhatsAppHref, trackEvent } from "@/lib/tracking";
+import { getWhatsAppHref, trackEvent, trackLead } from "@/lib/tracking";
 
 export default function Contact() {
   const web3formsKey = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
@@ -64,6 +64,7 @@ export default function Contact() {
 
       const data = await res.json();
       if (data.success) {
+        trackLead("contact_form", formState.projectType || "contact form");
         setStatus("success");
       } else {
         setStatus("error");
