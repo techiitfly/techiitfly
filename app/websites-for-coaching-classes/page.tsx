@@ -14,17 +14,17 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Tutoring & Coaching Website Design | From $499",
+    absolute: "Tutoring Website Design for Tutors & Tuition Centres | From $499",
   },
   description:
-    "Websites for tutors, tuition centres and coaching classes, from $499. Show subjects, timings and fees, introduce your tutors and get parent enquiries.",
+    "Websites for tutors, tutoring businesses and tuition centres in the US, UK and Europe, from $499. Show subjects, timings and fees and get parent enquiries.",
   alternates: {
     canonical: "/websites-for-coaching-classes",
   },
   openGraph: buildOpenGraph({
     title: "Websites for Coaching Classes & Tutors | TechIITFly",
     description:
-      "Website design for coaching institutes and educators. Batch timings, teacher profiles, syllabus downloads, and direct admission inquiries.",
+      "Websites for tutors, tutoring businesses, tuition centres and coaching classes in the US, UK, Europe and India. Subjects, timings, fees, tutor profiles and parent enquiries.",
     path: "/websites-for-coaching-classes",
     image: "/og/industry-coaching.png",
     alt: "Websites for Coaching Classes & Tutors | TechIITFly",
@@ -32,18 +32,22 @@ export const metadata: Metadata = {
   twitter: buildTwitter({
     title: "Websites for Coaching Classes & Tutors | TechIITFly",
     description:
-      "Website design for coaching institutes and educators. Batch timings, teacher profiles, syllabus downloads, and direct admission inquiries.",
+      "Websites for tutors, tutoring businesses, tuition centres and coaching classes in the US, UK, Europe and India. Subjects, timings, fees, tutor profiles and parent enquiries.",
     image: "/og/industry-coaching.png",
   }),
 };
 
 const COACHING_FAQS = [
   {
-    q: "Can parents contact us directly via WhatsApp?",
-    a: "Yes. Every page features floating and inline WhatsApp buttons pre-filled with the exact batch or subject the parent is interested in.",
+    q: "Do you build websites for tutors in the US and UK?",
+    a: "Yes. We work remotely with tutors, tutoring businesses and tuition centres in the US, UK, Europe and India. Pages are written in US or UK English for parents and students in your area, and you get a fixed written quote after a free call.",
   },
   {
-    q: "Can we display course fees and batch timings?",
+    q: "Can parents contact us directly via WhatsApp?",
+    a: "Yes. Every page features floating and inline WhatsApp buttons pre-filled with the exact subject or session the parent is interested in, plus a simple enquiry form.",
+  },
+  {
+    q: "Can we display fees and session timings?",
     a: "Yes. We organize your subjects, fee structures, faculty credentials, and timetable into clear tables that are easy to browse on mobile phones.",
   },
   {
@@ -228,8 +232,8 @@ export default function CoachingClassesPage() {
           >
             {[
               {
-                title: "Course & Batch Timings",
-                desc: "Clear timetables for morning, evening, and weekend batches with upcoming admission cutoff dates.",
+                title: "Subjects, Sessions & Timings",
+                desc: "Clear timetables for after-school, evening and weekend sessions, one-to-one or group, with term and enrolment dates.",
               },
               {
                 title: "WhatsApp Admission Buttons",

@@ -208,7 +208,8 @@ export default function AboutPage() {
           name: "NIT Durgapur",
         },
         sameAs: [
-          // TODO: Add LinkedIn URL for Aditya Chavhan
+          "https://medium.com/@adityachavhan1489",
+          "https://www.quora.com/profile/Aditya-Chavhan-71",
         ],
       },
     ],

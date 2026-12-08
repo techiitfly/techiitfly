@@ -11,29 +11,37 @@ import { getPageDate } from "@/content/dates";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
-  title: "Websites for Dentists & Dental Clinics",
+  title: "Dental Website Design for Dentists & Dental Practices",
   description:
-    "Websites for dentists in the US, UK, Europe and India: treatment pages, clinic hours, appointment booking and WhatsApp. Live in 7 days at a fixed price.",
+    "Dental website design for practices in the US, UK, Europe and India: treatment pages, opening hours and appointment requests. Fixed price, from $499.",
   alternates: {
     canonical: "/websites-for-dentists",
   },
   openGraph: buildOpenGraph({
-    title: "Websites for Dentists & Dental Clinics | TechIITFly",
+    title: "Dental Website Design for Dentists & Dental Practices | TechIITFly",
     description:
-      "Websites for dentists in the US, UK, Europe and India: treatment pages, clinic hours, appointment booking and WhatsApp. Live in 7 days at a fixed price.",
+      "Dental website design for practices in the US, UK, Europe and India: treatment pages, opening hours and appointment requests. Fixed price, from $499.",
     path: "/websites-for-dentists",
     image: "/og/pricing.png",
     alt: "Websites for Dentists & Dental Clinics | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Websites for Dentists & Dental Clinics | TechIITFly",
+    title: "Dental Website Design for Dentists & Dental Practices | TechIITFly",
     description:
-      "Websites for dentists in the US, UK, Europe and India: treatment pages, clinic hours, appointment booking and WhatsApp. Live in 7 days at a fixed price.",
+      "Dental website design for practices in the US, UK, Europe and India: treatment pages, opening hours and appointment requests. Fixed price, from $499.",
     image: "/og/pricing.png",
   }),
 };
 
 const DENTIST_FAQS = [
+  {
+    q: "Do you build websites for dental practices in the US and UK?",
+    a: "Yes. We work remotely with dental practices in the US, UK, Europe and India. Pages are written in US or UK English, with your local phone format, opening hours and an appointment request form. You get a fixed written quote after a free call.",
+  },
+  {
+    q: "Can a dental practice website include an AI chatbot?",
+    a: "Yes. A chatbot can answer common questions such as opening hours, treatments offered, payment options you list and how to book, using only your approved information, and pass anything clinical to your team. Chatbots are scoped and quoted per project after a free call.",
+  },
   {
     q: "How much does a dental clinic website cost?",
     a: "Our dental clinic website packages start from $499 with fixed, upfront pricing and zero monthly platform fees. You can view full package tiers and optional add-ons on our pricing page.",
@@ -52,7 +60,7 @@ const DENTIST_FAQS = [
   },
   {
     q: "How is having our own clinic website better than relying solely on third-party directories?",
-    a: "Third-party directories charge recurring commissions and display ads for competing clinics right next to your profile. Having your own independent website establishes professional credibility, retains 100% of your patient leads directly on WhatsApp, and builds long-term brand equity in your locality.",
+    a: "Third-party directories charge recurring commissions and display ads for competing clinics right next to your profile. Having your own independent website establishes professional credibility, keeps patient enquiries coming straight to your practice, and builds long-term trust in your local area.",
   },
   {
     q: "How long does it take, and what do you need from us to start?",
@@ -166,7 +174,7 @@ export default function WebsitesForDentistsPage() {
               marginBottom: "18px",
             }}
           >
-            Websites for Dentists &amp; Dental Clinics
+            Dental Website Design for Dentists &amp; Dental Practices
           </h1>
 
           <p
@@ -179,7 +187,7 @@ export default function WebsitesForDentistsPage() {
               margin: "0 auto 20px",
             }}
           >
-            Websites for dental clinics and practices worldwide with treatment pages, clinic hours, appointment requests and WhatsApp booking. Live in 7 days, fixed price.
+            Websites for dental practices and clinics in the US, UK, Europe and India, with treatment pages, opening hours, online appointment requests and click-to-call or WhatsApp booking. Fixed written price, from $499. Starter sites go live in 7 days.
           </p>
 
           <p
@@ -564,8 +572,8 @@ export default function WebsitesForDentistsPage() {
             {[
               {
                 badge: "SCHEDULING",
-                title: "Clinic Timings & Shift Hours",
-                desc: "Clear morning and evening consulting hours (e.g. 10 AM–1 PM, 5 PM–9 PM), Sunday consultation slots, and emergency toothache protocol.",
+                title: "Opening Hours & Emergency Info",
+                desc: "Clear opening hours, early, late or weekend appointments, and what patients should do in a dental emergency.",
               },
               {
                 badge: "LOCAL PATIENT NAVIGATION",

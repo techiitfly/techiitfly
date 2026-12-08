@@ -8,9 +8,9 @@ import { getPageDate } from "@/content/dates";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
-  title: "Gym & Fitness Center Websites | From $499",
+  title: { absolute: "Gym Website Design for Gyms & Fitness Studios | From $499" },
   description:
-    "Websites for gyms and fitness clubs in the US, UK, Europe and India: membership tables, trainer profiles, class schedules and booking. Live in 7 days.",
+    "Gym website design for gyms, fitness studios and personal trainers in the US, UK and Europe: memberships, class timetables, trainers and free trial sign-ups. From $499.",
   keywords: [
     "websites for gyms",
     "gym website development",
@@ -25,17 +25,17 @@ export const metadata: Metadata = {
     canonical: "/websites-for-gyms",
   },
   openGraph: buildOpenGraph({
-    title: "Gym & Fitness Center Websites | From $499",
+    title: "Gym Website Design for Gyms & Fitness Studios | From $499",
     description:
-      "Websites for gyms and fitness clubs in the US, UK, Europe and India: membership tables, trainer profiles, class schedules and booking. Live in 7 days.",
+      "Gym website design for gyms, fitness studios and personal trainers in the US, UK and Europe: memberships, class timetables, trainers and free trial sign-ups. From $499.",
     path: "/websites-for-gyms",
     image: "/og/pricing.png",
     alt: "Websites for Gyms & Fitness Centers | TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Gym & Fitness Center Websites | From $499",
+    title: "Gym Website Design for Gyms & Fitness Studios | From $499",
     description:
-      "Websites for gyms and fitness clubs in the US, UK, Europe and India: membership tables, trainer profiles, class schedules and booking. Live in 7 days.",
+      "Gym website design for gyms, fitness studios and personal trainers in the US, UK and Europe: memberships, class timetables, trainers and free trial sign-ups. From $499.",
     image: "/og/pricing.png",
   }),
 };
@@ -46,8 +46,8 @@ const GYM_FAQS = [
     a: "Visitors tap a 1-click button on your website ('Claim Free 1-Day Trial Pass') that opens WhatsApp with a pre-filled message mentioning their preferred workout time or goal (e.g. 'Hi, I'd like to book a free 1-day workout trial at your gym'). You get their direct phone number instantly without friction.",
   },
   {
-    q: "Can members check our workout class timetable and batch timings on their phones?",
-    a: "Yes. We build responsive, swipe-friendly weekly schedules showing morning and evening batches for Strength & Conditioning, HIIT, Zumba, CrossFit, Cardio, and Yoga with timings and trainer names clearly displayed.",
+    q: "Can members check our class timetable on their phones?",
+    a: "Yes. We build responsive, swipe-friendly weekly schedules showing morning and evening classes for Strength & Conditioning, HIIT, Zumba, CrossFit, Cardio, and Yoga with timings and trainer names clearly displayed.",
   },
   {
     q: "Will this website help our gym rank on Google Maps when people search 'gym near me'?",
@@ -81,7 +81,7 @@ const GYM_FEATURES = [
   {
     icon: "🗓️",
     title: "Live Class Timetable & Schedule",
-    desc: "Mobile-friendly daily and weekly slots for Zumba, HIIT, Strength, CrossFit, and functional training with coach names and batch capacities.",
+    desc: "Mobile-friendly daily and weekly slots for Zumba, HIIT, Strength, CrossFit, and functional training with coach names and class capacities.",
   },
   {
     icon: "🏋️‍♂️",
@@ -96,7 +96,7 @@ const GYM_FEATURES = [
   {
     icon: "📍",
     title: "Google Maps & Local Search SEO",
-    desc: "Rank higher when local fitness enthusiasts search 'best gym near me' or 'fitness center in [locality]' with localized Schema.org markup.",
+    desc: "Rank higher when local fitness enthusiasts search 'best gym near me' or 'gym in [your town]' with localized Schema.org markup.",
   },
   {
     icon: "🔥",
@@ -137,7 +137,7 @@ const PACKAGES = [
       "Up to 10 custom designed pages",
       "Trainer profile directory with certification badges",
       "Transformation gallery with filterable before/after tags",
-      "CMS admin panel to update batch timings, offers & seasonal fees",
+      "Admin panel to update class times, offers and membership prices",
       "Google Analytics 4 & Meta Pixel conversion tracking",
       "Full local SEO optimization for 'gym near me' queries",
       "30 days of post-launch priority support",
@@ -306,8 +306,8 @@ export default function WebsitesForGymsPage() {
             }}
           >
             TechIITFly builds fast, mobile-friendly websites for gyms, CrossFit boxes, and fitness clubs.
-            Showcase membership plans, batch timetables, certified trainers, and convert local fitness seekers
-            with 1-tap WhatsApp free trial passes. Fixed prices from $499, live in 7 days.
+            Showcase membership plans, class timetables and certified trainers, and turn local visitors into
+            free trial sign-ups by form, call or WhatsApp. Fixed prices from $499; Starter sites go live in 7 days.
           </p>
 
           <p
@@ -642,10 +642,10 @@ export default function WebsitesForGymsPage() {
                     margin: 0,
                   }}
                 >
-                  ⚡ Daily Batch Schedule (Example)
+                  ⚡ Daily Class Schedule (Example)
                 </h3>
                 <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.85rem", color: "var(--muted)", margin: "4px 0 0" }}>
-                  Updated weekly · Morning &amp; Evening Batches
+                  Updated weekly · Morning &amp; Evening Classes
                 </p>
               </div>
 
@@ -686,11 +686,11 @@ export default function WebsitesForGymsPage() {
                 </thead>
                 <tbody>
                   {[
-                    { time: "06:30 AM – 07:30 AM", class: "Strength & Conditioning", coach: "Head Coach Aman (CSCS)", intensity: "High 🔥", msg: "Strength batch (6:30 AM)" },
-                    { time: "07:45 AM – 08:30 AM", class: "HIIT & Core Burn", coach: "Coach Priya (ACE)", intensity: "Very High ⚡", msg: "HIIT batch (7:45 AM)" },
-                    { time: "09:00 AM – 10:00 AM", class: "Mobility & Recovery Yoga", coach: "Coach Rohan", intensity: "Moderate 🧘", msg: "Mobility Yoga (9:00 AM)" },
-                    { time: "05:30 PM – 06:30 PM", class: "CrossFit & Kettlebell", coach: "Coach Aman (CrossFit L2)", intensity: "High 🔥", msg: "CrossFit batch (5:30 PM)" },
-                    { time: "07:00 PM – 08:00 PM", class: "Cardio Kickboxing / Zumba", coach: "Coach Ananya", intensity: "High 🥊", msg: "Kickboxing batch (7:00 PM)" },
+                    { time: "06:30 AM – 07:30 AM", class: "Strength & Conditioning", coach: "Head Coach Sam (CSCS)", intensity: "High 🔥", msg: "Strength class (6:30 AM)" },
+                    { time: "07:45 AM – 08:30 AM", class: "HIIT & Core Burn", coach: "Coach Emma (ACE)", intensity: "Very High ⚡", msg: "HIIT class (7:45 AM)" },
+                    { time: "09:00 AM – 10:00 AM", class: "Mobility & Recovery Yoga", coach: "Coach Leo", intensity: "Moderate 🧘", msg: "Mobility Yoga (9:00 AM)" },
+                    { time: "05:30 PM – 06:30 PM", class: "CrossFit & Kettlebell", coach: "Coach Sam (CrossFit L2)", intensity: "High 🔥", msg: "CrossFit class (5:30 PM)" },
+                    { time: "07:00 PM – 08:00 PM", class: "Cardio Kickboxing / Zumba", coach: "Coach Mia", intensity: "High 🥊", msg: "Kickboxing class (7:00 PM)" },
                   ].map((row, idx) => (
                     <tr key={idx} style={{ borderBottom: "1px solid var(--border)" }}>
                       <td style={{ padding: "16px", fontFamily: "var(--font-geist-mono)", fontSize: "0.85rem", color: "var(--text)" }}>
@@ -980,7 +980,7 @@ export default function WebsitesForGymsPage() {
               {
                 day: "Day 1",
                 title: "15-Minute Discovery & Asset Collection",
-                desc: "We discuss your membership tiers, batch timings, trainer profiles, and collect your gym logo and photos.",
+                desc: "We discuss your membership tiers, class timetable, trainer profiles, and collect your gym logo and photos.",
               },
               {
                 day: "Day 2–3",
