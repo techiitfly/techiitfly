@@ -34,7 +34,7 @@ import { ORGANIZATION_SCHEMA, WEBSITE_SCHEMA } from "@/lib/schema";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.techiitfly.com"),
   title: {
-    default: "AI Chatbots for Business | TechIITFly",
+    default: "Website Design & AI Chatbots for Small Businesses | TechIITFly",
     template: "%s | TechIITFly",
   },
   description: SITE.metaDescription,
@@ -46,14 +46,14 @@ export const metadata: Metadata = {
   ],
   creator: "TechIITFly",
   openGraph: buildOpenGraph({
-    title: "AI Chatbots for Business | TechIITFly",
+    title: "Website Design & AI Chatbots for Small Businesses | TechIITFly",
     description: SITE.metaDescription,
     path: "/",
     image: "/og/home.png",
     alt: "TechIITFly — Global Web Engineering & AI Studio",
   }),
   twitter: buildTwitter({
-    title: "AI Chatbots for Business | TechIITFly",
+    title: "Website Design & AI Chatbots for Small Businesses | TechIITFly",
     description: SITE.metaDescription,
     image: "/og/home.png",
   }),

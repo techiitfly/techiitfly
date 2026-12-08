@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import Testimonials from "@/components/sections/Testimonials";
 import { SITE, getConsultUrl, getWhatsAppUrl } from "@/content/site";
 import { getPageDate } from "@/content/dates";
 import { PROCESS_STEPS } from "@/content/process";
@@ -12,10 +13,10 @@ import styles from "./yoga.module.css";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Yoga School Website Design for TTCs & Retreats | From $499",
+    absolute: "Yoga Studio & Yoga School Website Design | From $499",
   },
   description:
-    "Websites for yoga schools, teacher trainings and retreats, from $499. Course dates, prices, teacher bios and WhatsApp enquiries for international students.",
+    "Websites for yoga studios, schools and retreats in the US, UK and Europe, from $499. Show schedules, prices and teachers, and take enquiries or bookings.",
   alternates: {
     canonical: "/websites-for-yoga-schools",
   },
@@ -1125,6 +1126,8 @@ export default function YogaSchoolsPage() {
           </section>
 
           <OrganicDivider />
+
+          <Testimonials only={["YogaGarhi"]} />
 
           {/* ─── 5. FREQUENTLY ASKED QUESTIONS (6 FAQS) ─────────────────────────── */}
           <section

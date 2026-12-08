@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import Testimonials from "@/components/sections/Testimonials";
 import HowItWorks from "@/components/sections/HowItWorks";
 import Guarantee from "@/components/sections/Guarantee";
 import ConsultationBand from "@/components/sections/ConsultationBand";
@@ -13,10 +14,10 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Coaching Class Website Design for Tutors | From $499",
+    absolute: "Tutoring & Coaching Website Design | From $499",
   },
   description:
-    "Websites for coaching classes, institutes and tutors, from $499. Show batch timings, fees and results, and get parent enquiries on WhatsApp. Live in 7 days.",
+    "Websites for tutors, tuition centres and coaching classes, from $499. Show subjects, timings and fees, introduce your tutors and get parent enquiries.",
   alternates: {
     canonical: "/websites-for-coaching-classes",
   },
@@ -323,6 +324,8 @@ export default function CoachingClassesPage() {
 
         {/* Consultation Band */}
         <ConsultationBand />
+
+        <Testimonials only={["Mathsy"]} />
 
         {/* Coaching FAQs */}
         <section style={{ padding: "80px 24px", background: "var(--surface)", borderTop: "1px solid var(--border)" }}>

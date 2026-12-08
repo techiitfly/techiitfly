@@ -11,8 +11,8 @@ const SWIPE_THRESHOLD_PX = 40;
 // One slide per testimonial. Fixed-height track, so the page length does not grow with more entries.
 // Auto-advances right to left, pauses on hover, focus, touch and while a video plays,
 // and does not auto-advance when the visitor prefers reduced motion.
-export default function Testimonials() {
-  const items = TESTIMONIALS;
+export default function Testimonials({ only }: { only?: string[] } = {}) {
+  const items = only ? TESTIMONIALS.filter((t) => only.includes(t.business)) : TESTIMONIALS;
   const count = items.length;
 
   const [index, setIndex] = useState(0);

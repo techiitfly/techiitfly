@@ -2,7 +2,7 @@ export const SITE_LAST_UPDATED = "October 2026";
 export const SITE_LAST_UPDATED_ISO = "2026-10-10";
 
 export const PAGE_DATES: Record<string, { display: string; iso: string }> = {
-  "/": { display: "December 2026", iso: "2026-12-05" },
+  "/": { display: "December 2026", iso: "2026-12-08" },
   "/ai-chatbot-development": { display: "December 2026", iso: "2026-12-05" },
   "/pricing": { display: "December 2026", iso: "2026-12-05" },
   "/industries": { display: "October 2026", iso: "2026-10-28" },
@@ -11,8 +11,8 @@ export const PAGE_DATES: Record<string, { display: string; iso: string }> = {
   "/website-development": { display: "December 2026", iso: "2026-12-05" },
   "/website-cost-calculator": { display: "December 2026", iso: "2026-12-05" },
   "/website-development-pune": { display: "December 2026", iso: "2026-12-05" },
-  "/websites-for-yoga-schools": { display: "December 2026", iso: "2026-12-05" },
-  "/websites-for-coaching-classes": { display: "December 2026", iso: "2026-12-05" },
+  "/websites-for-yoga-schools": { display: "December 2026", iso: "2026-12-08" },
+  "/websites-for-coaching-classes": { display: "December 2026", iso: "2026-12-08" },
   "/websites-for-gyms": { display: "November 2026", iso: "2026-11-13" },
   "/websites-for-dentists": { display: "November 2026", iso: "2026-11-12" },
   "/website-cost-india": { display: "November 2026", iso: "2026-11-12" },

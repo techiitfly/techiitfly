@@ -169,7 +169,7 @@ export default function Hero() {
               marginBottom: "16px",
             }}
           >
-            AI chatbots built around your business.
+            Websites and AI chatbots for small businesses.
           </h1>
 
           {/* Subline */}
@@ -182,7 +182,7 @@ export default function Hero() {
               marginBottom: "28px",
             }}
           >
-            Explore a website assistant that helps customers find answers in your business information. See our multilingual demo and discuss an early-access pilot with our remote engineering team.
+            We build fast, custom websites for small businesses in the US, UK and Europe, and website assistants that answer customers from your own information. See our multilingual chatbot demo.
           </p>
 
           {/* CTAs */}

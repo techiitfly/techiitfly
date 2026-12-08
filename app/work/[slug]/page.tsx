@@ -25,10 +25,12 @@ export async function generateMetadata({
   if (!project) {
     return { title: "Project Not Found" };
   }
-  const pageTitle =
-    project.slug === "mathsy"
-      ? "Mathsy Learning Platform Case Study"
-      : `${project.title} Website Case Study`;
+  const CASE_TITLES: Record<string, string> = {
+    yogagarhi: "Yoga Retreat Website Case Study: YogaGarhi",
+    yogicpath: "Yoga Teacher Training Website: Yogic Path",
+    mathsy: "Tutoring Platform & AI Chatbot: Mathsy Case Study",
+  };
+  const pageTitle = CASE_TITLES[project.slug] ?? `${project.title} Website Case Study`;
   const ogImage = `/og/work-${project.slug}.png`;
   const ogTitle = `${pageTitle} | TechIITFly`;
 
