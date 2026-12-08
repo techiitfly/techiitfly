@@ -18,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/website-cost-india",
     "/website-maintenance-services",
     "/outsource-website-development-india",
+    "/small-business-website-guide",
+    "/ai-chatbot-guide",
     "/websites-for-ecommerce",
     "/ecommerce-website-development-pune",
     "/about",

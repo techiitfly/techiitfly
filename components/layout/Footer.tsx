@@ -160,6 +160,12 @@ export default function Footer() {
           >
             Blog
           </Link>
+          <Link href="/small-business-website-guide" style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}>
+            Website Guide
+          </Link>
+          <Link href="/ai-chatbot-guide" style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}>
+            AI Chatbot Guide
+          </Link>
           <a
             href={getConsultUrl()}
             target="_blank"

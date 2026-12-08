@@ -17,6 +17,7 @@ export const metadata: Metadata = {
 };
 
 const guides = [
+  ["The complete AI chatbot guide for business websites", "/ai-chatbot-guide"],
   ["How to add an AI chatbot to your business website", "/blog/add-ai-chatbot-to-business-website"],
   ["What an AI chatbot costs for a business website", "/blog/ai-chatbot-cost-for-business-website"],
   ["AI chatbots for small business websites", "/blog/ai-chatbot-for-small-business-website"],

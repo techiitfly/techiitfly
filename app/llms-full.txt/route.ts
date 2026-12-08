@@ -7,7 +7,11 @@ function guidesSection(siteUrl: string): string {
   const lines = posts.map(
     (p) => `- [${p.metaTitle || p.title}](${siteUrl}/blog/${p.slug}): ${p.description}`
   );
-  return `## Guides and Articles (${posts.length})
+  return `## Complete Guides
+- Small business website guide (plan, cost, build, launch, maintain): ${siteUrl}/small-business-website-guide
+- AI chatbot guide for business websites: ${siteUrl}/ai-chatbot-guide
+
+## Guides and Articles (${posts.length})
 ${lines.join("\n")}
 
 ## For US, UK and European Businesses

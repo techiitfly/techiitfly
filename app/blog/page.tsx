@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { getAllPosts } from "@/lib/blog";
@@ -180,6 +181,10 @@ export default function BlogIndexPage() {
             zIndex: 1,
           }}
         >
+          <p style={{ textAlign: "center", marginBottom: "28px", color: "var(--muted)" }}>
+            Start here: <Link href="/small-business-website-guide">the small business website guide</Link> ·{" "}
+            <Link href="/ai-chatbot-guide">the AI chatbot guide</Link>
+          </p>
           <BlogClient posts={posts} />
         </section>
       </main>
