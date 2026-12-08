@@ -1,5 +1,23 @@
 import { NextResponse } from "next/server";
 import { SITE } from "@/content/site";
+import { getAllPosts } from "@/lib/blog";
+
+function guidesSection(siteUrl: string): string {
+  const posts = getAllPosts();
+  const lines = posts.map(
+    (p) => `- [${p.metaTitle || p.title}](${siteUrl}/blog/${p.slug}): ${p.description}`
+  );
+  return `## Guides and Articles (${posts.length})
+${lines.join("\n")}
+
+## For US, UK and European Businesses
+- Outsource website development to India (how we work across time zones, fixed USD prices, ownership): ${siteUrl}/outsource-website-development-india
+
+## Free Tools
+- Website Cost Calculator: instant estimate with a line-by-line breakdown based on TechIITFly's fixed prices. ${siteUrl}/website-cost-calculator
+- Website X-ray: compare your website's speed, Core Web Vitals and SEO against competitors. ${siteUrl}/xray
+`;
+}
 
 export const dynamic = "force-static";
 
@@ -87,6 +105,7 @@ Unlike traditional web agencies that use account managers, project managers, and
    - Solution: 4-portal edtech learning platform (Student portal, Tutor portal, Parent portal, Admin management).
    - Case Study URL: ${SITE.siteUrl}/work/mathsy
 
+${guidesSection(SITE.siteUrl)}
 ## Official URLs & Sitemaps
 - Homepage: https://www.techiitfly.com
 - About Page: https://www.techiitfly.com/about

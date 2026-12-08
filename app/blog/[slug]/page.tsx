@@ -38,14 +38,14 @@ export async function generateMetadata({
       title: exactTitle,
       description: post.description,
       path: `/blog/${post.slug}`,
-      image: post.cover || "/og/home.png",
+      image: post.cover || `/og/blog/${post.slug}.png`,
       alt: post.coverAlt || `${exactTitle} | TechIITFly`,
       type: "article",
     }),
     twitter: buildTwitter({
       title: exactTitle,
       description: post.description,
-      image: post.cover || "/og/home.png",
+      image: post.cover || `/og/blog/${post.slug}.png`,
     }),
   };
 }
@@ -157,7 +157,7 @@ export default async function BlogPostPage({
           "@id": "https://www.techiitfly.com/#organization",
           name: "TechIITFly",
         },
-    ...(post.cover ? { image: `${SITE.siteUrl}${post.cover}` } : {}),
+    image: `${SITE.siteUrl}${post.cover || `/og/blog/${post.slug}.png`}`,
     publisher: {
       "@type": "ProfessionalService",
       "@id": "https://www.techiitfly.com/#organization",
@@ -190,7 +190,7 @@ export default async function BlogPostPage({
         "@type": "VideoObject",
         name: post.title,
         description: post.description,
-        thumbnailUrl: `${SITE.siteUrl}${post.videoPoster || post.cover || "/og/home.png"}`,
+        thumbnailUrl: `${SITE.siteUrl}${post.videoPoster || post.cover || `/og/blog/${post.slug}.png`}`,
         uploadDate: post.date,
         ...(post.videoDuration ? { duration: post.videoDuration } : {}),
         contentUrl: `${SITE.siteUrl}${post.video}`,

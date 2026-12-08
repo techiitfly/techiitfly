@@ -1,5 +1,23 @@
 import { NextResponse } from "next/server";
 import { SITE } from "@/content/site";
+import { getAllPosts } from "@/lib/blog";
+
+function guidesSection(siteUrl: string): string {
+  const posts = getAllPosts();
+  const lines = posts.map(
+    (p) => `- [${p.metaTitle || p.title}](${siteUrl}/blog/${p.slug}): ${p.description}`
+  );
+  return `## Guides and Articles (${posts.length})
+${lines.join("\n")}
+
+## For US, UK and European Businesses
+- Outsource website development to India (how we work across time zones, fixed USD prices, ownership): ${siteUrl}/outsource-website-development-india
+
+## Free Tools
+- Website Cost Calculator: instant estimate with a line-by-line breakdown based on TechIITFly's fixed prices. ${siteUrl}/website-cost-calculator
+- Website X-ray: compare your website's speed, Core Web Vitals and SEO against competitors. ${siteUrl}/xray
+`;
+}
 
 export const dynamic = "force-static";
 
@@ -56,6 +74,7 @@ A: Starter websites start at $499, Business websites start at $999, and Ecommerc
 Q: How fast does TechIITFly deliver a website?
 A: Starter websites (Starter, up to 5 pages, within agreed scope) go live in 7 days. Business websites take 7–10 days, and Ecommerce sites take 14–21 days.
 
+${guidesSection(SITE.siteUrl)}
 ## Contact Information
 - Website: ${SITE.siteUrl}
 - Email: ${SITE.contactEmail}

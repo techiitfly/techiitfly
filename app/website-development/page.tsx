@@ -193,7 +193,7 @@ export default function WebsiteDevelopmentPage() {
             Website builders are a fine start, but many small businesses outgrow them: pages get slow, design options run out and monthly fees add up. A custom website gives you a faster site, a design that fits your brand, and code you own outright, so you are not locked into one platform.
           </p>
           <p>
-            Working with a remote team also keeps costs predictable. You get a fixed price and clear milestones, and you review progress on a private link before anything goes live. Before hiring any developer, read our list of <Link href="/blog/questions-to-ask-before-hiring-a-website-developer">questions to ask before hiring a website developer</Link>.
+            Working with a remote team also keeps costs predictable. You get a fixed price and clear milestones, and you review progress on a private link before anything goes live. If you are weighing up an offshore team, see <Link href="/outsource-website-development-india">how outsourcing website development to India works with us</Link>. Before hiring any developer, read our list of <Link href="/blog/questions-to-ask-before-hiring-a-website-developer">questions to ask before hiring a website developer</Link>.
           </p>
         </section>
 
