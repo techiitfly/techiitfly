@@ -1376,6 +1376,18 @@ export default function YogaSchoolsPage() {
                 >
                   Read our yoga school website checklist
                 </Link>
+                {" · "}
+                <Link
+                  href="/blog/ai-chatbot-for-yoga-studio"
+                  style={{
+                    color: "var(--yoga-text)",
+                    textDecoration: "underline",
+                    textUnderlineOffset: "3px",
+                    fontWeight: 500,
+                  }}
+                >
+                  AI chatbot for yoga studios
+                </Link>
               </p>
 
               <div

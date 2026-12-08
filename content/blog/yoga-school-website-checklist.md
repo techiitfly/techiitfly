@@ -123,3 +123,5 @@ We build it for you. You share your content and photos, and we handle the design
 Related: [Small business website cost in 2026](/blog/small-business-website-cost) · [AI chatbot for a small business website](/blog/ai-chatbot-for-small-business-website)
 
 Want a quick budget first? Try our free [website cost calculator](/website-cost-calculator) for an instant estimate.
+
+Thinking about answering student questions automatically? Read our guide to an [AI chatbot for yoga studios, schools and retreats](/blog/ai-chatbot-for-yoga-studio).

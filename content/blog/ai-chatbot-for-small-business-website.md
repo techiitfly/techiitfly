@@ -94,7 +94,7 @@ For a small business, the easiest way to keep costs predictable is to start with
 
 ## See a small business chatbot in action
 
-Two of our clients use website chatbots built on their own information: [YogaGarhi](/work/yogagarhi), a yoga teacher training school, and [Mathsy](/work/mathsy), an online maths and science tuition business. You can also try the multilingual demo on our [AI chatbot development page](/ai-chatbot-development#demo). Before you choose any chatbot, run it through our [25 questions to test an AI chatbot before buying](/blog/questions-to-test-ai-chatbot-before-buying).
+Two of our clients use website chatbots built on their own information: [YogaGarhi](/work/yogagarhi), a yoga teacher training school (see our guide to an [AI chatbot for yoga studios](/blog/ai-chatbot-for-yoga-studio)), and [Mathsy](/work/mathsy), an online maths and science tuition business. You can also try the multilingual demo on our [AI chatbot development page](/ai-chatbot-development#demo). Before you choose any chatbot, run it through our [25 questions to test an AI chatbot before buying](/blog/questions-to-test-ai-chatbot-before-buying).
 
 ## How TechIITFly can help
 
