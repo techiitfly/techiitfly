@@ -88,4 +88,6 @@ Tell us what you teach and who you teach, and we will suggest the simplest site 
 
 [Button: Ask about a tutoring website]
 
+Once your website is clear, a chatbot can answer parents' repeated questions at any hour. Read our guide to an [AI chatbot for a tutoring business](/blog/ai-chatbot-for-tutoring-business).
+
 Related: [Websites for coaching classes and tutors](/websites-for-coaching-classes) · [Small business website cost in 2026](/blog/small-business-website-cost) · [Questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) · [Pricing](/pricing)
