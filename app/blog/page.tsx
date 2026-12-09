@@ -8,9 +8,9 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 import BlogClient from "./BlogClient";
 
 export const metadata: Metadata = {
-  title: "Blog",
+  title: "Website & AI Chatbot Guides for Small Business",
   description:
-    "Guides on websites, apps and AI for small businesses, plus our build-in-public series on creating an AI chatbot.",
+    "Practical guides on website costs, checklists and AI chatbots for small businesses in the US, UK, Europe and India. Plain answers, no jargon.",
   alternates: {
     canonical: "/blog",
   },
