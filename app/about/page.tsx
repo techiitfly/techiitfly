@@ -208,6 +208,7 @@ export default function AboutPage() {
           name: "NIT Durgapur",
         },
         sameAs: [
+          "https://www.linkedin.com/in/adityachavhan/",
           "https://medium.com/@adityachavhan1489",
           "https://www.quora.com/profile/Aditya-Chavhan-71",
         ],
