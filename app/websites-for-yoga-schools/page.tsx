@@ -178,7 +178,7 @@ const YOGA_WEBSITE_ESSENTIALS = [
 const YOGA_FAQS = [
   {
     q: "How much does a website for a yoga school or retreat cost?",
-    a: "Our yoga school website packages start from $499 with fixed, upfront pricing. There are zero monthly platform commissions or hidden software fees. You can view our full tier options and optional add-ons on our pricing page.",
+    a: "Our yoga school website packages start from $499 with fixed, upfront pricing. There are zero monthly platform commissions or hidden software fees. You can view our full tier options and optional add-ons on our pricing page. For a rough budget first, try our free website cost calculator.",
   },
   {
     q: "How fast will our yoga school website be ready?",
@@ -1416,6 +1416,13 @@ export default function YogaSchoolsPage() {
                   style={{ color: "var(--yoga-muted)", textDecoration: "underline" }}
                 >
                   Yoga &amp; Wellness Blog
+                </Link>
+                <span>·</span>
+                <Link
+                  href="/website-cost-calculator"
+                  style={{ color: "var(--yoga-muted)", textDecoration: "underline" }}
+                >
+                  Free website cost calculator
                 </Link>
               </div>
             </div>

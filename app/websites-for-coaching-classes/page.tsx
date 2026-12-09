@@ -331,6 +331,16 @@ export default function CoachingClassesPage() {
 
         <Testimonials only={["Mathsy"]} />
 
+        <section style={{ padding: "32px 24px 0", background: "var(--surface)" }}>
+          <p style={{ maxWidth: "800px", margin: "0 auto", textAlign: "center" }}>
+            Want a rough budget first? Try our{" "}
+            <Link href="/website-cost-calculator" style={{ color: "var(--accent)", textDecoration: "underline" }}>
+              free website cost calculator
+            </Link>
+            .
+          </p>
+        </section>
+
         {/* Coaching FAQs */}
         <section style={{ padding: "80px 24px", background: "var(--surface)", borderTop: "1px solid var(--border)" }}>
           <div style={{ maxWidth: "800px", margin: "0 auto" }}>
