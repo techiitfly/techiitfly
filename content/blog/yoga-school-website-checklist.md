@@ -1,6 +1,6 @@
 ---
 title: "Yoga School Website Checklist: 15 Must-Haves (2026)"
-metaTitle: "Yoga Studio Website Checklist: 15 Must-Haves (2026)"
+metaTitle: "Yoga Studio & School Website Checklist: 15 Must-Haves (2026)"
 description: "A practical checklist for yoga schools, teacher trainings and retreats: what your website needs to build trust, show dates and prices, and get bookings."
 date: "2026-11-11"
 updated: "2026-12-08"
