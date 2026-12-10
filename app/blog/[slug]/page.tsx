@@ -191,7 +191,8 @@ export default async function BlogPostPage({
         name: post.title,
         description: post.description,
         thumbnailUrl: `${SITE.siteUrl}${post.videoPoster || post.cover || `/og/blog/${post.slug}.png`}`,
-        uploadDate: post.date,
+        // Google needs a full ISO 8601 datetime with a timezone here; post dates are date-only (IST).
+        uploadDate: post.date.includes("T") ? post.date : `${post.date}T00:00:00+05:30`,
         ...(post.videoDuration ? { duration: post.videoDuration } : {}),
         contentUrl: `${SITE.siteUrl}${post.video}`,
         embedUrl: `${SITE.siteUrl}/blog/${post.slug}`,
