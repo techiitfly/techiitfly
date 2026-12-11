@@ -67,4 +67,6 @@ No. Maintenance is billed month to month.
 Related: [Website maintenance services](/website-maintenance-services) · [AI chatbot for your business website](/ai-chatbot-development) · [Website cost in India](/website-cost-india) · [Pricing](/pricing)
 
 
+Want to see how common these problems are? We [checked 562 small business websites](/blog/small-business-website-check-562-sites) and 1 in 8 did not open at all.
+
 Related: [Small business website cost in 2026](/blog/small-business-website-cost) · [Questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer)
