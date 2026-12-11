@@ -190,7 +190,7 @@ export default function WebsiteCostCalculatorPage() {
 
           <section style={{ marginTop: "48px" }}>
             <h2>Website redesign and rebuild cost</h2>
-            <p>If you already have a website, the calculator works for a redesign or a full rebuild too: select &quot;Redesign or rebuild&quot;, then choose the number of pages the new site needs and the features you want to keep or add. A redesign is priced like a new build, because the pages, design and code are made again. Reusing your current text and photos lowers the cost, since you can leave content writing off. Not sure whether you need a full redesign or a refresh? Read <Link href="/blog/signs-your-small-business-website-needs-a-redesign">9 signs your small business website needs a redesign</Link>.</p>
+            <p>If you already have a website, the calculator works for a redesign or a full rebuild too: select &quot;Redesign or rebuild&quot;, then choose the number of pages the new site needs and the features you want to keep or add. A redesign is priced like a new build, because the pages, design and code are made again. Reusing your current text and photos lowers the cost, since you can leave content writing off. For the full breakdown, including the costs people forget, read our guide to <Link href="/blog/website-redesign-cost">website redesign cost</Link>. Not sure whether you need a full redesign or a refresh? Read <Link href="/blog/signs-your-small-business-website-needs-a-redesign">9 signs your small business website needs a redesign</Link>.</p>
           </section>
 
           <section style={{ marginTop: "48px" }}>
