@@ -340,6 +340,20 @@ export default function ServicesSection() {
           >
             See starting prices →
           </Link>
+          <span aria-hidden="true" style={{ margin: "0 12px", color: "var(--muted)" }}>·</span>
+          <Link
+            href="/website-cost-calculator"
+            style={{
+              fontFamily: "var(--font-geist-sans)",
+              fontSize: "0.95rem",
+              fontWeight: 600,
+              color: "var(--accent)",
+              textDecoration: "underline",
+              textUnderlineOffset: "4px",
+            }}
+          >
+            Website cost calculator →
+          </Link>
         </div>
       </div>
     </section>

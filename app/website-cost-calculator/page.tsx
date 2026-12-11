@@ -6,14 +6,16 @@ import Footer from "@/components/layout/Footer";
 import Calculator from "./Calculator";
 import { SITE } from "@/content/site";
 import { WEB_PLANS, ADDON_PRICES } from "@/content/pricing";
+
+const usd = (n: number) => `$${Math.round(n).toLocaleString("en-US")}`;
 import { getPageDate } from "@/content/dates";
 import { getOrganizationReference } from "@/lib/schema";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 const path = "/website-cost-calculator";
-const title = "Website Cost Calculator: Free Website Design Price Estimator";
+const title = "Website Cost Calculator: Free Web Design Price Estimator";
 const description =
-  "Free website cost calculator for small businesses in the US, UK and Europe. Pick pages, design and features for an instant website design price estimate, including redesigns.";
+  "Free website cost calculator for small businesses. Pick pages, design and features for an instant web design price estimate, new site or redesign. No sign-up.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | TechIITFly` },
@@ -25,7 +27,20 @@ export const metadata: Metadata = {
 
 const [starter, business, premium] = WEB_PLANS;
 
+const examples = [
+  { site: "5-page website, template design", plan: starter.name, total: starter.priceAmount },
+  { site: "5-page website with domain and hosting for a year", plan: starter.name, total: starter.priceAmount + ADDON_PRICES.domainHosting },
+  { site: "8-page website, template design", plan: starter.name, total: starter.priceAmount + 3 * ADDON_PRICES.extraPage },
+  { site: "10-page website, custom design and admin panel", plan: business.name, total: business.priceAmount },
+  { site: "15-page website, custom design and admin panel", plan: business.name, total: business.priceAmount + 5 * ADDON_PRICES.extraPage },
+  { site: "Online store with payments, up to 15 pages", plan: premium.name, total: premium.priceAmount },
+];
+
 const faqs = [
+  {
+    q: "Is this website cost calculator free?",
+    a: "Yes. It is free to use, with no sign-up and no email address needed. The estimate updates on the page as you change the options.",
+  },
   {
     q: "How much does a small business website cost?",
     a: `With our fixed packages, a Starter website of up to 5 pages costs from ${starter.price}, a Business website with custom design and an admin panel from ${business.price}, and a Premium website with an online store, payments or bookings from ${premium.price}. Extras such as content writing, a logo, hosting and email are added separately.`,
@@ -43,8 +58,12 @@ const faqs = [
     a: `Extra pages cost ${"$" + ADDON_PRICES.extraPage} each. For larger sites, the calculator suggests the next package when that makes more sense.`,
   },
   {
-    q: "How much does a website redesign cost?",
-    a: `A redesign is priced like a new build, because the pages, design and code are rebuilt. A small redesign of up to 5 pages starts from ${starter.price}, and a larger custom redesign from ${business.price}. If we can reuse your existing text and photos, you can skip the content writing extras in the calculator.`,
+    q: "How much does a website redesign or rebuild cost?",
+    a: `A redesign or rebuild is priced like a new build, because the pages, design and code are made again. A small redesign of up to 5 pages starts from ${starter.price}, and a larger custom redesign from ${business.price}. If we can reuse your existing text and photos, you can skip the content writing extras in the calculator.`,
+  },
+  {
+    q: "Does the estimate cover web design only, or development too?",
+    a: "Both. Our packages include the design and the development, so the estimate is for a finished website that is live, not for design files alone.",
   },
   {
     q: "Is a website cost estimator the same as a quote?",
@@ -63,6 +82,7 @@ export default function WebsiteCostCalculatorPage() {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: "Website Cost Calculator",
+    alternateName: ["Website price calculator", "Web design cost calculator", "Website cost estimator"],
     url: `${SITE.siteUrl}${path}`,
     applicationCategory: "BusinessApplication",
     operatingSystem: "Any",
@@ -103,13 +123,47 @@ export default function WebsiteCostCalculatorPage() {
         <p className="section-label" style={{ marginTop: "28px" }}>FREE TOOL · PRICES IN USD</p>
         <h1 style={{ fontSize: "clamp(2.4rem, 6vw, 4rem)", lineHeight: 1.15 }}>Website cost calculator</h1>
         <p style={{ fontSize: "1.15rem", color: "var(--muted)", maxWidth: "760px" }}>
-          Pick how many pages you need, the design and features, and any extras. You will see an instant estimate based on our real, fixed prices, not a vague range. Updated {pageDate.display}.
+          Pick how many pages you need, the design and features, and any extras. You will see an instant estimate based on our real, fixed prices, not a vague range. It works as a web design cost calculator for a new site and as a price estimator for a redesign or rebuild. Free, with no sign-up. Updated {pageDate.display}.
         </p>
 
         <Calculator />
 
         <div style={{ maxWidth: "820px" }}>
           <section style={{ marginTop: "56px" }}>
+            <h2>How to use the website price calculator</h2>
+            <ol>
+              <li><strong>Choose the project:</strong> a new website, or a redesign or rebuild of the one you have.</li>
+              <li><strong>Set the pages and features:</strong> move the slider to the number of pages, then tick custom design, an admin panel, or a store with payments or bookings if you need them.</li>
+              <li><strong>Add extras:</strong> content writing, a logo, domain and hosting, business email or faster delivery. The estimate and the line-by-line breakdown update at once.</li>
+            </ol>
+          </section>
+
+          <section style={{ marginTop: "48px" }}>
+            <h2>Example website prices</h2>
+            <p>These examples use the same prices as the calculator. They are one-time build prices in USD.</p>
+            <div style={{ overflowX: "auto" }}>
+              <table style={{ width: "100%", borderCollapse: "collapse", marginTop: "12px" }}>
+                <thead>
+                  <tr>
+                    <th scope="col" style={{ textAlign: "left", padding: "10px 12px", borderBottom: "1px solid var(--border)" }}>Website</th>
+                    <th scope="col" style={{ textAlign: "left", padding: "10px 12px", borderBottom: "1px solid var(--border)" }}>Package</th>
+                    <th scope="col" style={{ textAlign: "right", padding: "10px 12px", borderBottom: "1px solid var(--border)" }}>Estimate</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {examples.map((e) => (
+                    <tr key={e.site}>
+                      <td style={{ padding: "10px 12px", borderBottom: "1px solid var(--border)" }}>{e.site}</td>
+                      <td style={{ padding: "10px 12px", borderBottom: "1px solid var(--border)" }}>{e.plan}</td>
+                      <td style={{ padding: "10px 12px", borderBottom: "1px solid var(--border)", textAlign: "right", whiteSpace: "nowrap" }}>from {usd(e.total)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section style={{ marginTop: "48px" }}>
             <h2>How the estimate is calculated</h2>
             <ul>
               <li><strong>Starter, from {starter.price}:</strong> up to 5 pages, template-based design. {starter.timeline} (7-day guarantee within the agreed scope).</li>
@@ -135,8 +189,8 @@ export default function WebsiteCostCalculatorPage() {
           </section>
 
           <section style={{ marginTop: "48px" }}>
-            <h2>Website redesign cost</h2>
-            <p>If you already have a website, the calculator works for a redesign too: choose the number of pages the new site needs and the features you want to keep or add. Reusing your current text and photos lowers the cost. Not sure whether you need a full redesign or a refresh? Read <Link href="/blog/signs-your-small-business-website-needs-a-redesign">9 signs your small business website needs a redesign</Link>.</p>
+            <h2>Website redesign and rebuild cost</h2>
+            <p>If you already have a website, the calculator works for a redesign or a full rebuild too: select &quot;Redesign or rebuild&quot;, then choose the number of pages the new site needs and the features you want to keep or add. A redesign is priced like a new build, because the pages, design and code are made again. Reusing your current text and photos lowers the cost, since you can leave content writing off. Not sure whether you need a full redesign or a refresh? Read <Link href="/blog/signs-your-small-business-website-needs-a-redesign">9 signs your small business website needs a redesign</Link>.</p>
           </section>
 
           <section style={{ marginTop: "48px" }}>

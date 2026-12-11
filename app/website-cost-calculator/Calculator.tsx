@@ -14,6 +14,7 @@ const usd = (n: number) => `$${Math.round(n).toLocaleString("en-US")}`;
 type Line = { label: string; amount: number };
 
 export default function Calculator() {
+  const [redesign, setRedesign] = useState(false);
   const [pages, setPages] = useState(5);
   const [customDesign, setCustomDesign] = useState(false);
   const [adminPanel, setAdminPanel] = useState(false);
@@ -61,6 +62,7 @@ export default function Calculator() {
 
   const summary = [
     `Hi TechIITFly, I used your website cost calculator.`,
+    redesign ? `Project: redesign or rebuild of an existing website.` : `Project: new website.`,
     `Package: ${result.plan.name}, ${pages} pages.`,
     ...result.lines.slice(1).map((l) => `- ${l.label}`),
     maintenance ? `- Maintenance plan` : "",
@@ -73,7 +75,28 @@ export default function Calculator() {
     <div className={css.wrap}>
       <form className={css.form} onSubmit={(e) => e.preventDefault()} aria-label="Website cost calculator">
         <fieldset className={css.group}>
-          <legend>1. How many pages?</legend>
+          <legend>1. New website or redesign?</legend>
+          <label className={css.row}>
+            <span>
+              <strong>New website</strong>
+              <small>You do not have a website yet, or you are starting again</small>
+            </span>
+            <input type="radio" name="projectType" checked={!redesign} onChange={() => setRedesign(false)} className={css.checkbox} />
+          </label>
+          <label className={css.row}>
+            <span>
+              <strong>Redesign or rebuild</strong>
+              <small>Replace an existing website with a new design and code</small>
+            </span>
+            <input type="radio" name="projectType" checked={redesign} onChange={() => setRedesign(true)} className={css.checkbox} />
+          </label>
+          {redesign && (
+            <p className={css.hint}>A redesign is priced like a new build. If we can reuse your current text and photos, leave content writing off below.</p>
+          )}
+        </fieldset>
+
+        <fieldset className={css.group}>
+          <legend>2. How many pages?</legend>
           <div className={css.pagesRow}>
             <input
               type="range"
@@ -89,14 +112,14 @@ export default function Calculator() {
         </fieldset>
 
         <fieldset className={css.group}>
-          <legend>2. Design and features</legend>
+          <legend>3. Design and features</legend>
           <Check checked={customDesign} onChange={setCustomDesign} label="Custom design" hint="A unique design instead of a template" />
           <Check checked={adminPanel} onChange={setAdminPanel} label="Admin panel" hint="Edit text, prices or blog posts yourself" />
           <Check checked={store} onChange={setStore} label="Online store, payments or bookings" hint="Sell products, take payments or bookings online" />
         </fieldset>
 
         <fieldset className={css.group}>
-          <legend>3. Extras</legend>
+          <legend>4. Extras</legend>
           <Check checked={content} onChange={setContent} label="We write the content" hint={`${usd(ADDON_PRICES.contentHomePage)} home page, ${usd(ADDON_PRICES.contentStandardPage)} per other page`} />
           <Check checked={logo} onChange={setLogo} label="Basic logo" hint={`${usd(ADDON_PRICES.logo)}, 2 concepts, 1 revision`} />
           <Check checked={domain} onChange={setDomain} label="Domain + hosting for 1 year" hint={`${usd(ADDON_PRICES.domainHosting)} for the first year`} />
@@ -118,7 +141,7 @@ export default function Calculator() {
       </form>
 
       <aside className={css.result} aria-live="polite">
-        <p className={css.kicker}>Your estimate</p>
+        <p className={css.kicker}>{redesign ? "Your redesign estimate" : "Your estimate"}</p>
         <p className={css.total}>
           <span>from</span> {usd(result.total)}
         </p>
