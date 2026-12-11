@@ -3,7 +3,7 @@ title: "AI Chatbot for Yoga Studios, Schools and Retreats: A Practical Guide (20
 metaTitle: "AI Chatbot for Yoga Studios & Retreats: What It Should Answer"
 description: "How a website chatbot helps yoga studios, teacher trainings and retreats answer class, course and booking questions day and night. Use cases, setup steps and a real example."
 date: "2026-12-09"
-updated: "2026-12-09"
+updated: "2026-12-11"
 displayUpdated: "December 2026"
 slug: "ai-chatbot-for-yoga-studio"
 category: "AI & Chatbots"
@@ -12,6 +12,8 @@ authorRole: "Co-founder, TechIITFly"
 faqs:
   - q: "Does a yoga studio need an AI chatbot?"
     a: "Not every studio does. A chatbot helps most when you get the same questions again and again, such as class times, beginner suitability, prices, course dates and what to bring, and when people ask outside your opening hours or from other time zones."
+  - q: "What is the best live chat tool for a yoga studio?"
+    a: "The best choice depends on who will reply. Classic live chat needs a person online, so it suits studios with someone at the desk all day. If you teach most of the day, an AI chatbot that answers from your own schedule, prices and policies, replies outside opening hours and hands over to a person is usually a better fit. Whichever you choose, check that it works well on phones, is easy to update and makes it simple to reach a human."
   - q: "What questions can a yoga studio chatbot answer?"
     a: "Anything you have written down and approved: class schedules, styles and levels, prices and passes, teacher training dates and requirements, retreat details, accommodation, cancellation policies and how to book. Anything it cannot answer should go to a person."
   - q: "Can a chatbot take bookings for yoga classes or retreats?"
@@ -55,6 +57,27 @@ A chatbot is worth considering when:
 - slow replies mean students book somewhere else
 
 It is probably not worth it yet if you get only a few messages a week, or if every enquiry needs a personal conversation. In that case, a clear FAQ section on your website may be enough. Our [yoga studio and yoga school website checklist](/blog/yoga-school-website-checklist) covers what that page should include.
+
+## Live chat or AI chatbot: which fits a yoga studio?
+
+Many studio owners start by looking for a live chat tool. The two options work differently, so it helps to compare them before you choose.
+
+| | Live chat with a person | AI chatbot |
+|---|---|---|
+| Who replies | You or your front desk | The chatbot, using your approved information |
+| When it replies | Only while someone is online | Day and night, including during classes |
+| Best for | Personal questions and special requests | Repeat questions on schedules, levels, prices, dates and policies |
+| Languages | The languages your team speaks | The visitor's language, from information you wrote once |
+| Main risk | Slow or missed replies while you are teaching | Wrong answers if it is not limited to your information |
+
+What to look for in either one:
+
+- It works well on a phone, because most students will ask from one.
+- You can update class times, prices and dates in one place.
+- A student can reach a real person easily, by form, email or WhatsApp.
+- It does not answer health or injury questions.
+
+For a small studio where the owner teaches most of the day, an AI chatbot for the repeat questions plus a clear way to reach a person usually works better than a chat box that shows "offline" for most of the day. If someone is always at the desk and you get only a few messages, simple live chat or a WhatsApp button can be enough.
 
 ## A real example: YogaGarhi
 

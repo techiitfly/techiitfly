@@ -3,7 +3,7 @@ title: "How Much Does a Small Business Website Cost in 2026? A Clear Breakdown"
 metaTitle: "Small Business Website Cost in 2026: What You'll Pay"
 description: "How much does a small business website cost in 2026? See one-time and yearly costs, builder vs freelancer vs agency, real package prices and hidden fees."
 date: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-11"
 displayUpdated: "December 2026"
 slug: "small-business-website-cost"
 category: "Website Guides"
@@ -12,6 +12,8 @@ authorRole: "Co-founder, TechIITFly"
 faqs:
   - q: "How much should a small business pay for a website?"
     a: "It depends on scope. A simple 5-page website costs far less than a 15-page online store with payments. At TechIITFly, fixed-price packages start at $499 for up to 5 pages, $999 for a custom 10-page site with an admin panel and $1,999 for online stores, bookings or payments."
+  - q: "What are the startup costs of a website for a new business?"
+    a: "Startup costs are the one-time build plus the first year of running costs. With our prices, a 5-page Starter website with domain, hosting and one business mailbox comes to a first-year total from $623: from $499 for the build, $99 for domain and hosting and $25 for the mailbox. A maintenance plan is optional and costs $49 per month."
   - q: "What are the yearly costs of a website?"
     a: "Plan for domain and hosting, business email, and maintenance (updates, backups and security checks). For example, our domain and hosting add-on is $99 for the first year, business email is $25 per mailbox per year and maintenance is $49 per month."
   - q: "Is a website builder cheaper than hiring a developer?"
@@ -91,6 +93,20 @@ A website is not finished when it launches. Budget for:
 - **Maintenance:** $49 per month for updates, backups and security checks.
 
 Some businesses handle maintenance themselves. Our [website maintenance checklist](/blog/website-maintenance-checklist) shows what needs doing either way, and our [website maintenance services](/website-maintenance-services) page explains what a plan covers.
+
+## Website startup costs: a first-year example
+
+If you are starting a business, the useful number is the first-year total: the build plus the running costs for year one. Using our own prices:
+
+| What you start with | Build | Domain and hosting (year 1) | One business mailbox | First-year total |
+|---|---|---|---|---|
+| Starter website, up to 5 pages | From $499 | $99 | $25 | From $623 |
+| Business website, up to 10 pages | From $999 | $99 | $25 | From $1,123 |
+| Premium website or online store | From $1,999 | $99 | $25 | From $2,123 |
+
+A maintenance plan is optional. At $49 per month it adds $588 over the year. Content writing, a logo and extra pages are also optional and are listed under add-ons above.
+
+In later years you pay only the running costs, not the build. Ask each provider what domain, hosting and email renewal cost after the first year, because renewal prices are often different from first-year prices.
 
 ## Hidden costs to ask about
 
