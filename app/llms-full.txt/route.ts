@@ -120,6 +120,8 @@ ${guidesSection(SITE.siteUrl)}
 - Gyms & Fitness Centers: https://www.techiitfly.com/websites-for-gyms
 - Yoga Schools: https://www.techiitfly.com/websites-for-yoga-schools
 - Coaching Classes: https://www.techiitfly.com/websites-for-coaching-classes
+- Dance Studios: https://www.techiitfly.com/websites-for-dance-studios
+- Martial Arts Schools: https://www.techiitfly.com/websites-for-martial-arts-schools
 - Contact Page: https://www.techiitfly.com/contact
 - Sitemap: https://www.techiitfly.com/sitemap.xml
 `;

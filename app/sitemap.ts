@@ -33,6 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/websites-for-coaching-classes",
     "/websites-for-gyms",
     "/websites-for-dentists",
+    "/websites-for-dance-studios",
+    "/websites-for-martial-arts-schools",
     "/contact",
     "/terms",
     "/privacy",

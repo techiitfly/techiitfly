@@ -53,4 +53,22 @@ export const INDUSTRIES: Industry[] = [
     badge: "🎓 Coaching & Tutors",
     icon: "🎓",
   },
+  {
+    id: "dance-studios",
+    name: "Dance Studios",
+    href: "/websites-for-dance-studios",
+    description:
+      "Class schedule by age and level, trial class sign-up, teacher profiles and recital information for dance studios and schools.",
+    badge: "💃 Dance Studios",
+    icon: "💃",
+  },
+  {
+    id: "martial-arts-schools",
+    name: "Martial Arts Schools",
+    href: "/websites-for-martial-arts-schools",
+    description:
+      "Timetable by age and level, trial class sign-up and instructor profiles for karate, taekwondo, judo and BJJ schools.",
+    badge: "🥋 Martial Arts",
+    icon: "🥋",
+  },
 ];
