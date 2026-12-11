@@ -95,4 +95,4 @@ Send us your website address and we will tell you honestly whether a refresh is 
 
 [Button: Ask about a website redesign]
 
-Related: [Custom website development](/website-development) · [Pricing](/pricing) · [Website cost calculator](/website-cost-calculator) · [Contact](/contact)
+Related: [Custom website development](/website-development) · [Pricing](/pricing) · [Free website checker](/website-checker) · [Website cost calculator](/website-cost-calculator) · [Contact](/contact)

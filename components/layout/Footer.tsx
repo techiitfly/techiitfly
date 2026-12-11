@@ -137,6 +137,12 @@ export default function Footer() {
             Website Cost Calculator
           </Link>
           <Link
+            href="/website-checker"
+            style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
+          >
+            Free Website Checker
+          </Link>
+          <Link
             href="/website-maintenance-services"
             style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
           >

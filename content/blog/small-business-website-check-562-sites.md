@@ -100,6 +100,8 @@ We did not compare the platforms on quality. The problems we found, dead links a
 
 ## A 10-minute check for your own business
 
+Want the quick version first? Our free [website checker](/website-checker) runs these same checks on your home page in about 20 seconds. Then go through the list below, because a script cannot see everything.
+
 1. **Tap every "Website" link.** Open each place you are listed (map apps, your Google Business Profile, Facebook, Instagram, local directories) on your phone and tap the link. It should open your current site.
 2. **Type your address with https:// in front.** If the browser shows a warning, your security certificate needs attention.
 3. **Check when your domain renews.** Turn on auto-renew and make sure the reminder email goes to an inbox someone reads.
@@ -126,4 +128,4 @@ Send us your website address. We will tell you honestly what we see, and if your
 
 [Button: Ask for a free website check]
 
-Related: [Website maintenance checklist](/blog/website-maintenance-checklist) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Website redesign cost in 2026](/blog/website-redesign-cost) · [Website cost calculator](/website-cost-calculator)
+Related: [Website maintenance checklist](/blog/website-maintenance-checklist) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Website redesign cost in 2026](/blog/website-redesign-cost) · [Free website checker](/website-checker) · [Website cost calculator](/website-cost-calculator)
