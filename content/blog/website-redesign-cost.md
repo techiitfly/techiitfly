@@ -1,0 +1,117 @@
+---
+title: "Website Redesign Cost in 2026: What a Small Business Should Budget"
+metaTitle: "Website Redesign Cost in 2026: Small Business Guide"
+description: "What a website redesign costs a small business in 2026: what drives the price, what you can reuse to pay less, costs people forget and packages from $499."
+date: "2026-12-14"
+updated: "2026-12-14"
+displayUpdated: "December 2026"
+slug: "website-redesign-cost"
+category: "Website Guides"
+author: "Aditya Chavhan"
+authorRole: "Co-founder, TechIITFly"
+faqs:
+  - q: "How much does a website redesign cost for a small business?"
+    a: "It depends on the number of pages and the features you need. At TechIITFly a redesign is priced like a new build: from $499 for up to 5 pages, from $999 for up to 10 pages with a custom design and an admin panel, and from $1,999 for a store, bookings or payments. You get a fixed written quote after a free call."
+  - q: "Is a redesign cheaper than building a new website?"
+    a: "Usually not by much, because the design and the build are done again from the start. What lowers the cost is reusing what you already have: your text, photos, logo and domain. If we can reuse your content, you do not pay for content writing."
+  - q: "What is the difference between a refresh, a redesign and a rebuild?"
+    a: "A refresh updates text, photos and prices on the site you have. A redesign changes the layout, structure and look. A rebuild moves the site to a new platform or new code, usually together with a redesign. A refresh costs the least and a rebuild the most."
+  - q: "Will a redesign hurt my Google rankings?"
+    a: "It can if page addresses change and the old ones are not redirected. Before launch, list every page on the old site and make sure each one either keeps its address or redirects to the matching new page. Ask your developer to confirm this is included in the quote."
+  - q: "How can I estimate my redesign cost before a call?"
+    a: "Use our free website cost calculator and choose 'Redesign or rebuild'. Pick the number of pages and the features you need and it shows an estimate in about a minute, with no email required."
+---
+
+"How much will it cost to redo our website?" is one of the first questions a business owner asks when the old site starts to feel dated. The honest answer is that a redesign costs about the same as a new website of the same size, and that you can lower the bill by reusing what you already have.
+
+This guide explains what drives the cost of a redesign, what you can keep, which costs people forget, and how to get a quote you can compare. The prices are our own, so you have real numbers to work with.
+
+## The short version
+
+A redesign is priced by the number of pages and the features you need, the same as a new website. Our packages start from $499 for up to 5 pages. You pay less when your existing text, photos, logo and domain can be reused, and more when the site needs new content, a store, bookings or payments.
+
+If you are not sure you need a redesign at all, read [9 signs your small business website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) first.
+
+## Refresh, redesign or rebuild: three different jobs
+
+These words are often used as if they mean the same thing. They do not, and the cost is different for each.
+
+| Job | What changes | When it fits | Cost level |
+|---|---|---|---|
+| Refresh | Text, photos, prices, a few sections | The site works well on phones and is easy to edit | Lowest |
+| Redesign | Layout, structure, look, calls to action | The site looks dated or gets visits but few enquiries | Middle |
+| Rebuild | The platform or code, usually with a new design | The site is slow, hard to edit or cannot do what you now need | Highest |
+
+Ask every developer which of the three their quote covers. Two quotes that look far apart are often for two different jobs.
+
+## What drives the cost of a redesign
+
+- **Number of pages.** More pages means more design and build time. Count the pages you need now, not the pages the old site has. Many redesigns end with fewer pages than before.
+- **Features.** A contact form and a WhatsApp button are simple. Online booking, payments, a store or a customer login add work.
+- **Design.** A template-based design costs less than a custom design made for your brand.
+- **Content.** Reusing your current text and photos costs nothing extra. New text and new photos do.
+- **Moving the old site.** Blog posts, product lists and page addresses have to be carried over carefully. The bigger the old site, the more there is to move.
+- **Editing.** An admin panel that lets your team change text and photos is worth paying for if you update the site often.
+
+## Our redesign prices as a reference
+
+At TechIITFly a redesign is priced like a new build. These are our current packages:
+
+| Your current site | Package | What you get | Price |
+|---|---|---|---|
+| A small brochure site that looks dated | Starter | Up to 5 pages, template-based design, contact form and WhatsApp button, basic SEO | From $499 |
+| A site you cannot edit, or one that no longer matches your services | Business | Up to 10 pages, custom design, admin panel to edit content, Google Analytics | From $999 |
+| A site that now needs a store, bookings or payments | Premium | 15+ pages or an online store, payments or bookings, advanced SEO, admin dashboard | From $1,999 |
+
+You get a fixed written quote after a free call, so the price is agreed before any work begins.
+
+Add-ons that often apply to a redesign:
+
+- Extra page: $49
+- Content writing: $20 per standard page, $49 for a home or landing page
+- Basic logo: $79
+
+## What you can reuse to pay less
+
+A redesign does not have to start from zero. Before you ask for quotes, check what you can keep:
+
+- **Your text.** If the wording is still accurate, it can move across with light edits. This removes the content writing cost.
+- **Your photos.** Good photos of your team, premises and work are worth more than stock images.
+- **Your logo and brand colours.** A new website does not need a new logo.
+- **Your domain.** Keep it. The new site goes live on the same address.
+- **Your best pages.** If a page already brings enquiries or ranks on Google, keep its address and improve it instead of replacing it.
+
+Send this list to the developer with your request. It makes the quote more accurate and often lower.
+
+## Redesign costs people forget
+
+- **Redirects.** If a page address changes, the old one must point to the new one. Without this, links and Google results lead to an error page.
+- **Content migration.** Someone has to move every blog post, product and image. Ask who does it.
+- **Forms and tracking.** Contact forms, WhatsApp links and Google Analytics have to be set up again and tested.
+- **Access.** You need the logins for your domain and your current hosting. Finding them late delays the launch.
+- **Running costs.** Hosting, email and maintenance continue after launch. Our domain and hosting add-on is $99 for the first year, business email is $25 per mailbox per year and maintenance is $49 per month.
+
+Our guide to [small business website cost in 2026](/blog/small-business-website-cost) covers these running costs in more detail.
+
+## How to get a redesign quote you can compare
+
+1. **Write down the pages you need.** A simple list is enough: Home, About, Services, Prices, Contact.
+2. **List the features.** For example: booking form, online payment, blog, two languages.
+3. **Say what you will supply.** Text, photos, logo, domain.
+4. **Ask what is included.** Redirects, content migration, mobile testing, basic SEO and the number of revision rounds.
+5. **Ask who owns the result.** You should own the domain, the content and the code. Our list of [questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) covers this.
+6. **Ask for a fixed price in writing.** An hourly estimate for a redesign is hard to compare and easy to exceed.
+
+For a first number before you speak to anyone, use our free [website cost calculator](/website-cost-calculator) and choose "Redesign or rebuild".
+
+## When a redesign is not worth the money
+
+A redesign will not fix every problem. If your site already works well on phones and is easy to edit, and the only issue is old text or photos, a refresh is enough. If the site gets very few visitors, the first job is to bring people to it; a new design alone does not do that. A good developer will tell you this before they send a quote.
+
+## Want a fixed price for your redesign?
+
+Send us your website address and tell us what you want to change. We will tell you honestly whether a refresh is enough, and if a redesign makes sense you get a fixed written quote after a free call.
+
+[Button: Get a redesign quote]
+
+Related: [Website cost calculator](/website-cost-calculator) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Small business website cost in 2026](/blog/small-business-website-cost) · [Custom website development](/website-development)

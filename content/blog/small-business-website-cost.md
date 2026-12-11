@@ -126,6 +126,8 @@ In later years you pay only the running costs, not the build. Ask each provider 
 
 Want a number for your own project? Use our free [website cost calculator](/website-cost-calculator) to estimate your price in under a minute.
 
+Replacing an existing site? Read [what a website redesign costs](/blog/website-redesign-cost).
+
 ## Get a fixed quote
 
 TechIITFly builds websites for small businesses in the US, UK, Europe and India, with fixed prices, a written scope and full ownership of the code after final payment. See our [packages and process](/website-development) or [contact us](/contact) for a quote. Based in India? Our [website cost in India](/website-cost-india) guide covers local pricing. Want visitors to get instant answers too? Read about adding an [AI chatbot to your business website](/ai-chatbot-development).

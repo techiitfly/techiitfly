@@ -83,7 +83,7 @@ Before you hire anyone, it helps to read our list of [questions to ask before hi
 
 It depends on how many pages you need and which features, such as booking, payments or an online store. As a guide, TechIITFly's website packages start from $499 for a Starter site with up to 5 pages, from $999 for a Business site with up to 10 pages and a custom design, and from $1,999 for a Premium site with a store, bookings or payments. You get a fixed written quote after a free call.
 
-For a quick estimate, try our free [website cost calculator](/website-cost-calculator), or read our guide to [small business website cost in 2026](/blog/small-business-website-cost).
+For a quick estimate, try our free [website cost calculator](/website-cost-calculator), or read our guides to [website redesign cost](/blog/website-redesign-cost) and [small business website cost in 2026](/blog/small-business-website-cost).
 
 ## After the redesign
 
