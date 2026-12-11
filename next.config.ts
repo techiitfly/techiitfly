@@ -1,8 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Fully static export — generates pure HTML/CSS/JS with zero server runtime
-  output: "export",
+  // Pages are still prerendered as static HTML. The static-export mode was
+  // removed so that one small server route (app/api/website-check) can run.
   images: {
     unoptimized: true,
   },

@@ -10,6 +10,7 @@ export const PAGE_DATES: Record<string, { display: string; iso: string }> = {
   "/xray": { display: "October 2026", iso: "2026-10-10" },
   "/website-development": { display: "December 2026", iso: "2026-12-05" },
   "/website-cost-calculator": { display: "December 2026", iso: "2026-12-11" },
+  "/website-checker": { display: "December 2026", iso: "2026-12-12" },
   "/website-development-pune": { display: "December 2026", iso: "2026-12-05" },
   "/websites-for-yoga-schools": { display: "December 2026", iso: "2026-12-08" },
   "/websites-for-coaching-classes": { display: "December 2026", iso: "2026-12-09" },
