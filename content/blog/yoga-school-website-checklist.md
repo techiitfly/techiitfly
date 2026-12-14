@@ -125,3 +125,5 @@ Related: [Small business website cost in 2026](/blog/small-business-website-cost
 Want a quick budget first? Try our free [website cost calculator](/website-cost-calculator) for an instant estimate.
 
 Thinking about answering student questions automatically? Read our guide to an [AI chatbot for yoga studios, schools and retreats](/blog/ai-chatbot-for-yoga-studio).
+
+Running a gym or fitness studio instead? See our [gym website checklist](/blog/gym-website-checklist).
