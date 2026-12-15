@@ -1,9 +1,9 @@
 ---
-title: "AI Chatbot for Tutoring Businesses and Tuition Centres: A Practical Guide (2026)"
+title: "AI Chatbot for Tutoring Businesses and Tuition Centres: A Practical Guide (2027)"
 metaTitle: "AI Chatbot for Tutoring Business: What It Should Answer"
 description: "How a website chatbot helps tutors and tuition centres answer parents' questions about subjects, timings, fees and trial classes day and night. Setup steps and a real example."
 date: "2026-12-09"
-updated: "2026-12-09"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "ai-chatbot-for-tutoring-business"
 category: "AI & Chatbots"
@@ -46,6 +46,10 @@ Start by listing the questions you actually receive. For most tutoring businesse
 | Tutors | Qualifications, experience, who teaches which subject |
 
 If the same 10 to 20 questions make up most of your messages, a chatbot is likely to save time.
+
+## A website chatbot is not an AI tutor
+
+People who search for the best AI chatbot for tutoring often mean one of two different things. One is an AI tutor: a tool that explains maths or checks homework for the student. The other is a chatbot on your website that answers parents' questions about fees, timings, levels and trial classes. This guide is about the second kind. It does not teach, and it should not try to. Its job is to answer enquiries from your own information and pass the serious ones to you.
 
 ## When a chatbot makes sense, and when it does not
 

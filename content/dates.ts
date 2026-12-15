@@ -21,7 +21,7 @@ export const PAGE_DATES: Record<string, { display: string; iso: string }> = {
   "/websites-for-dentists": { display: "December 2026", iso: "2026-12-15" },
   "/websites-for-dance-studios": { display: "December 2026", iso: "2026-12-12" },
   "/websites-for-martial-arts-schools": { display: "December 2026", iso: "2026-12-12" },
-  "/website-cost-india": { display: "November 2026", iso: "2026-11-12" },
+  "/website-cost-india": { display: "December 2026", iso: "2026-12-15" },
   "/website-maintenance-services": { display: "December 2026", iso: "2026-12-15" },
   "/websites-for-ecommerce": { display: "December 2026", iso: "2026-12-04" },
   "/ecommerce-website-development-pune": { display: "November 2026", iso: "2026-11-12" },

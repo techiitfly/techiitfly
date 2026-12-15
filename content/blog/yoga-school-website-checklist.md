@@ -1,6 +1,6 @@
 ---
-title: "Yoga School Website Checklist: 15 Must-Haves (2026)"
-metaTitle: "Yoga Studio & School Website Checklist: 15 Must-Haves (2026)"
+title: "Yoga School Website Checklist: 15 Must-Haves (2027)"
+metaTitle: "Yoga Studio & School Website Checklist: 15 Must-Haves (2027)"
 description: "A practical checklist for yoga schools, teacher trainings and retreats: what your website needs to build trust, show dates and prices, and get bookings."
 date: "2026-11-11"
 updated: "2026-12-15"
@@ -153,7 +153,7 @@ A solo yoga teacher or instructor can start with five things: a homepage that sa
 A template-based design is quicker and costs less, and suits a new studio or a solo teacher. A custom design fits a school with several courses or retreats that wants its own look. Our Starter package, from $499, uses a template-based design and Business, from $999, includes a custom design.
 
 
-Related: [Small business website cost in 2026](/blog/small-business-website-cost) · [AI chatbot for a small business website](/blog/ai-chatbot-for-small-business-website)
+Related: [Small business website cost in 2027](/blog/small-business-website-cost) · [AI chatbot for a small business website](/blog/ai-chatbot-for-small-business-website)
 
 Want a quick budget first? Try our free [website cost calculator](/website-cost-calculator) for an instant estimate.
 

@@ -1,7 +1,7 @@
 ---
-title: "How Much Does a Small Business Website Cost in 2026? A Clear Breakdown"
-metaTitle: "Small Business Website Cost in 2026: What You'll Pay"
-description: "How much does a small business website cost in 2026? One-time, monthly and yearly costs, builder vs freelancer vs agency, real prices from $499 and hidden fees."
+title: "How Much Does a Small Business Website Cost in 2027? A Clear Breakdown"
+metaTitle: "Small Business Website Cost in 2027: What You'll Pay"
+description: "How much does a small business website cost in 2027? One-time, monthly and yearly costs, builder vs freelancer vs agency, real prices from $499 and hidden fees."
 date: "2026-12-05"
 updated: "2026-12-15"
 displayUpdated: "December 2026"
@@ -28,11 +28,15 @@ faqs:
     a: "There is no single reliable average, because quotes cover very different scopes. A published price list is a better reference: our fixed packages start from $499 for up to 5 pages, from $999 for a custom 10-page site and from $1,999 for an online store, bookings or payments."
   - q: "How much does a small business website cost in the UK?"
     a: "We charge UK businesses the same fixed prices as everyone else, quoted and invoiced in US dollars: from $499, from $999 and from $1,999. You pay online by card, and your card provider converts the amount to pounds on the day you pay."
+  - q: "How much should I budget for a small business website in 2027?"
+    a: "Budget for the build plus the first year of running costs. With our prices that is from $623 for a Starter website with domain, hosting and one business mailbox, from $1,123 for a Business website and from $2,123 for a Premium website or online store. A maintenance plan is optional and adds $49 per month."
+  - q: "How much does an ecommerce website cost in 2027?"
+    a: "An online store costs more than a brochure site because it needs product pages, a cart and payments. Ours is the Premium package, from $1,999, with the same running costs as any other site. Your payment provider also charges its own fee on each sale, which is separate from the price of the website."
 ---
 
 "How much does a website cost?" is one of the first questions every small business owner asks, and one of the hardest to get a straight answer to. Quotes for what sounds like the same website can differ by thousands of dollars.
 
-This guide breaks the cost into its real parts, compares the main ways to get a website built, and shows our actual package prices so you have a concrete reference point. It is written for small businesses in the US, UK, Europe and elsewhere.
+This guide breaks the cost into its real parts, compares the main ways to get a website built, and shows our actual package prices so you have a concrete reference point. It is written for small businesses in the US, UK, Europe and elsewhere. The prices on this page were last checked in December 2026, so you can use them to plan a 2027 budget.
 
 ## The short answer
 
@@ -139,6 +143,24 @@ In later years you pay only the running costs, not the build. Ask each provider 
 5. How long is free support, and what happens after it ends?
 6. Are hosting and email included, and for how long?
 
+## How much to budget for a website in 2027
+
+If you are planning next year's spending now, give each part of the cost its own line. The reference prices are ours, as listed above.
+
+| Budget line | When you pay | Our price as a reference |
+|---|---|---|
+| Website design and development | Once | From $499, from $999 or from $1,999, depending on the package |
+| Content writing (optional) | Once | $20 per standard page, $49 for a home or landing page |
+| Domain and hosting | Every year | $99 for the first year |
+| Business email | Every year | $25 per mailbox per year |
+| Maintenance plan (optional) | Every month | $49 per month |
+
+Three habits make the budget hold:
+
+- **Fix the scope before the price.** List the pages and features first, then ask for quotes on that list. Some providers quote website design cost and website development cost as two separate prices, so check that a quote covers both. Ours do.
+- **Plan for the second year.** After the build is paid, you pay only the running costs. Ask what domain, hosting and email cost at renewal.
+- **Keep a small reserve.** Projects often grow by a page or two once you see the first draft. With our prices an extra page is $49.
+
 ## How to keep your website cost down
 
 - Start with the pages you need now; add more later.
@@ -163,6 +185,14 @@ Budget for domain, hosting, business email and maintenance. With our prices that
 ### How much does a small business website cost in the UK?
 
 We charge UK businesses the same fixed prices as everyone else, quoted and invoiced in US dollars: from $499, from $999 and from $1,999. You pay online by card, and your card provider converts the amount to pounds on the day you pay. Read more about [how we work with US and UK businesses](/outsource-website-development-india).
+
+### How much should I budget for a small business website in 2027?
+
+Budget for the build plus the first year of running costs. With our prices that is from $623 for a Starter website with domain, hosting and one business mailbox, from $1,123 for a Business website and from $2,123 for a Premium website or online store. A maintenance plan is optional and adds $49 per month.
+
+### How much does an ecommerce website cost in 2027?
+
+An online store costs more than a brochure site because it needs product pages, a cart and payments. Ours is the Premium package, from $1,999, with the same running costs as any other site. Your payment provider also charges its own fee on each sale, which is separate from the price of the website.
 
 ## Get a fixed quote
 

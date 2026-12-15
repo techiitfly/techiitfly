@@ -1,8 +1,9 @@
 ---
-title: "Dental Clinic Website Checklist: 12 Must-Haves (2026)"
-description: "A practical checklist of what a dental clinic website needs in 2026: treatment pages, appointment form, map, speed, design cost and template vs custom."
+title: "Dental Clinic Website Checklist: 12 Must-Haves (2027)"
+description: "A practical checklist of what a dental clinic website needs in 2027: treatment pages, appointment form, map, speed, design cost and template vs custom."
 date: "2026-10-28"
 updated: "2026-12-15"
+displayUpdated: "December 2026"
 slug: "dental-clinic-website-checklist"
 category: "Dentists & Clinics"
 faqs:

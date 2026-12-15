@@ -1,7 +1,7 @@
 ---
-title: "Website Redesign Cost in 2026: What a Small Business Should Budget"
-metaTitle: "Website Redesign Cost in 2026: Breakdown for Small Business"
-description: "What a website redesign costs a small business in 2026: what drives the price, what you can reuse to pay less, costs people forget and packages from $499."
+title: "Website Redesign Cost in 2027: What a Small Business Should Budget"
+metaTitle: "Website Redesign Cost in 2027: Breakdown for Small Business"
+description: "What a website redesign costs a small business in 2027: what drives the price, what you can reuse to pay less, costs people forget and packages from $499."
 date: "2026-12-11"
 updated: "2026-12-15"
 displayUpdated: "December 2026"
@@ -112,7 +112,7 @@ Send this list to the developer with your request. It makes the quote more accur
 - **Access.** You need the logins for your domain and your current hosting. Finding them late delays the launch.
 - **Running costs.** Hosting, email and maintenance continue after launch. Our domain and hosting add-on is $99 for the first year, business email is $25 per mailbox per year and maintenance is $49 per month.
 
-Our guide to [small business website cost in 2026](/blog/small-business-website-cost) covers these running costs in more detail.
+Our guide to [small business website cost in 2027](/blog/small-business-website-cost) covers these running costs in more detail.
 
 ## How to get a redesign quote you can compare
 
@@ -124,6 +124,16 @@ Our guide to [small business website cost in 2026](/blog/small-business-website-
 6. **Ask for a fixed price in writing.** An hourly estimate for a redesign is hard to compare and easy to exceed.
 
 For a first number before you speak to anyone, use our free [website cost calculator](/website-cost-calculator) and choose "Redesign or rebuild".
+
+## Planning a redesign for 2027
+
+If a redesign is on your list for the new year, three small jobs now make the quote more accurate and the launch quicker:
+
+- **Find your logins.** Domain registrar, current hosting and any website builder account. Missing logins delay the launch, so find them before the project starts.
+- **List what stays and what goes.** Mark each current page as keep, rewrite or remove. That list is what a developer prices.
+- **Collect new photos and text.** Our 7-day Starter timeline starts when we have your content, so content that is ready early means an earlier launch.
+
+Then put two numbers in your 2027 budget: the one-time redesign price from the table above, and the yearly running costs (domain, hosting, email and any maintenance plan).
 
 ## When a redesign is not worth the money
 
@@ -149,4 +159,4 @@ Send us your website address and tell us what you want to change. We will tell y
 
 [Button: Get a redesign quote]
 
-Related: [Website cost calculator](/website-cost-calculator) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Small business website cost in 2026](/blog/small-business-website-cost) · [Custom website development](/website-development)
+Related: [Website cost calculator](/website-cost-calculator) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Small business website cost in 2027](/blog/small-business-website-cost) · [Custom website development](/website-development)

@@ -9,7 +9,7 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Website Cost in India (2026): Prices from $499",
+    absolute: "Website Cost in India (2027): Prices from $499",
   },
   description:
     "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Quote in 24 hours.",
@@ -23,15 +23,15 @@ export const metadata: Metadata = {
     canonical: "/website-cost-india",
   },
   openGraph: buildOpenGraph({
-    title: "Website Cost in India (2026): Prices from $499 | TechIITFly",
+    title: "Website Cost in India (2027): Prices from $499 | TechIITFly",
     description:
       "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Quote in 24 hours.",
     path: "/website-cost-india",
     image: "/og/pricing.png",
-    alt: "Website Cost in India (2026) — TechIITFly",
+    alt: "Website Cost in India (2027) — TechIITFly",
   }),
   twitter: buildTwitter({
-    title: "Website Cost in India (2026): Prices from $499 | TechIITFly",
+    title: "Website Cost in India (2027): Prices from $499 | TechIITFly",
     description:
       "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Quote in 24 hours.",
     image: "/og/pricing.png",
@@ -67,6 +67,14 @@ const FAQ_ITEMS = [
     q: "Can you guarantee Google rankings?",
     a: "No. Anyone who guarantees rankings is overpromising. Technical fixes help within weeks, and rankings usually build over 3 to 6 months.",
   },
+  {
+    q: "What is the website development cost in India for 2027?",
+    a: "As of December 2026 our prices are from $499 for a Starter website, from $999 for a Business website and from $1,999 for a Premium website or online store, excluding GST. You get a fixed written quote after a free call, before any work starts.",
+  },
+  {
+    q: "What does a website cost per month in India?",
+    a: "After the one-time build, the running costs are small. Domain and hosting are $99 for one year, which is about $8 per month. An optional maintenance plan is $49 per month.",
+  },
 ];
 
 export default function WebsiteCostIndiaPage() {
@@ -75,7 +83,7 @@ export default function WebsiteCostIndiaPage() {
   const webPageJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Website Cost in India (2026): Prices from $499 | TechIITFly",
+    name: "Website Cost in India (2027): Prices from $499 | TechIITFly",
     description:
       "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Quote in 24 hours.",
     url: `${SITE.siteUrl}/website-cost-india`,
@@ -197,7 +205,7 @@ export default function WebsiteCostIndiaPage() {
           </nav>
 
           {/* Section Label & Single H1 */}
-          <span className="section-label">PRICING GUIDE · 2026</span>
+          <span className="section-label">PRICING GUIDE · 2027</span>
 
           <h1
             style={{
@@ -210,7 +218,7 @@ export default function WebsiteCostIndiaPage() {
               marginBottom: "24px",
             }}
           >
-            Website Cost in India (2026): Fixed Prices from $499
+            Website Cost in India (2027): Fixed Prices from $499
           </h1>
 
           <p
@@ -245,7 +253,7 @@ export default function WebsiteCostIndiaPage() {
               marginBottom: "48px",
             }}
           >
-            Last updated: November 2026
+            Last updated: December 2026
           </p>
 
           {/* Section: Website prices at a glance */}

@@ -1,6 +1,6 @@
 ---
 title: "AI Chatbot for a Small Business Website: Use Cases, Setup and Costs"
-metaTitle: "AI Chatbot for Small Business Websites: Is It Worth It? (2026)"
+metaTitle: "AI Chatbot for Small Business Websites: Is It Worth It? (2027)"
 description: "Is an AI chatbot worth it for your small business website? Use cases by industry, what to prepare, setup steps, cost factors and mistakes to avoid. For US, UK and EU owners."
 date: "2026-12-05"
 updated: "2026-12-15"

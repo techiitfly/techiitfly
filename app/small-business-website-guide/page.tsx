@@ -37,7 +37,7 @@ const steps: GuideStep[] = [
     ],
     links: [
       ["Website cost calculator: get an instant estimate", "/website-cost-calculator"],
-      ["Small business website cost in 2026: what you'll pay", "/blog/small-business-website-cost"],
+      ["Small business website cost in 2027: what you'll pay", "/blog/small-business-website-cost"],
       ["Full pricing and add-ons", "/pricing"],
     ],
   },

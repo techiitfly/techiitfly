@@ -1,5 +1,5 @@
 ---
-title: "AI Chatbot for Dental Practices: What It Can Answer and What It Should Not (2026)"
+title: "AI Chatbot for Dental Practices: What It Can Answer and What It Should Not (2027)"
 metaTitle: "AI Chatbot for Dental Practices: What to Answer & Avoid"
 description: "How a website chatbot helps a dental practice answer hours, fees, insurance and booking questions day and night, and which questions must go to your team."
 date: "2026-12-11"

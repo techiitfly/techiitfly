@@ -426,7 +426,7 @@ export default function WebsitesForDentistsPage() {
                   fontWeight: 600,
                 }}
               >
-                12 must-haves for a dental clinic website in 2026 →
+                12 must-haves for a dental clinic website in 2027 →
               </Link>
             </p>
           </div>

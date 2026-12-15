@@ -76,7 +76,7 @@ Initial build costs depend mostly on the number of pages, design and features ra
 - WordPress: hosting, premium themes or plugins, and regular updates.
 - Next.js: low hosting needs and lighter maintenance, but edits may go through a developer unless an admin panel is included.
 
-For real numbers, see our guide to [small business website cost in 2026](/blog/small-business-website-cost).
+For real numbers, see our guide to [small business website cost in 2027](/blog/small-business-website-cost).
 
 ## Next.js vs WordPress for SEO and performance
 

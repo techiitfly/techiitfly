@@ -1,6 +1,6 @@
 ---
-title: "Tutoring Business Website Checklist: 12 Things to Include (2026)"
-metaTitle: "Tutoring Business Website: 12 Must-Haves for Tutors (2026)"
+title: "Tutoring Business Website Checklist: 12 Things to Include (2027)"
+metaTitle: "Tutoring Business Website: 12 Must-Haves for Tutors (2027)"
 description: "What a tutoring or tuition centre website needs to win parents' trust and bookings: subjects, tutors, pricing, safeguarding, booking and more. For US and UK tutors."
 date: "2026-12-08"
 updated: "2026-12-15"
@@ -107,6 +107,6 @@ Tell us what you teach and who you teach, and we will suggest the simplest site 
 
 Once your website is clear, a chatbot can answer parents' repeated questions at any hour. Read our guide to an [AI chatbot for a tutoring business](/blog/ai-chatbot-for-tutoring-business).
 
-Related: [Websites for coaching classes and tutors](/websites-for-coaching-classes) · [Small business website cost in 2026](/blog/small-business-website-cost) · [Questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) · [Pricing](/pricing)
+Related: [Websites for coaching classes and tutors](/websites-for-coaching-classes) · [Small business website cost in 2027](/blog/small-business-website-cost) · [Questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) · [Pricing](/pricing)
 
 Working in fitness rather than education? Our [gym website checklist](/blog/gym-website-checklist) covers the same ground for gyms and studios.

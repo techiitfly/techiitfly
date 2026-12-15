@@ -3,7 +3,7 @@ title: "We Checked 562 Small Business Websites Listed on the Map: 1 in 8 Did Not
 metaTitle: "We Checked 562 Small Business Websites: What We Found"
 description: "We checked 562 dance, yoga, martial arts and music school websites in the US. 1 in 8 did not open, and 37% of home pages had no form or email link."
 date: "2026-12-12"
-updated: "2026-12-12"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "small-business-website-check-562-sites"
 category: "Website Guides"
@@ -128,4 +128,4 @@ Send us your website address. We will tell you honestly what we see, and if your
 
 [Button: Ask for a free website check]
 
-Related: [Website maintenance checklist](/blog/website-maintenance-checklist) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Website redesign cost in 2026](/blog/website-redesign-cost) · [Free website checker](/website-checker) · [Website cost calculator](/website-cost-calculator)
+Related: [Website maintenance checklist](/blog/website-maintenance-checklist) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Website redesign cost in 2027](/blog/website-redesign-cost) · [Free website checker](/website-checker) · [Website cost calculator](/website-cost-calculator)

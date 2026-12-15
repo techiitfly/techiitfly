@@ -1,6 +1,6 @@
 ---
-title: "8 Questions to Ask Before Hiring a Website Developer (2026)"
-metaTitle: "8 Questions to Ask a Web Developer Before Hiring (2026)"
+title: "8 Questions to Ask Before Hiring a Website Developer (2027)"
+metaTitle: "8 Questions to Ask a Web Developer Before Hiring (2027)"
 description: "8 questions to ask a web developer or designer before you hire: tax, domain and code ownership, revisions, support and payment terms. Plus our fixed prices."
 date: "2026-11-13"
 updated: "2026-12-15"
@@ -99,6 +99,6 @@ A freelancer can suit a small, clearly defined site. A company or studio usually
 Related: [Custom ecommerce website development](/websites-for-ecommerce) · [Pricing](/pricing) · [Website cost in India](/website-cost-india)
 
 
-Related: [Small business website cost in 2026](/blog/small-business-website-cost) · [Next.js vs WordPress for a small business](/blog/nextjs-vs-wordpress-small-business-website)
+Related: [Small business website cost in 2027](/blog/small-business-website-cost) · [Next.js vs WordPress for a small business](/blog/nextjs-vs-wordpress-small-business-website)
 
 Want a quick budget first? Try our free [website cost calculator](/website-cost-calculator) for an instant estimate.

@@ -1,6 +1,6 @@
 ---
-title: "Gym Website Checklist: 12 Things Every Gym and Fitness Studio Site Needs (2026)"
-metaTitle: "Gym Website Checklist: 12 Must-Haves + Design Ideas (2026)"
+title: "Gym Website Checklist: 12 Things Every Gym and Fitness Studio Site Needs (2027)"
+metaTitle: "Gym Website Checklist: 12 Must-Haves + Design Ideas (2027)"
 description: "What a gym or fitness studio website needs to turn visitors into free trials and members: timetable, prices, trainers, sign-up and design ideas."
 date: "2026-12-14"
 updated: "2026-12-15"
@@ -130,4 +130,4 @@ Tell us about your gym or studio and we will suggest the simplest site that does
 
 [Button: Ask about a gym website]
 
-Related: [Websites for gyms](/websites-for-gyms) · [Small business website cost in 2026](/blog/small-business-website-cost) · [Tutoring business website checklist](/blog/tutoring-business-website-checklist) · [Pricing](/pricing)
+Related: [Websites for gyms](/websites-for-gyms) · [Small business website cost in 2027](/blog/small-business-website-cost) · [Tutoring business website checklist](/blog/tutoring-business-website-checklist) · [Pricing](/pricing)
