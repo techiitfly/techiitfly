@@ -132,7 +132,7 @@ const PACKAGES = [
       "1-tap WhatsApp 'Book Free Trial' conversion button",
       "Google Maps integration with 1-tap directions",
       "Local Business SEO Schema markup (ExerciseGym)",
-      "14 days of post-launch support and bug fixes",
+      "7 days of post-launch support and bug fixes",
     ],
   },
   {

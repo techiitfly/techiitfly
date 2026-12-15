@@ -34,7 +34,7 @@ const FAQS: FaqItem[] = [
   },
   {
     q: "What happens after launch?",
-    a: "Every website includes 14 to 30 days of post-launch bug fixing and support. After that, you can subscribe to our monthly maintenance plan for updates, backups, and security, or manage the site yourself.",
+    a: "Every website includes free post-launch bug fixing and support: 7 days on Starter, 30 days on Business and 90 days on Premium. After that, you can subscribe to our monthly maintenance plan for updates, backups, and security, or manage the site yourself.",
   },
 ];
 

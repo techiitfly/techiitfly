@@ -198,7 +198,7 @@ const YOGA_FAQS = [
   },
   {
     q: "What maintenance is included after the website launches?",
-    a: "Every website includes 14 days of post-launch warranty support. After launch, you own the website completely with zero lock-in. You can manage updates yourself, or subscribe to our monthly care plan for ongoing updates, backups, and SEO.",
+    a: "Every website includes free post-launch support: 7 days on Starter, 30 days on Business and 90 days on Premium. After launch, you own the website completely with zero lock-in. You can manage updates yourself, or subscribe to our monthly care plan for ongoing updates, backups, and SEO.",
   },
   {
     q: "Do you build websites for yoga teachers and small studios?",
@@ -963,7 +963,7 @@ export default function YogaSchoolsPage() {
                   </li>
                   <li style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}>
                     <span style={{ color: "var(--yoga-sage)", fontWeight: 700 }}>✓</span>
-                    <span>14 days of post-launch bug fixing and support</span>
+                    <span>Free post-launch bug fixing and support (7 days on Starter, 30 on Business, 90 on Premium)</span>
                   </li>
                 </ul>
               </div>

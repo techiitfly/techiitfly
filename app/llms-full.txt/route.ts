@@ -63,7 +63,7 @@ Unlike traditional web agencies that use account managers, project managers, and
 - Delivery Time: 7 Days
 - Scope: Up to 5 pages (Home, About, Services, Contact, Blog/Gallery).
 - Features: Mobile-responsive design, fast load speed, contact form, direct WhatsApp button, SSL certificate setup, Google Analytics 4 integration, and basic SEO meta tags.
-- Free Post-launch Support: 14 days of bug fixes.
+- Free Post-launch Support: 7 days of bug fixes.
 
 ### 2. Business Website Package
 - Price: $999
