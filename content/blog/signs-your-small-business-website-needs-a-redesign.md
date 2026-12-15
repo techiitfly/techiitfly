@@ -3,7 +3,7 @@ title: "9 Signs Your Small Business Website Needs a Redesign (2026)"
 metaTitle: "Does Your Small Business Website Need a Redesign? 9 Signs (2026)"
 description: "How to tell if your small business website needs a redesign or just a refresh: 9 clear signs, what to fix first, and what a redesign involves. Packages from $499."
 date: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "signs-your-small-business-website-needs-a-redesign"
 category: "Website Guides"
@@ -18,6 +18,8 @@ faqs:
     a: "It depends on the number of pages and features. At TechIITFly, website packages start from $499 for up to 5 pages, with a fixed written quote after a free call."
   - q: "Can you redesign a website built on Wix, Squarespace or WordPress?"
     a: "Yes. We can rebuild the site on a fast, modern setup and move your content across. You own the code, content and design files after final payment."
+  - q: "How long does it take to redesign a website?"
+    a: "It depends on the number of pages and how quickly the text and photos are ready. As a guide, TechIITFly's Starter sites of up to 5 pages go live in 7 days within the agreed scope, Business sites usually take 7-10 days and Premium sites 14-21 days. These timelines are estimates."
 ---
 
 Most small business websites are not broken. They load, the phone number is there, and the homepage still shows your logo. The problem is quieter: visitors arrive, look around for a few seconds and leave without calling, booking or sending a message.
@@ -78,6 +80,14 @@ A "Not secure" warning in the browser, broken forms, missing images or plugins t
 7. **Clear calls to action.** A visible button on every page for the one thing you want visitors to do.
 
 Before you hire anyone, it helps to read our list of [questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer).
+
+## How often should a website be redesigned?
+
+There is no fixed schedule. A well-built small business website can stay useful for years if the content is kept current. Redesign when one of the nine signs above appears, not because a certain number of years has passed. Between redesigns, a short review every few months keeps your prices, photos, opening hours and contact details right.
+
+## How long does it take to redesign a website?
+
+It depends on the number of pages and how quickly the text and photos are ready. As a guide, TechIITFly's Starter sites of up to 5 pages go live in 7 days within the agreed scope, Business sites usually take 7–10 days and Premium sites with a store, bookings or payments 14–21 days. These timelines are estimates. The most common delay is waiting for content, so gather your text, photos and logins before work starts.
 
 ## How much does a redesign cost?
 

@@ -48,6 +48,18 @@ const faqs: Faq[] = [
     q: "Can you add an AI chatbot or online payments later?",
     a: "Yes. Online payments are part of the Premium package, and an AI chatbot can be scoped as a separate project once the website is live.",
   },
+  {
+    q: "What do your small business web design packages include?",
+    a: "Starter, from $499: up to 5 pages with a template-based design, live in 7 days within the agreed scope. Business, from $999: up to 10 pages, a custom design and an admin panel. Premium, from $1,999: an online store, bookings or payments. Every package comes with a fixed written quote after a free call.",
+  },
+  {
+    q: "Do I need a web designer near me?",
+    a: "No. We work remotely with small businesses in the US, UK and Europe. We agree communication hours in writing, and you review the site on a private link before anything goes live.",
+  },
+  {
+    q: "How much does a website cost for a small business in the UK?",
+    a: "Our prices are the same in every country: Starter from $499, Business from $999 and Premium from $1,999, quoted in US dollars. You get a fixed written quote after a free call, before any work starts.",
+  },
 ];
 
 const steps = [

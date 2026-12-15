@@ -1,9 +1,9 @@
 ---
 title: "How Much Does an AI Chatbot Cost for a Business Website? What Drives the Price"
-metaTitle: "AI Chatbot Cost for a Business Website: Price Factors"
-description: "What an AI chatbot for a business website costs depends on scope. See the one-time and ongoing cost drivers, hidden costs and questions to ask before a quote."
+metaTitle: "AI Chatbot Cost for a Business Website: Monthly Cost & Pricing"
+description: "How much does a website AI chatbot cost? See what drives the one-time and monthly cost, common pricing models, hidden costs and questions to ask."
 date: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "ai-chatbot-cost-for-business-website"
 category: "AI & Chatbots"
@@ -18,6 +18,10 @@ faqs:
     a: "A custom build usually costs more upfront, while a hosted tool usually has a monthly subscription. Custom work becomes worth considering when you need specific data connections, control over answers, or ownership of the code and data flow."
   - q: "How can I keep chatbot costs under control?"
     a: "Start with one job and a small set of approved sources, run a pilot with real customer questions, and agree usage limits and reporting before launch. Expand only after the pilot shows what is reliable."
+  - q: "How much does an AI chatbot cost per month?"
+    a: "There is no single figure. The monthly cost is a platform or hosting fee plus AI model usage, content updates and support. Usage grows with the number of conversations, so ask for an example bill at two traffic levels and whether you can set a monthly cap."
+  - q: "What are the common chatbot pricing models?"
+    a: "A flat monthly subscription, a charge per conversation or per resolved question, a charge per seat, usage-based billing, and a one-time build with running costs. Compare them by estimating your monthly conversations and adding up 12 months for each model, including setup."
 ---
 
 "How much does an AI chatbot cost?" is usually the first question a business asks, and the honest answer is: it depends on what the chatbot has to do. A chatbot that answers questions from ten published FAQ pages is a very different project from one that checks live order status in your database in three languages.
@@ -102,6 +106,31 @@ After launch, someone has to keep the chatbot running and up to date:
 - security and dependency updates
 
 Also ask who owns the code, the prompts and the knowledge base if you change providers later.
+
+## AI chatbot cost per month: what you keep paying for
+
+After launch, the monthly cost of a website chatbot is made up of a few separate lines. Ask every provider to show them one by one:
+
+| Monthly cost line | What it covers | What makes it go up |
+|---|---|---|
+| Platform or hosting fee | Running the chatbot service and its data index | More sources, more websites, higher traffic |
+| AI model usage | The tokens read and written for each answer | More conversations, longer answers, more source text per answer |
+| Content updates | Changing answers when your prices or policies change | How often your information changes |
+| Monitoring and support | Reviewing conversations and fixing wrong or missing answers | How many topics the chatbot covers |
+
+A quiet month and a busy month can cost different amounts when usage is billed separately. Ask for an example bill at two traffic levels, and ask whether you can set a monthly cap.
+
+## Chatbot pricing models you will see
+
+Providers charge in different ways, which makes a chatbot pricing comparison hard unless you put every quote on the same basis:
+
+- **Flat monthly subscription:** one fee for a set number of conversations or messages. It is simple, but check what happens when you go over the limit.
+- **Per conversation or per resolved question:** you pay for each chat the chatbot handles. The cost follows your traffic, so a busy season costs more.
+- **Per seat:** priced by the number of staff who use the inbox behind the chatbot.
+- **Usage-based:** you pay for the AI model tokens used, sometimes with a platform fee on top.
+- **One-time build plus running costs:** common for custom chatbots. You pay once for the build, then for hosting, model usage and maintenance.
+
+To compare two quotes, estimate your conversations per month, then add up 12 months under each model, including any setup fee.
 
 ## Hosted tool or custom build?
 

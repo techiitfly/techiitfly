@@ -3,7 +3,7 @@ title: "Custom AI Chatbot vs Off-the-Shelf Chatbot Tool: Which Is Right for Your
 metaTitle: "Custom AI Chatbot vs Off-the-Shelf Tool: How to Choose"
 description: "Should your business use an off-the-shelf chatbot tool or a custom AI chatbot? Compare cost, control, integrations, data ownership and when each one fits."
 date: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "custom-ai-chatbot-vs-off-the-shelf"
 category: "AI & Chatbots"
@@ -18,6 +18,10 @@ faqs:
     a: "It usually costs more upfront. Over time, the difference depends on subscription fees, usage-based charges and how much you would otherwise pay to work around a tool's limits."
   - q: "Can I start with a tool and move to a custom chatbot later?"
     a: "Yes. Many businesses start with a tool to learn what customers ask. Keep your approved content and question lists in your own documents so you can move them later."
+  - q: "What is the difference between a custom GPT and a website chatbot?"
+    a: "A custom GPT is a version of ChatGPT set up with your own instructions and files, and people use it inside ChatGPT. A website chatbot sits on your own site, answers visitors from your approved content, follows your answer rules and hands over to your team."
+  - q: "Should I build or buy a chatbot?"
+    a: "Buy a tool when the answers come from public pages, you need one or two languages and you want to start quickly. Build a custom chatbot when it needs private or live data, several tested languages, or when you want to own the code and data flow."
 ---
 
 Once a business decides it wants an AI chatbot on its website, the next question is usually: should we sign up for a chatbot tool, or have one built for us?
@@ -94,6 +98,24 @@ For many small and mid-sized businesses, the best path is:
 4. Measure what works, then decide whether to stay, expand or build custom.
 
 If you are a small business, our guide to an [AI chatbot for a small business website](/blog/ai-chatbot-for-small-business-website) lists good first jobs by industry.
+
+## Custom GPT vs a website chatbot
+
+A custom GPT is a version of ChatGPT that you set up with your own instructions and files. People use it inside ChatGPT, not on your website. It is useful for internal jobs, such as helping your team draft replies or find a policy.
+
+A website chatbot sits on your own site, answers visitors from your approved content, follows your answer rules and hands over to your team. For customer support on your website you need the second kind, whether you buy it as a tool or have it built. Our article on [ChatGPT for customer service vs a RAG chatbot](/blog/chatgpt-for-customer-service-vs-rag-chatbot) explains the difference in more detail.
+
+## Build vs buy: a quick chatbot checklist
+
+| Question | Points to buying a tool | Points to a custom build |
+|---|---|---|
+| Where do the answers come from? | Public pages and FAQs | Private or live data, such as orders or bookings |
+| How many languages? | One or two that the tool supports well | Several, each one tested |
+| Who should own the setup? | You are happy to stay on the provider's platform | You want to own the code and data flow |
+| How soon do you need it? | This week | You can allow time for scoping and testing |
+| What happens at the limits? | You can live with the tool's features | You keep hitting limits |
+
+If most of your answers are in the middle column, start with a tool. If two or more are in the right-hand column, ask for a custom quote as well and compare both over 12 months.
 
 ## How TechIITFly can help
 

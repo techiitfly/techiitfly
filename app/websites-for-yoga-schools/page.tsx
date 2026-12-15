@@ -200,6 +200,14 @@ const YOGA_FAQS = [
     q: "What maintenance is included after the website launches?",
     a: "Every website includes 14 days of post-launch warranty support. After launch, you own the website completely with zero lock-in. You can manage updates yourself, or subscribe to our monthly care plan for ongoing updates, backups, and SEO.",
   },
+  {
+    q: "Do you build websites for yoga teachers and small studios?",
+    a: "Yes. A solo yoga teacher or a small studio usually fits the Starter package, from $499 for up to 5 pages: who you teach, your class schedule, prices, a short bio and a way to book or enquire. Schools and retreats with several courses usually need the Business package, from $999.",
+  },
+  {
+    q: "Is the yoga studio website design a template or custom?",
+    a: "Starter websites use a template-based design set up with your photos, colours and schedule. The Business package, from $999, includes a custom design and an admin panel, so each course or retreat page is built around its dates, fees and booking steps.",
+  },
 ];
 
 export default function YogaSchoolsPage() {

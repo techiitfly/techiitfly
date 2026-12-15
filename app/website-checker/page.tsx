@@ -39,6 +39,9 @@ const faqs = [
   { q: "How accurate is an automatic website check?", a: "It is a quick first look, not a full review. It reads the home page only, so a contact form or schedule on another page is not counted, and a schedule shown only as a picture is missed. Some sites block automatic checks. Always open your site on your phone to confirm a result." },
   { q: "My website failed a check. What should I do?", a: "Start with the problems that stop visitors: a site that does not open, a security warning, or no way to get in touch. Many are small fixes your current host or developer can make. If the site is old and several checks fail, a rebuild may cost less than repairing it." },
   { q: "Does this replace an SEO audit or a speed test?", a: "No. This tool checks whether the basics work for a visitor. It does not measure page speed in detail, rankings or backlinks." },
+  { q: "Is this a free website audit?", a: "It is a free first check, not a full audit. It reads your home page once and reports on seven basics. A full website audit also covers every page, loading speed, search rankings and links." },
+  { q: "Can it tell me if my website is down?", a: "Yes. The first check is whether your home page opens. If the tool cannot open it, try the address on your phone before you call your host, because some sites block automatic checks." },
+  { q: "How do I check my website's health without technical knowledge?", a: "Enter your address above for the seven basics, then open the site on your phone and do what a customer would: look for your services or prices, your hours and a way to contact you. If any of those takes more than a few taps, fix that first." },
 ];
 
 export default function WebsiteCheckerPage() {

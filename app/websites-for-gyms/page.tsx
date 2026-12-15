@@ -65,6 +65,14 @@ const GYM_FAQS = [
     q: "How fast will our gym website go live, and what do we need to provide?",
     a: "Starter gym websites (Starter, up to 5 pages, within agreed scope) launch in 7 days once we receive your photos, trainer details, pricing tiers, and contact information. We handle all design, copywriting, mobile speed optimization, and deployment.",
   },
+  {
+    q: "Do you use a gym website template or a custom design?",
+    a: "It depends on the package. Starter websites, from $499, use a template-based design set up with your brand, photos and timetable. The Business package, from $999, includes a custom design, which suits gyms with several class types or more than one location.",
+  },
+  {
+    q: "What should a fitness studio website include?",
+    a: "A homepage that says who you train and where, a class timetable that reads well on a phone, membership options and prices, trainer profiles, real photos, honest reviews and an easy free trial form. Our gym website checklist on the blog covers all 12 points.",
+  },
 ];
 
 const GYM_FEATURES = [

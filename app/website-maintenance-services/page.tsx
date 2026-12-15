@@ -69,6 +69,14 @@ const FAQ_ITEMS = [
     q: "Do I own my website?",
     a: "Yes. After the final payment, the complete code, content and design files are yours.",
   },
+  {
+    q: "How much does website maintenance cost per month and per year?",
+    a: "The plan is $49 per month, which comes to $588 over a year. It is billed month to month with no long-term lock-in.",
+  },
+  {
+    q: "Do you offer website maintenance for US and UK businesses?",
+    a: "Yes. We look after websites remotely for businesses worldwide, including the US and UK. The monthly plan covers regular security patches, backups, speed checks, design and text updates, technical support, and domain and hosting care.",
+  },
 ];
 
 export default function WebsiteMaintenanceServicesPage() {

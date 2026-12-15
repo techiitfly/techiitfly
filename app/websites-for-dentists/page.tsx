@@ -66,6 +66,14 @@ const DENTIST_FAQS = [
     q: "How long does it take, and what do you need from us to start?",
     a: "Starter websites launch live in 7 days (Starter, up to 5 pages, within agreed scope). All we need is your clinic name, consulting hours, doctor qualifications (such as DDS, DMD, BDS, or MDS), a list of treatments offered, and clinic photos or logo. We handle all design, copywriting structure, mobile optimization, and technical deployment.",
   },
+  {
+    q: "Do you use a dentist website template or a custom design?",
+    a: "It depends on the package. Starter websites, from $499, use a template-based design set up with your practice name, treatments and photos. The Business package, from $999, includes a custom design and an admin panel, which suits practices that want a page for each treatment.",
+  },
+  {
+    q: "What should a dentist website include?",
+    a: "A clear homepage that says where you are, a page for each main treatment, an appointment request form, opening hours with a map, dentist profiles and qualifications, real photos and honest patient reviews. Our dental clinic website checklist on the blog covers all 12 points.",
+  },
 ];
 
 export default function WebsitesForDentistsPage() {

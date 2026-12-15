@@ -3,7 +3,7 @@ title: "Tutoring Business Website Checklist: 12 Things to Include (2026)"
 metaTitle: "Tutoring Business Website: 12 Must-Haves for Tutors (2026)"
 description: "What a tutoring or tuition centre website needs to win parents' trust and bookings: subjects, tutors, pricing, safeguarding, booking and more. For US and UK tutors."
 date: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "tutoring-business-website-checklist"
 category: "Website Guides"
@@ -18,6 +18,8 @@ faqs:
     a: "Yes. You can start with an enquiry form or a free trial request and add online booking and payments later."
   - q: "How much does a tutoring website cost?"
     a: "At TechIITFly, website packages start from $499 for up to 5 pages, with a fixed written quote after a free call."
+  - q: "What do good tutoring website examples have in common?"
+    a: "The first screen says who you teach and what for, there is one clear button such as a free trial lesson, the tutor's photo, qualifications and checks are easy to find, a price or starting price is shown, and the site works well on a phone."
 ---
 
 When a parent looks for a tutor, they are trusting you with their child's progress and, often, their child's safety. Most parents will look at your website before they call or message. If it answers their questions and feels trustworthy, they get in touch. If it is vague, they move on to the next tutor.
@@ -69,6 +71,21 @@ Many parents search on their phone between other tasks. The site should load qui
 
 ### 12. Search basics
 Give every page a clear title and description, use headings that match what parents search for, and include your area if you teach in person. Add a FAQ section that answers common questions about levels, pricing and how lessons work.
+
+## Tutoring website design: what good examples have in common
+
+Good tutoring website examples share a few things, whatever the subject:
+
+- **The first screen says who you teach and what for**, for example GCSE maths in Leeds or SAT prep online.
+- **One clear button**, such as a free trial lesson, repeated on every page.
+- **A real photo of the tutor**, with qualifications and checks listed next to it.
+- **A price or a starting price** on the page, so parents do not have to ask.
+- **Short reviews from parents or students**, with a first name and the level taught.
+- **A simple layout that works on a phone**, because many parents look between other tasks.
+
+## Starting your own tutoring business: when to build the website
+
+You can start tutoring without a website, but it helps from the first week. Parents usually look you up before they reply, and a simple site gives them your subjects, levels, prices and a way to book in one place. A one-page or five-page site is enough at the start. Add subject pages, a booking system or payments once you know which lessons are in demand.
 
 ## Optional extras
 
