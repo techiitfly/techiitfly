@@ -36,6 +36,8 @@ const examples = [
   { site: "Online store with payments, up to 15 pages", plan: premium.name, total: premium.priceAmount },
 ];
 
+const runningFirstYear = ADDON_PRICES.domainHosting + ADDON_PRICES.emailPerMailboxYear;
+
 const faqs = [
   {
     q: "Is this website cost calculator free?",
@@ -68,6 +70,14 @@ const faqs = [
   {
     q: "Is a website cost estimator the same as a quote?",
     a: "No. An estimator gives you a realistic budget range in a minute. A quote is fixed in writing after a short call, once the pages, features and content are agreed. Our calculator uses the same prices we quote from, so the two are usually close.",
+  },
+  {
+    q: "How much should a website cost per month?",
+    a: `After the one-time build, domain and hosting (${"$" + ADDON_PRICES.domainHosting} for the first year) and one business mailbox (${"$" + ADDON_PRICES.emailPerMailboxYear} per year) come to about ${usd(runningFirstYear / 12)} per month. A maintenance plan is optional at ${"$" + ADDON_PRICES.maintenancePerMonth} per month.`,
+  },
+  {
+    q: "Can I use it as an ecommerce website cost calculator?",
+    a: `Yes. Tick "Online store, payments or bookings" and the estimate moves to the Premium package, from ${premium.price}. Extra pages and extras such as content writing are added on top, so you see the full one-time price for an online store.`,
   },
   {
     q: "Does the estimate include an AI chatbot?",
@@ -185,12 +195,18 @@ export default function WebsiteCostCalculatorPage() {
               <li><strong>Tutor or tuition centre:</strong> a private tutor can start with Starter, from {starter.price}; a centre with several subjects and tutors often fits Business. See <Link href="/websites-for-coaching-classes">websites for tutors and coaching classes</Link> and our <Link href="/blog/tutoring-business-website-checklist">tutoring website checklist</Link>.</li>
               <li><strong>Gym or fitness studio:</strong> memberships, classes and trainers usually fit Starter or Business; class bookings or online payments fit Premium, from {premium.price}. See <Link href="/websites-for-gyms">websites for gyms</Link>.</li>
               <li><strong>Online store:</strong> products, cart and payments fit Premium, from {premium.price}. See <Link href="/websites-for-ecommerce">ecommerce websites</Link>.</li>
+              <li><strong>Restaurant or café:</strong> a menu, opening hours, location and an enquiry or table request form usually fit Starter, from {starter.price}. Online ordering with payments fits Premium, from {premium.price}.</li>
             </ul>
           </section>
 
           <section style={{ marginTop: "48px" }}>
             <h2>Website redesign and rebuild cost</h2>
             <p>If you already have a website, the calculator works for a redesign or a full rebuild too: select &quot;Redesign or rebuild&quot;, then choose the number of pages the new site needs and the features you want to keep or add. A redesign is priced like a new build, because the pages, design and code are made again. Reusing your current text and photos lowers the cost, since you can leave content writing off. For the full breakdown, including the costs people forget, read our guide to <Link href="/blog/website-redesign-cost">website redesign cost</Link>. Not sure whether you need a full redesign or a refresh? Read <Link href="/blog/signs-your-small-business-website-needs-a-redesign">9 signs your small business website needs a redesign</Link>.</p>
+          </section>
+
+          <section style={{ marginTop: "48px" }}>
+            <h2>Website cost per month and per year</h2>
+            <p>The build is a one-time price. After launch, the running costs are small: domain and hosting cost ${ADDON_PRICES.domainHosting} for the first year and business email ${ADDON_PRICES.emailPerMailboxYear} per mailbox per year. Together that is {usd(runningFirstYear)} for the first year, or about {usd(runningFirstYear / 12)} per month. An optional maintenance plan adds ${ADDON_PRICES.maintenancePerMonth} per month. A website builder works the other way round, with little upfront and a subscription every month, so compare the total over two or three years.</p>
           </section>
 
           <section style={{ marginTop: "48px" }}>

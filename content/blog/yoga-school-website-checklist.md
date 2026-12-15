@@ -3,7 +3,7 @@ title: "Yoga School Website Checklist: 15 Must-Haves (2026)"
 metaTitle: "Yoga Studio & School Website Checklist: 15 Must-Haves (2026)"
 description: "A practical checklist for yoga schools, teacher trainings and retreats: what your website needs to build trust, show dates and prices, and get bookings."
 date: "2026-11-11"
-updated: "2026-12-08"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "yoga-school-website-checklist"
 category: "Yoga & Wellness"
@@ -18,6 +18,12 @@ faqs:
     a: "Yes. A clear, fast site with a page for each course helps people find you through search, and gives your social media followers a place to check details and enquire."
   - q: "Will you build the site, or do I have to do it myself?"
     a: "We build it for you. You share your content and photos, and we handle the design, setup and launch."
+  - q: "What should a yoga studio website include?"
+    a: "Clear class or course pages, a schedule with dates and prices, real teacher profiles, real photos, genuine reviews and one simple way to book or enquire. The 15-point checklist on this page covers each one."
+  - q: "What does a yoga teacher website need?"
+    a: "A solo yoga teacher or instructor can start with five things: a homepage that says what you teach and where, a schedule with prices, a short page about you, one way to book or enquire, and reviews from real students."
+  - q: "Should a yoga website use a template or a custom design?"
+    a: "A template-based design is quicker and costs less, and suits a new studio or a solo teacher. A custom design fits a school with several courses or retreats that wants its own look. Our Starter package, from $499, uses a template-based design and Business, from $999, includes a custom design."
 ---
 
 A student who is planning a 200-hour teacher training or a week-long retreat is making a big decision. They are choosing where to travel, how much to spend and who to trust. Before they message you, they will almost always open your website. If it answers their questions clearly, they enquire. If it leaves them guessing, they open the next school's website.
@@ -81,6 +87,24 @@ Give each page its own title and description, one main heading and clean URLs. I
 ### 15. A site you own, plus an email list
 Social media and booking marketplaces are useful, but algorithms and rules change. Make sure your own website is the centre: you own the domain, you control the content and you collect enquiries and emails there. A simple email list lets you reach interested students again for the next batch.
 
+## Yoga teacher website: what a solo instructor needs
+
+If you teach on your own, you do not need all 15 items on day one. A yoga teacher or yoga instructor website can start with five things:
+
+1. A homepage that says what you teach, where and for whom.
+2. A class schedule with prices.
+3. A short page about you, with your training and a real photo.
+4. One clear way to book or enquire.
+5. Reviews from real students.
+
+Add course pages, a blog and online payment when you need them.
+
+## Yoga studio website design: template or custom?
+
+A template-based design is quicker and costs less. It suits a new studio or a solo teacher who needs a clean site with the essentials. A custom design fits a school with several courses or retreats that wants its own look and a layout built around its booking steps.
+
+With our packages, Starter (from $499, up to 5 pages) uses a template-based design and Business (from $999, up to 10 pages) includes a custom design and an admin panel. For real examples of yoga websites we have worked on, see [YogaGarhi](/work/yogagarhi) and [Yogic Path](/work/yogicpath).
+
 ## Privacy and legal basics
 
 Add a privacy policy and, where your visitors' country requires it, a cookie notice. Check the rules that apply to you and your students, as they differ between countries.
@@ -118,6 +142,15 @@ Yes. A clear, fast site with a page for each course helps people find you throug
 
 **Will you build the site, or do I have to do it myself?**
 We build it for you. You share your content and photos, and we handle the design, setup and launch.
+
+**What should a yoga studio website include?**
+Clear class or course pages, a schedule with dates and prices, real teacher profiles, real photos, genuine reviews and one simple way to book or enquire. The 15-point checklist on this page covers each one.
+
+**What does a yoga teacher website need?**
+A solo yoga teacher or instructor can start with five things: a homepage that says what you teach and where, a schedule with prices, a short page about you, one way to book or enquire, and reviews from real students.
+
+**Should a yoga website use a template or a custom design?**
+A template-based design is quicker and costs less, and suits a new studio or a solo teacher. A custom design fits a school with several courses or retreats that wants its own look. Our Starter package, from $499, uses a template-based design and Business, from $999, includes a custom design.
 
 
 Related: [Small business website cost in 2026](/blog/small-business-website-cost) · [AI chatbot for a small business website](/blog/ai-chatbot-for-small-business-website)

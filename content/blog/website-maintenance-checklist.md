@@ -1,9 +1,9 @@
 ---
 title: "Website Maintenance Checklist: What Your Website Needs After Launch"
-metaTitle: "Website Maintenance Checklist for Small Businesses (2026)"
-description: "A simple website maintenance checklist for business owners: security updates, backups, speed checks, content edits and renewals. Plans from $49 per month."
+metaTitle: "Website Maintenance Checklist: Monthly Tasks & Template (2026)"
+description: "A simple website maintenance checklist for small businesses: weekly, monthly and yearly tasks, a template to copy, WordPress extras and what a plan costs."
 date: "2026-11-13"
-updated: "2026-12-08"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "website-maintenance-checklist"
 category: "Website Guides"
@@ -14,6 +14,14 @@ faqs:
     a: "At TechIITFly, website maintenance costs $49 per month, excluding GST."
   - q: "Is there a long-term contract?"
     a: "No. Maintenance is billed month to month."
+  - q: "How often should a website be maintained?"
+    a: "Do a quick check every week and the full checklist every month. Test a backup restore every three months, and renew the domain, hosting and SSL certificate every year."
+  - q: "What does website maintenance cost per month and per year?"
+    a: "At TechIITFly, maintenance is $49 per month, which is $588 over a year, billed month to month. Prices exclude GST."
+  - q: "Can I do website maintenance myself?"
+    a: "Yes, if you are comfortable installing updates and checking backups. The checklist and schedule on this page cover what to do. A maintenance plan suits owners who would rather not handle it."
+  - q: "What is in a WordPress website maintenance checklist?"
+    a: "Everything in the general checklist, plus updating WordPress itself, the theme and every plugin, removing plugins you no longer use, and checking the site after each update."
 ---
 
 Most business owners spend weeks building a website and then never touch it again. Website maintenance means keeping your website secure, fast and up to date after launch. This checklist shows what to look after, and what a maintenance plan covers.
@@ -37,13 +45,50 @@ None of these is a big problem if you catch it early. All of them can cost you e
 - **Forms and buttons:** test that contact forms, links and WhatsApp buttons work.
 - **Domain and hosting:** renew your domain, hosting and SSL on time.
 
+## Monthly website maintenance checklist: a simple schedule
+
+Not every task needs doing every week. This schedule works for most small business websites.
+
+| How often | What to do |
+|---|---|
+| Every week | Open the site on your phone. Send a test message through the contact form. Check that the phone and WhatsApp buttons work. |
+| Every month | Install software and security updates. Check that a recent backup exists. Test page speed on mobile. Update prices, offers and opening hours. Click through the main pages to find broken links. |
+| Every 3 months | Restore a backup to check that it really works. Review who has admin access and remove old accounts. Look at your analytics to see which pages bring enquiries. |
+| Every year | Renew the domain, hosting and SSL certificate. Update the copyright year, team details and policies. Decide whether the site still matches what the business offers. |
+
+## Website maintenance checklist template
+
+Copy this list into a document or spreadsheet and go through it once a month.
+
+1. The site opens on a phone and on a desktop.
+2. A test message sent through the contact form arrives.
+3. Phone, email and WhatsApp buttons work.
+4. Software and security updates are installed.
+5. A backup was made this month.
+6. Mobile page speed has been checked.
+7. Prices, offers and opening hours are correct.
+8. The main pages have no broken links.
+9. Renewal dates for the domain, hosting and SSL certificate are in your calendar.
+
+Want to check the basics right now? Our free [website checker](/website-checker) shows whether your site opens, uses https, fits phones and gives visitors a way to contact you.
+
+## WordPress website maintenance checklist
+
+A WordPress site needs everything above, plus a few extra checks:
+
+- Update WordPress itself, the theme and every plugin.
+- Remove plugins and themes you no longer use.
+- Make a backup before each update, so you can go back if something breaks.
+- Look at the site after each update, because plugin updates can change layouts.
+- Clear spam comments and old drafts.
+
 ## Do it yourself or use a maintenance plan?
 
 If you are comfortable with technical updates, you can handle this checklist yourself. If you would rather spend your time on your business, a maintenance plan takes it off your plate.
 
 ## What website maintenance costs at TechIITFly
 
-Website maintenance at TechIITFly starts at $49 per month, billed month to month, with no long contract. Prices exclude GST. It covers regular security patches, backups, speed checks, fast turnaround for design and text updates, technical support, and domain and hosting care.
+Website maintenance at TechIITFly starts at $49 per month, which is $588 over a year, billed month to month, with no long contract. Prices exclude GST. It covers regular security patches, backups, speed checks, fast turnaround for design and text updates, technical support, and domain and hosting care.
 
 Every website we build also includes free support after launch: 7 days for Starter, 30 days for Business and 90 days for Premium. After that, you can continue with the monthly plan or manage the site yourself.
 
@@ -59,6 +104,18 @@ At TechIITFly, website maintenance costs $49 per month, excluding GST.
 
 **Is there a long-term contract?**
 No. Maintenance is billed month to month.
+
+**How often should a website be maintained?**
+Do a quick check every week and the full checklist every month. Test a backup restore every three months, and renew the domain, hosting and SSL certificate every year.
+
+**What does website maintenance cost per month and per year?**
+At TechIITFly, maintenance is $49 per month, which is $588 over a year, billed month to month. Prices exclude GST.
+
+**Can I do website maintenance myself?**
+Yes, if you are comfortable installing updates and checking backups. The checklist and schedule on this page cover what to do. A maintenance plan suits owners who would rather not handle it.
+
+**What is in a WordPress website maintenance checklist?**
+Everything in the general checklist, plus updating WordPress itself, the theme and every plugin, removing plugins you no longer use, and checking the site after each update.
 
 ## Want us to look after your website?
 

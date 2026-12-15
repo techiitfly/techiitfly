@@ -1,9 +1,9 @@
 ---
 title: "How Much Does a Small Business Website Cost in 2026? A Clear Breakdown"
 metaTitle: "Small Business Website Cost in 2026: What You'll Pay"
-description: "How much does a small business website cost in 2026? See one-time and yearly costs, builder vs freelancer vs agency, real package prices and hidden fees."
+description: "How much does a small business website cost in 2026? One-time, monthly and yearly costs, builder vs freelancer vs agency, real prices from $499 and hidden fees."
 date: "2026-12-05"
-updated: "2026-12-11"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "small-business-website-cost"
 category: "Website Guides"
@@ -20,6 +20,14 @@ faqs:
     a: "A builder usually costs less upfront but charges a monthly subscription, and your time is part of the cost. A developer costs more upfront but delivers a finished site; with a custom build you can also own the code."
   - q: "Why do website quotes vary so much?"
     a: "Quotes differ in number of pages, custom versus template design, content writing, features such as payments or bookings, revision rounds and post-launch support. Compare quotes for the same scope, in writing."
+  - q: "How much does a small business website cost per month?"
+    a: "After the one-time build, the running costs are small. With our prices, domain and hosting ($99 for the first year) and one business mailbox ($25 per year) come to about $10 per month. An optional maintenance plan adds $49 per month."
+  - q: "How much does it cost to run and maintain a small business website?"
+    a: "Budget for domain, hosting, business email and maintenance. With our prices that is $124 for the first year without a maintenance plan, or $712 with a plan at $49 per month."
+  - q: "What is the average cost of a small business website?"
+    a: "There is no single reliable average, because quotes cover very different scopes. A published price list is a better reference: our fixed packages start from $499 for up to 5 pages, from $999 for a custom 10-page site and from $1,999 for an online store, bookings or payments."
+  - q: "How much does a small business website cost in the UK?"
+    a: "We charge UK businesses the same fixed prices as everyone else, quoted and invoiced in US dollars: from $499, from $999 and from $1,999. You pay online by card, and your card provider converts the amount to pounds on the day you pay."
 ---
 
 "How much does a website cost?" is one of the first questions every small business owner asks, and one of the hardest to get a straight answer to. Quotes for what sounds like the same website can differ by thousands of dollars.
@@ -94,6 +102,20 @@ A website is not finished when it launches. Budget for:
 
 Some businesses handle maintenance themselves. Our [website maintenance checklist](/blog/website-maintenance-checklist) shows what needs doing either way, and our [website maintenance services](/website-maintenance-services) page explains what a plan covers.
 
+## Small business website cost per month
+
+Many owners ask what a website costs per month. With a custom build, the big cost is one-time and the monthly running cost is small. Using our prices for the first year:
+
+| Running cost | Per year | Per month |
+|---|---|---|
+| Domain and hosting | $99 | About $8 |
+| One business mailbox | $25 | About $2 |
+| **Total without a maintenance plan** | **$124** | **About $10** |
+| Maintenance plan (optional) | $588 | $49 |
+| **Total with a maintenance plan** | **$712** | **About $59** |
+
+A website builder works the other way round: little or nothing upfront, then a subscription every month for as long as the site is live. When you compare the two, add up the total over two or three years, not only the first month.
+
 ## Website startup costs: a first-year example
 
 If you are starting a business, the useful number is the first-year total: the build plus the running costs for year one. Using our own prices:
@@ -127,6 +149,20 @@ In later years you pay only the running costs, not the build. Ask each provider 
 Want a number for your own project? Use our free [website cost calculator](/website-cost-calculator) to estimate your price in under a minute.
 
 Replacing an existing site? Read [what a website redesign costs](/blog/website-redesign-cost).
+
+## Common questions about small business website cost
+
+### What is the average cost of a small business website?
+
+There is no single reliable average, because quotes cover very different scopes: a 5-page brochure site and a 15-page online store are both called "a small business website". A published price list is a better reference than an average. Ours starts from $499 for up to 5 pages, from $999 for a custom 10-page site with an admin panel and from $1,999 for an online store, bookings or payments.
+
+### How much does it cost to run and maintain a small business website?
+
+Budget for domain, hosting, business email and maintenance. With our prices that is $124 for the first year without a maintenance plan, or $712 with a plan at $49 per month. The table under "Small business website cost per month" above shows each line.
+
+### How much does a small business website cost in the UK?
+
+We charge UK businesses the same fixed prices as everyone else, quoted and invoiced in US dollars: from $499, from $999 and from $1,999. You pay online by card, and your card provider converts the amount to pounds on the day you pay. Read more about [how we work with US and UK businesses](/outsource-website-development-india).
 
 ## Get a fixed quote
 

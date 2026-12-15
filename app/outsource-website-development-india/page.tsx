@@ -48,6 +48,10 @@ const faqs: Faq[] = [
     q: "Will you write the website in US or UK English?",
     a: "Yes. We use the spelling, phone format and wording your customers expect, for example 'tuition' and 'dental practice' for UK sites, and US spelling for American businesses.",
   },
+  {
+    q: "Should I outsource my website or hire a developer in-house?",
+    a: "For most small businesses a website is a one-time project with occasional updates, so a fixed-price build is simpler than hiring a full-time developer. In-house makes sense when your site changes every week and there is enough work to keep a developer busy.",
+  },
 ];
 
 const checks: [string, string][] = [

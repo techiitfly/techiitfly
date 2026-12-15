@@ -3,7 +3,7 @@ title: "AI Chatbot for a Small Business Website: Use Cases, Setup and Costs"
 metaTitle: "AI Chatbot for Small Business Websites: Is It Worth It? (2026)"
 description: "Is an AI chatbot worth it for your small business website? Use cases by industry, what to prepare, setup steps, cost factors and mistakes to avoid. For US, UK and EU owners."
 date: "2026-12-05"
-updated: "2026-12-08"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "ai-chatbot-for-small-business-website"
 category: "AI & Chatbots"
@@ -22,6 +22,12 @@ faqs:
     a: "Usually yes. Most website chatbots are added with a small code snippet, so they work on most website platforms. Check that the chatbot can be limited to your own approved information before you choose one."
   - q: "Can a website chatbot answer in more than one language?"
     a: "Yes. A chatbot can answer in the visitor's language while using information you wrote in one language, which is useful for businesses with international customers. Test each language with real questions before going live."
+  - q: "What is the best AI chatbot for a small business?"
+    a: "There is no single best one. Choose a chatbot that answers from your own content, says so when the answer is missing, hands over to a person, works in your customers' languages and leaves you in control of your data."
+  - q: "What are the benefits of an AI chatbot for a small business?"
+    a: "It answers common questions at any hour, gives the same approved answer every time and passes enquiries to you with the details already collected. It does not replace your team for complaints, advice or anything that needs judgement."
+  - q: "Is there a free AI chatbot for a small business website?"
+    a: "Some chatbot tools have a free plan. Before you rely on one, check how many conversations it allows, whether it can answer from your own content, whether it shows the tool's branding on your site and what happens to your visitors' data."
 ---
 
 Small business owners often hear that an AI chatbot will "handle customer service 24/7". The reality is more modest and more useful: a well-scoped chatbot answers the repeated questions your team already answers every day, using the information you approve, and hands everything else to a person.
@@ -91,6 +97,28 @@ For a small business, the easiest way to keep costs predictable is to start with
 - **Feeding it outdated content.** Old prices and policies become confident wrong answers. See [AI hallucination examples](/blog/ai-hallucination-examples) for why this happens.
 - **Skipping the pilot.** Real customer questions are always different from the ones you expect.
 - **Ignoring other languages.** If many customers write in another language, test that early. Our article on [multilingual AI chatbots](/blog/multilingual-ai-chatbot-without-translating) covers the trade-offs.
+
+## Common questions before you choose a chatbot
+
+### What is the best AI chatbot for a small business?
+
+There is no single best one. The right chatbot for a small business is the one that answers from your own content and admits when it does not know. Check five things before you choose:
+
+1. It uses your pages and documents as its source, not general knowledge.
+2. It says so when the answer is missing, instead of guessing.
+3. It hands the conversation to a person when needed.
+4. It works in the languages your customers write in.
+5. You keep control of your content and your visitors' data.
+
+Our list of [25 questions to test an AI chatbot before buying](/blog/questions-to-test-ai-chatbot-before-buying) turns these checks into a test you can run in a demo.
+
+### What are the benefits of an AI chatbot for a small business?
+
+It answers common questions at any hour, gives the same approved answer every time and passes enquiries to you with the details already collected. It does not replace your team for complaints, advice or anything that needs judgement.
+
+### Is there a free AI chatbot for a small business website?
+
+Some chatbot tools have a free plan. Before you rely on one, check the limits: how many conversations it allows, whether it can answer from your own content, whether it shows the tool's branding on your site, and what happens to your visitors' data.
 
 ## See a small business chatbot in action
 

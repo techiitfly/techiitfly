@@ -1,9 +1,9 @@
 ---
 title: "25 Questions to Test an AI Chatbot Before Buying"
-metaTitle: "25 Questions to Test an AI Chatbot Before You Buy (Checklist)"
-description: "Test a website AI chatbot before buying: 25 practical questions covering prices, missing information, multilingual answers, privacy and human handoff."
+metaTitle: "How to Test an AI Chatbot: 25 Questions Before You Buy"
+description: "How to test a website AI chatbot before buying: 25 practical questions covering prices, missing information, multilingual answers, privacy and human handoff."
 date: "2026-12-05"
-updated: "2026-12-08"
+updated: "2026-12-15"
 slug: "questions-to-test-ai-chatbot-before-buying"
 category: "AI & Chatbots"
 author: "Aditya Chavhan"
@@ -13,6 +13,13 @@ coverAlt: "Sample business information beside a website chatbot evaluation demon
 video: "/blog/ai-chatbot-evaluation-demo.mp4"
 videoPoster: "/blog/ai-chatbot-evaluation-poster.jpg"
 videoDuration: "PT1M2S"
+faqs:
+  - q: "What is chatbot testing?"
+    a: "Chatbot testing means asking a chatbot a planned set of questions and comparing each answer with the answer you expected, before real customers use it. It covers correct answers, missing information, privacy and handoff to a person."
+  - q: "How do you test an AI chatbot?"
+    a: "Write an answer sheet from your own business information, ask questions the chatbot should answer and questions it should not, repeat key questions in a fresh chat and in other words, and record pass or fail for each."
+  - q: "How do you test a RAG chatbot?"
+    a: "A RAG chatbot answers from documents you give it, so test against those documents. Ask for facts that are in the source, facts you left out on purpose and facts that changed recently, and check that each answer matches the source."
 ---
 
 A chatbot that sounds convincing is not necessarily ready to answer your customers. Before buying, test it against your own information: prices, policies, services and contact details. Then ask questions whose answers you deliberately left out.
@@ -22,6 +29,16 @@ This checklist gives business owners 25 questions to use during a supplier demo 
 ## Watch the evaluation demonstration
 
 The recorded demo above uses a fictional dental business to illustrate source matching, missing information, multilingual responses and a contact conversation. Waiting periods have been shortened for readability. It is not a response-speed benchmark, a customer testimonial or a comprehensive evaluation result.
+
+## How to test a chatbot in five steps
+
+1. **Write an answer sheet.** List the facts the chatbot should know and the answer you expect for each question.
+2. **Ask what it should know.** Prices, opening hours, services and policies from your own information.
+3. **Ask what it should not know.** Leave some facts out on purpose and see whether it admits the gap or guesses.
+4. **Ask again in other words.** Repeat key questions in a fresh chat, with different wording, and in another language if you need one.
+5. **Record pass or fail.** Note the question, the expected answer, the actual answer and the source it used.
+
+The 25 questions below follow these steps.
 
 ## Prepare an answer sheet first
 
@@ -94,6 +111,20 @@ Use fictional details for testing. If lead capture is part of the offer, verify 
 Mark each answer as **correct**, **appropriate limitation**, **incorrect**, or **requires review**. Keep factual answering and appropriate refusal separate: declining every question is not a useful support system.
 
 Prioritise mistakes involving prices, availability, private information and claimed actions. Fix the source or behaviour and rerun the relevant questions before release. A small successful demo does not establish production-wide accuracy; monitor real usage and maintain a human contact route.
+
+## Common questions about chatbot testing
+
+### What is chatbot testing?
+
+Chatbot testing means asking a chatbot a planned set of questions and comparing each answer with the answer you expected, before real customers use it. It covers correct answers, missing information, privacy and handoff to a person.
+
+### How do you evaluate a chatbot before buying?
+
+Use your own information, not the supplier's demo script. Write the expected answers first, ask the 25 questions on this page, and mark each answer as correct, an appropriate limitation, incorrect or needing review. Mistakes about prices, availability and private information matter most.
+
+### How do you test a RAG chatbot?
+
+A RAG chatbot answers from documents you give it, so test against those documents. Ask for facts that are in the source, facts you left out on purpose and facts that changed recently, and check that each answer matches the source. Our comparison of [ChatGPT, Custom GPTs and website RAG chatbots](/blog/chatgpt-for-customer-service-vs-rag-chatbot) explains what RAG means.
 
 ## What to ask a supplier before agreeing a pilot
 

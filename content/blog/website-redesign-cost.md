@@ -1,9 +1,9 @@
 ---
 title: "Website Redesign Cost in 2026: What a Small Business Should Budget"
-metaTitle: "Website Redesign Cost in 2026: Small Business Guide"
+metaTitle: "Website Redesign Cost in 2026: Breakdown for Small Business"
 description: "What a website redesign costs a small business in 2026: what drives the price, what you can reuse to pay less, costs people forget and packages from $499."
 date: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "website-redesign-cost"
 category: "Website Guides"
@@ -20,6 +20,12 @@ faqs:
     a: "It can if page addresses change and the old ones are not redirected. Before launch, list every page on the old site and make sure each one either keeps its address or redirects to the matching new page. Ask your developer to confirm this is included in the quote."
   - q: "How can I estimate my redesign cost before a call?"
     a: "Use our free website cost calculator and choose 'Redesign or rebuild'. Pick the number of pages and the features you need and it shows an estimate in about a minute, with no email required."
+  - q: "What is the average cost of a website redesign?"
+    a: "There is no single reliable average, because a refresh, a redesign and a rebuild are different jobs. Published prices are a better guide: our redesign packages start from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages and from $1,999 for a store, bookings or payments."
+  - q: "How long does a website redesign take?"
+    a: "It depends on the size of the site and how quickly content and feedback arrive. Our timelines are 7 days for a Starter site within the agreed scope, an estimated 7 to 10 days for Business and an estimated 14 to 21 days for Premium."
+  - q: "Does a WordPress, Wix or Shopify redesign cost less?"
+    a: "The platform matters less than the job. A new look inside the same platform is usually a refresh or a redesign. Moving to a different platform is a rebuild, because the pages and the code are made again."
 ---
 
 "How much will it cost to redo our website?" is one of the first questions a business owner asks when the old site starts to feel dated. The honest answer is that a redesign costs about the same as a new website of the same size, and that you can lower the bill by reusing what you already have.
@@ -71,6 +77,21 @@ Add-ons that often apply to a redesign:
 - Content writing: $20 per standard page, $49 for a home or landing page
 - Basic logo: $79
 
+## Website redesign cost breakdown: a worked example
+
+Here is how the numbers add up for a common case: an 8-page service business site that looks dated. The owner keeps the domain, the logo and most of the text, and wants new wording for the home page and two service pages.
+
+| Line | Price |
+|---|---|
+| Starter redesign: up to 5 pages, template-based design | From $499 |
+| 3 extra pages at $49 each | $147 |
+| New text for the home page | $49 |
+| New text for 2 standard pages at $20 each | $40 |
+| Text and photos reused on the other 5 pages | $0 |
+| **One-time total** | **From $735** |
+
+The same site with a custom design and an admin panel would use the Business package instead: from $999 for up to 10 pages, so there is no extra-page charge, plus the same $89 of content writing. This is an example built from our published prices, not a quote. Your own price is fixed in writing after a free call.
+
 ## What you can reuse to pay less
 
 A redesign does not have to start from zero. Before you ask for quotes, check what you can keep:
@@ -107,6 +128,20 @@ For a first number before you speak to anyone, use our free [website cost calcul
 ## When a redesign is not worth the money
 
 A redesign will not fix every problem. If your site already works well on phones and is easy to edit, and the only issue is old text or photos, a refresh is enough. If the site gets very few visitors, the first job is to bring people to it; a new design alone does not do that. A good developer will tell you this before they send a quote.
+
+## Common questions about website redesign cost
+
+### What is the average cost of a website redesign?
+
+There is no single reliable average, because a refresh, a redesign and a rebuild are three different jobs and quotes rarely cover the same scope. Published prices are a better guide than an average. Ours start from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages and from $1,999 for a store, bookings or payments.
+
+### How long does a website redesign take?
+
+It depends on the size of the site and on how quickly text, photos and feedback arrive. Our timelines are 7 days for a Starter site within the agreed scope, an estimated 7 to 10 days for Business and an estimated 14 to 21 days for Premium. Missing logins for the domain or the old hosting delay the launch, so find them early.
+
+### Does a WordPress, Wix or Shopify redesign cost less?
+
+The platform matters less than the job. A new look inside the same platform is usually a refresh or a redesign. Moving to a different platform is a rebuild, because the pages and the code are made again and the content has to be moved across. Ask each developer which of the two their quote covers.
 
 ## Want a fixed price for your redesign?
 
