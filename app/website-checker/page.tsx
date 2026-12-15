@@ -13,13 +13,15 @@ const path = "/website-checker";
 const title = "Free Website Checker for Small Businesses";
 const description =
   "Free website checker for small businesses. Enter your address to see if your site opens, uses https, fits phones and gives visitors a way to contact you.";
+// Shown as the headline of the link card on LinkedIn, WhatsApp and other apps.
+const shareTitle = "Is your website losing customers? Free 20-second check";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | TechIITFly` },
   description,
   alternates: { canonical: path },
-  openGraph: buildOpenGraph({ title: `${title} | TechIITFly`, description, path, image: "/og/pricing.png", alt: title }),
-  twitter: buildTwitter({ title: `${title} | TechIITFly`, description, image: "/og/pricing.png" }),
+  openGraph: buildOpenGraph({ title: shareTitle, description, path, image: "/og/website-checker.png", alt: title }),
+  twitter: buildTwitter({ title: shareTitle, description, image: "/og/website-checker.png" }),
 };
 
 const checks = [
