@@ -3,7 +3,7 @@ title: "AI Chatbot for Dental Practices: What It Can Answer and What It Should N
 metaTitle: "AI Chatbot for Dental Practices: What to Answer & Avoid"
 description: "How a website chatbot helps a dental practice answer hours, fees, insurance and booking questions day and night, and which questions must go to your team."
 date: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "ai-chatbot-for-dental-practice"
 category: "AI & Chatbots"
@@ -28,7 +28,7 @@ The second kind takes up much of the front desk's day, and many of those questio
 
 ## The short version
 
-A good dental practice chatbot answers the routine questions your front desk already answers every day, using only the information you approve. It never gives clinical advice. For pain, symptoms or anything urgent, it gives your phone number and your emergency instructions straight away.
+A good dental practice chatbot, which some people call a dental clinic chatbot or a dentist chatbot, answers the routine questions your front desk already answers every day, using only the information you approve. It never gives clinical advice. For pain, symptoms or anything urgent, it gives your phone number and your emergency instructions straight away.
 
 ## What patients ask before they book
 

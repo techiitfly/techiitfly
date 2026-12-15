@@ -1,14 +1,19 @@
 ---
 title: "How to Add an AI Chatbot to Your Business Website: A Practical Plan"
-metaTitle: "How to Add an AI Chatbot to a Business Website"
+metaTitle: "How to Add an AI Chatbot to Your Website: WordPress, Wix & More"
 description: "A practical guide to adding an AI chatbot to your business website: pick a use case, prepare trusted content, scope integrations, plan human handoff and test."
 date: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "add-ai-chatbot-to-business-website"
 category: "AI & Chatbots"
 author: "Aditya Chavhan"
 authorRole: "Co-founder, TechIITFly"
+faqs:
+  - q: "How do I add an AI chatbot to a WordPress, Wix, Squarespace or Shopify website?"
+    a: "Most chatbots install the same way: the provider gives you a short piece of code and you paste it into the site once. On WordPress that is usually a header and footer code plugin or the provider's plugin, on Wix the custom code settings, on Squarespace code injection and on Shopify the theme editor or the provider's app. Some platforms only allow custom code on paid plans."
+  - q: "Can I add a chatbot to my website for free, with no coding?"
+    a: "Often, yes. Many hosted chatbot tools have a free plan or a trial, and installing one is usually copy and paste. Check the limits first: the number of conversations, whether the provider's branding stays on the widget, and whether it can answer from your own content."
 ---
 
 Adding an AI chatbot to a business website is not just a matter of placing a chat bubble on every page. Before choosing a tool or commissioning a custom build, decide what the assistant should help with, which business information it may use, and what it should do when the answer is missing.
@@ -91,6 +96,24 @@ Our [25-question chatbot evaluation checklist](/blog/questions-to-test-ai-chatbo
 Place the chatbot where it can help with the selected task, such as a support or product page. Check that it works on phones, can be opened and used with a keyboard, does not cover important controls, and does not slow down key pages. Make it clear that the visitor is interacting with an automated assistant and provide a visible way to reach your team.
 
 Before launch, review privacy notices, retention, access controls and vendor terms for the data involved. Do not test with real customer records unless the project has approved handling, access and retention rules. Use public or anonymised examples for early evaluation.
+
+### How to add an AI chatbot to a WordPress, Wix, Squarespace or Shopify website
+
+Most website chatbots are installed the same way: the provider gives you a short piece of code, and you paste it into your site once so that it loads on every page. Where you paste it depends on the platform:
+
+| Platform | Where the chatbot code usually goes |
+|---|---|
+| WordPress | A header and footer code plugin, your theme settings, or the provider's own plugin if it has one |
+| Wix | The custom code area in the site settings |
+| Squarespace | The code injection settings |
+| Shopify | The theme editor, or the provider's app from the app store |
+| Custom-built site | Your developer adds the line to the page template |
+
+Some platforms only allow custom code on paid plans, so check your plan first. After adding the code, open the site on a phone, ask three real customer questions and make sure the chat button does not cover your menu or your booking button.
+
+### Can I add a chatbot to my website for free, with no coding?
+
+Often, yes. Many hosted chatbot tools have a free plan or a trial, and installing one is usually copy and paste, not coding. A free plan is a good way to learn what visitors ask. Check its limits before you rely on it: the number of conversations, whether the provider's branding stays on the widget, and whether it can answer from your own content or only from a fixed script.
 
 ## 7. Launch as a limited pilot and review it
 

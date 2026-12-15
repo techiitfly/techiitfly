@@ -614,6 +614,14 @@ export const PRICING_FAQS: PricingFaq[] = [
     q: "Do you offer support after launch?",
     a: "Starter includes 7 days free support, Business includes 30 days, and Premium includes 90 days. After that, you can continue with our monthly maintenance plan ($49/month).",
   },
+  {
+    q: "How much should I expect to pay for a small business website?",
+    a: "With us, from $499 for a Starter website of up to 5 pages, from $999 for a Business website of up to 10 pages with a custom design and an admin panel, and from $1,999 for a Premium website with a store, bookings or payments. You get a fixed written quote after a free call, before any work starts.",
+  },
+  {
+    q: "Is there a price list for your website design packages?",
+    a: "Yes. Each package shows its price, page limit, delivery time and what is included, and optional add-ons have their own listed prices on the pricing page. Prices are in US dollars.",
+  },
 ];
 
 // ─── JSON-LD Offer Generator ──────────────────────────────────────────────────

@@ -3,7 +3,7 @@ title: "ChatGPT for Customer Service: Custom GPT vs RAG (Day 6)"
 metaTitle: "ChatGPT for Customer Service: Custom GPT vs RAG Chatbot"
 description: "Raw ChatGPT and OpenAI Custom GPTs can't run reliable customer support on your website. See how a website-trained RAG chatbot fixes accuracy."
 date: "2026-12-04"
-updated: "2026-12-04"
+updated: "2026-12-15"
 displayUpdated: "December 2026"
 slug: "chatgpt-for-customer-service-vs-rag-chatbot"
 category: "AI & Chatbots"
@@ -22,6 +22,8 @@ faqs:
     a: "No. Re-crawling an updated web page or syncing an edited spreadsheet updates what the chatbot reads on the very next customer question—with zero model retraining."
   - q: "When should a team use ChatGPT instead of a website AI chatbot?"
     a: "ChatGPT works well behind the scenes for internal employee tasks like summarizing support threads, brainstorming campaigns, or drafting manual replies. A dedicated RAG chatbot works in front of customers directly on your website 24/7."
+  - q: "What does RAG chatbot mean?"
+    a: "RAG stands for retrieval-augmented generation. A RAG chatbot first retrieves the relevant passages from your own approved content, then asks the AI model to write an answer using only those passages. The model supplies the language and your content supplies the facts."
 ---
 
 Open ChatGPT right now and ask it what your store's return window is, what your clinic charges for a first consultation, or what time you close on Fridays.
@@ -57,6 +59,10 @@ Many non-technical teams assume a "Custom GPT" and a "RAG chatbot" are interchan
 | **Missing Data & Human Handoff** | May invent generic answers | No native domain checkout/widget handoff | Banned placeholders + direct team contact escalation |
 | **Live Stock, Slots & Bookings** | None | Limited to predefined GPT Actions | Can pair with [zero-copy live SQL/DB queries](/blog/connect-ai-chatbot-to-live-database) |
 | **Access Control & Pricing Scaling** | Per-user subscription | Per-seat / ChatGPT account required | Token-efficient API (BYOK) + domain allowlists + rate limits |
+
+## What does RAG chatbot mean?
+
+RAG stands for retrieval-augmented generation. A RAG chatbot first retrieves the relevant passages from your own approved content, such as your website pages, documents or price list, and then asks the AI model to write an answer using only those passages. The model supplies the language; your content supplies the facts. That is why a RAG chatbot can quote today's price or policy without being retrained, and why it can say it does not know when nothing relevant is found.
 
 ## How a website-trained RAG chatbot answers without guessing
 
