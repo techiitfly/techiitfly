@@ -47,6 +47,7 @@ export const metadata: Metadata = {
 
 const FOUNDER_PHOTOS: Record<string, string> = {
   "Yashpal Baldaniya": "/images/founders/yashpal-baldaniya.webp",
+  "Rahul Singh Kotiyal": "/images/founders/rahul-singh-kotiyal.webp",
   "Aditya Chavhan": "/images/founders/aditya-chavhan.webp",
 };
 
@@ -183,6 +184,7 @@ export default function AboutPage() {
         "@id": "https://www.techiitfly.com/about#rahul-singh-kotiyal",
         name: "Rahul Singh Kotiyal",
         jobTitle: "Co-founder",
+        image: "https://www.techiitfly.com/images/founders/rahul-singh-kotiyal.webp",
         worksFor: {
           "@id": "https://www.techiitfly.com/#organization",
         },

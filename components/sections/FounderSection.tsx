@@ -7,6 +7,7 @@ import { trackEvent } from "@/lib/tracking";
 
 const FOUNDER_PHOTOS: Record<string, string> = {
   "Yashpal Baldaniya": "/images/founders/yashpal-baldaniya.webp",
+  "Rahul Singh Kotiyal": "/images/founders/rahul-singh-kotiyal.webp",
   "Aditya Chavhan": "/images/founders/aditya-chavhan.webp",
 };
 
