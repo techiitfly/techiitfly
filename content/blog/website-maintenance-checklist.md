@@ -92,7 +92,7 @@ Website maintenance at TechIITFly starts at $49 per month, which is $588 over a 
 
 Every website we build also includes free support after launch: 7 days for Starter, 30 days for Business and 90 days for Premium. After that, you can continue with the monthly plan or manage the site yourself.
 
-See the full details on our [website maintenance services](/website-maintenance-services) page.
+See the full details on our [website maintenance services](/website-maintenance-services) page, or read our breakdown of [website maintenance cost per month and per year](/blog/website-maintenance-cost).
 
 ## Frequently asked questions
 

@@ -104,7 +104,7 @@ A website is not finished when it launches. Budget for:
 - **Business email:** $25 per mailbox per year.
 - **Maintenance:** $49 per month for updates, backups and security checks.
 
-Some businesses handle maintenance themselves. Our [website maintenance checklist](/blog/website-maintenance-checklist) shows what needs doing either way, and our [website maintenance services](/website-maintenance-services) page explains what a plan covers.
+Some businesses handle maintenance themselves. Our [website maintenance checklist](/blog/website-maintenance-checklist) shows what needs doing either way, and our [website maintenance services](/website-maintenance-services) page explains what a plan covers. For the yearly numbers in one place, see [website maintenance cost in 2027](/blog/website-maintenance-cost).
 
 ## Small business website cost per month
 

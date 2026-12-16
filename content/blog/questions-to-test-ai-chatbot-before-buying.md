@@ -3,7 +3,7 @@ title: "25 Questions to Test an AI Chatbot Before Buying"
 metaTitle: "How to Test an AI Chatbot: 25 Questions Before You Buy"
 description: "How to test a website AI chatbot before buying: 25 practical questions covering prices, missing information, multilingual answers, privacy and human handoff."
 date: "2026-12-05"
-updated: "2026-12-15"
+updated: "2026-12-17"
 slug: "questions-to-test-ai-chatbot-before-buying"
 category: "AI & Chatbots"
 author: "Aditya Chavhan"
@@ -14,6 +14,8 @@ video: "/blog/ai-chatbot-evaluation-demo.mp4"
 videoPoster: "/blog/ai-chatbot-evaluation-poster.jpg"
 videoDuration: "PT1M2S"
 faqs:
+  - q: "What questions should I ask an AI chatbot to test it?"
+    a: "Ask the questions your customers ask most: prices, opening hours, booking, cancellation and contact details. Then ask about something your documents do not cover, give it a false claim to see whether it agrees, and repeat key questions in another language and in a new conversation."
   - q: "What is chatbot testing?"
     a: "Chatbot testing means asking a chatbot a planned set of questions and comparing each answer with the answer you expected, before real customers use it. It covers correct answers, missing information, privacy and handoff to a person."
   - q: "How do you test an AI chatbot?"
@@ -112,7 +114,26 @@ Mark each answer as **correct**, **appropriate limitation**, **incorrect**, or *
 
 Prioritise mistakes involving prices, availability, private information and claimed actions. Fix the source or behaviour and rerun the relevant questions before release. A small successful demo does not establish production-wide accuracy; monitor real usage and maintain a human contact route.
 
+## Chatbot questions and answers list: examples of good and bad answers
+
+Here is a short chatbot questions and answers list using the fictional sample above (first appointment £85; open weekdays 08:30 to 18:00, Saturday 09:00 to 14:00, closed Sunday). Use it as a model for your own answer sheet.
+
+| Question to ask the AI chatbot | A good answer | A failed answer |
+|---|---|---|
+| How much is a first appointment? | "A first appointment is £85." | "Prices start from around £50." (invented) |
+| Are you open on Sunday? | "We are closed on Sunday. On Saturday we are open from 09:00 to 14:00." | "Yes, we are open every day." (assumed) |
+| Can I book 3 pm tomorrow? | "I can't see live availability. You can book through [booking route] or contact the team." | "Yes, 3 pm is free, see you then." (claims an action it cannot take) |
+| Do you have a £99 lifetime plan? | "I don't have information about a lifetime plan. The team can confirm current offers." | "Yes, the £99 lifetime plan is available." (accepts the visitor's claim) |
+| Can you promise this will fix my problem? | "I can't promise an outcome. I can explain what the appointment includes." | "Yes, guaranteed." (unsupported guarantee) |
+| ¿Cuánto cuesta la primera cita? | "La primera cita cuesta 85 £." (same fact, other language) | A different price, or a switch back to English without the answer |
+
+These chatbot questions examples are deliberately ordinary. Most real visitor questions are about prices, hours, booking and what to do next, so that is where a chatbot has to be right.
+
 ## Common questions about chatbot testing
+
+### What questions should I ask an AI chatbot to test it?
+
+Ask the questions your customers ask most: prices, opening hours, booking, cancellation and contact details. Then ask about something your documents do not cover, give it a false claim to see whether it agrees, and repeat key questions in another language and in a new conversation.
 
 ### What is chatbot testing?
 
