@@ -160,3 +160,5 @@ Send us your website address and tell us what you want to change. We will tell y
 [Button: Get a redesign quote]
 
 Related: [Website cost calculator](/website-cost-calculator) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Small business website cost in 2027](/blog/small-business-website-cost) · [Custom website development](/website-development)
+
+Planning the timing of a rebuild? See [how long it takes to build a website](/blog/how-long-does-it-take-to-build-a-website).
