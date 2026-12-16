@@ -3,7 +3,7 @@ title: "Website Redesign Cost in 2027: What a Small Business Should Budget"
 metaTitle: "Website Redesign Cost in 2027: Breakdown for Small Business"
 description: "What a website redesign costs a small business in 2027: what drives the price, what you can reuse to pay less, costs people forget and packages from $499."
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2026-12-16"
 displayUpdated: "December 2026"
 slug: "website-redesign-cost"
 category: "Website Guides"
@@ -24,6 +24,8 @@ faqs:
     a: "There is no single reliable average, because a refresh, a redesign and a rebuild are different jobs. Published prices are a better guide: our redesign packages start from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages and from $1,999 for a store, bookings or payments."
   - q: "How long does a website redesign take?"
     a: "It depends on the size of the site and how quickly content and feedback arrive. Our timelines are 7 days for a Starter site within the agreed scope, an estimated 7 to 10 days for Business and an estimated 14 to 21 days for Premium."
+  - q: "How much should a website redesign cost?"
+    a: "It should match the size of the job. For a small business, a fair redesign price covers the pages you need, the design, the features, moving your content and redirects from old page addresses. Our redesigns start from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages and from $1,999 for a store, bookings or payments. Compare quotes by what they include, not only by the total."
   - q: "Does a WordPress, Wix or Shopify redesign cost less?"
     a: "The platform matters less than the job. A new look inside the same platform is usually a refresh or a redesign. Moving to a different platform is a rebuild, because the pages and the code are made again."
 ---
@@ -92,6 +94,20 @@ Here is how the numbers add up for a common case: an 8-page service business sit
 
 The same site with a custom design and an admin panel would use the Business package instead: from $999 for up to 10 pages, so there is no extra-page charge, plus the same $89 of content writing. This is an example built from our published prices, not a quote. Your own price is fixed in writing after a free call.
 
+## Website redesign cost by platform: WordPress, Wix and Shopify
+
+People often search for the cost of a WordPress, Wix or Shopify redesign as if the platform set the price. It mostly does not. What sets the price is whether you are keeping the platform or leaving it.
+
+- **Same platform, new look.** A WordPress site with a new theme, or a Wix site with a new layout, is a redesign. The content stays where it is, so there is less to move.
+- **New platform.** Moving from Wix to WordPress, or from a builder to custom code, is a rebuild. Every page, image and product is moved across, and old page addresses need redirects.
+- **Shopify and other stores.** A store redesign costs more than a brochure site of the same size, because product pages, the cart and payments must be checked again. At TechIITFly that is the Premium package, from $1,999.
+
+If you are unsure which platform to choose for the new site, our comparison of [Next.js vs WordPress for a small business website](/blog/nextjs-vs-wordpress-small-business-website) explains the trade-offs.
+
+## Small business and nonprofit website redesign cost
+
+A small business or a nonprofit site is priced the same way as any other: by the pages and the features it needs. A 5-page site for a charity, a club or a local business fits our Starter package, from $499. What usually changes the price for a nonprofit is the donation set-up. A donate button that links to your existing donation platform is a simple link. Taking donations or payments on the site itself is a payments feature, which moves the project to Premium, from $1,999. The fixed written quote after a free call confirms which one applies.
+
 ## What you can reuse to pay less
 
 A redesign does not have to start from zero. Before you ask for quotes, check what you can keep:
@@ -148,6 +164,10 @@ There is no single reliable average, because a refresh, a redesign and a rebuild
 ### How long does a website redesign take?
 
 It depends on the size of the site and on how quickly text, photos and feedback arrive. Our timelines are 7 days for a Starter site within the agreed scope, an estimated 7 to 10 days for Business and an estimated 14 to 21 days for Premium. Missing logins for the domain or the old hosting delay the launch, so find them early.
+
+### How much should a website redesign cost?
+
+It should match the size of the job. A fair price covers the pages you need, the design, the features, moving your content and redirects from old page addresses. Our redesigns start from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages and from $1,999 for a store, bookings or payments. Compare quotes by what they include, not only by the total.
 
 ### Does a WordPress, Wix or Shopify redesign cost less?
 

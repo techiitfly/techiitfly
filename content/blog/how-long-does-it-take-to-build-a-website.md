@@ -85,7 +85,7 @@ Every project gets a fixed written quote after a free call. See the [packages an
 5. Have your domain login ready.
 6. Test on your own phone before launch.
 
-If you already have a site and are wondering whether to rebuild it, read the [signs your small business website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign). To see where your current site stands first, run it through our free [website checker](/website-checker).
+If you already have a site and are wondering whether to rebuild it, read the [signs your small business website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) and our guide to [website redesign cost](/blog/website-redesign-cost). To see where your current site stands first, run it through our free [website checker](/website-checker).
 
 ## Is a faster website always better?
 

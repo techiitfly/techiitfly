@@ -44,7 +44,7 @@ const faqs = [
     a: "Yes. It is free to use, with no sign-up and no email address needed. The estimate updates on the page as you change the options.",
   },
   {
-    q: "How much does a small business website cost?",
+    q: "How much does a small business website cost in 2027?",
     a: `With our fixed packages, a Starter website of up to 5 pages costs from ${starter.price}, a Business website with custom design and an admin panel from ${business.price}, and a Premium website with an online store, payments or bookings from ${premium.price}. Extras such as content writing, a logo, hosting and email are added separately.`,
   },
   {
@@ -64,7 +64,7 @@ const faqs = [
     a: `A redesign or rebuild is priced like a new build, because the pages, design and code are made again. A small redesign of up to 5 pages starts from ${starter.price}, and a larger custom redesign from ${business.price}. If we can reuse your existing text and photos, you can skip the content writing extras in the calculator.`,
   },
   {
-    q: "Does the estimate cover web design only, or development too?",
+    q: "Is it a web design calculator or a web development cost calculator?",
     a: "Both. Our packages include the design and the development, so the estimate is for a finished website that is live, not for design files alone.",
   },
   {
@@ -92,7 +92,7 @@ export default function WebsiteCostCalculatorPage() {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: "Website Cost Calculator",
-    alternateName: ["Website price calculator", "Web design cost calculator", "Website cost estimator"],
+    alternateName: ["Website price calculator", "Web design cost calculator", "Website design cost calculator", "Website cost estimator", "Web development cost calculator"],
     url: `${SITE.siteUrl}${path}`,
     applicationCategory: "BusinessApplication",
     operatingSystem: "Any",
@@ -133,7 +133,7 @@ export default function WebsiteCostCalculatorPage() {
         <p className="section-label" style={{ marginTop: "28px" }}>FREE TOOL · PRICES IN USD</p>
         <h1 style={{ fontSize: "clamp(2.4rem, 6vw, 4rem)", lineHeight: 1.15 }}>Website cost calculator</h1>
         <p style={{ fontSize: "1.15rem", color: "var(--muted)", maxWidth: "760px" }}>
-          Pick how many pages you need, the design and features, and any extras. You will see an instant estimate based on our real, fixed prices, not a vague range. It works as a web design cost calculator for a new site and as a price estimator for a redesign or rebuild. Free, with no sign-up. Updated {pageDate.display}.
+          Pick how many pages you need, the design and features, and any extras. You will see an instant estimate based on our real, fixed prices, not a vague range. It works as a website design cost calculator for a new site, as a web development cost calculator for features such as a store or bookings, and as a price estimator for a redesign or rebuild. Free, with no sign-up. Updated {pageDate.display}.
         </p>
 
         <Calculator />
@@ -174,7 +174,7 @@ export default function WebsiteCostCalculatorPage() {
           </section>
 
           <section style={{ marginTop: "48px" }}>
-            <h2>How the estimate is calculated</h2>
+            <h2>Web design price list: how the estimate is calculated</h2>
             <ul>
               <li><strong>Starter, from {starter.price}:</strong> up to 5 pages, template-based design. {starter.timeline} (7-day guarantee within the agreed scope).</li>
               <li><strong>Business, from {business.price}:</strong> up to 10 pages, custom design and an admin panel. {business.timeline} (estimate).</li>
@@ -197,6 +197,11 @@ export default function WebsiteCostCalculatorPage() {
               <li><strong>Online store:</strong> products, cart and payments fit Premium, from {premium.price}. See <Link href="/websites-for-ecommerce">ecommerce websites</Link>.</li>
               <li><strong>Restaurant or café:</strong> a menu, opening hours, location and an enquiry or table request form usually fit Starter, from {starter.price}. Online ordering with payments fits Premium, from {premium.price}.</li>
             </ul>
+          </section>
+
+          <section style={{ marginTop: "48px" }}>
+            <h2>Website design cost in the US, UK and Europe</h2>
+            <p>The calculator shows prices in US dollars, and the packages are the same wherever your business is: Starter from {starter.price}, Business from {business.price} and Premium from {premium.price}. We are a remote studio and work with small businesses in the US, UK, Europe and India, so the free call, the written quote and the project all happen online. If you are comparing quotes from several countries, compare what each one includes, not only the total: the number of pages, the design, the features, content writing, hosting and who owns the site after launch.</p>
           </section>
 
           <section style={{ marginTop: "48px" }}>
