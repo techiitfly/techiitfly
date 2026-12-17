@@ -27,6 +27,7 @@ export default function Checker() {
   const [progress, setProgress] = useState(0);
   const [seconds, setSeconds] = useState(0);
   const started = useRef(0);
+  const sharedRun = useRef(false);
 
   // Button fills while the check runs: fast at first, then slower, never "done" until the answer arrives.
   useEffect(() => {
@@ -41,8 +42,23 @@ export default function Checker() {
     return () => window.clearInterval(id);
   }, [busy]);
 
+  // A shared link like /website-checker?url=example.com fills the box and runs the check once.
+  useEffect(() => {
+    const shared = new URLSearchParams(window.location.search).get("url")?.trim();
+    if (sharedRun.current) return;
+    sharedRun.current = true;
+    if (!shared || shared.length > 200 || !/^(https?:\/\/)?[a-z0-9.-]+\.[a-z]{2,}(\/\S*)?$/i.test(shared)) return;
+    setUrl(shared);
+    void check(shared);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   async function run(e: React.FormEvent) {
     e.preventDefault();
+    await check(url);
+  }
+
+  async function check(target: string) {
     if (busy) return;
     setBusy(true);
     setError("");
@@ -51,7 +67,7 @@ export default function Checker() {
       const res = await fetch("/api/website-check", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ url }),
+        body: JSON.stringify({ url: target }),
       });
       const data = await res.json();
       if (!res.ok) setError(data.error || "Something went wrong. Please try again.");
