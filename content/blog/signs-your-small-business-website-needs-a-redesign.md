@@ -51,7 +51,7 @@ If changing an opening time or adding a photo means waiting for a developer, or 
 Every page should make it easy to act: call, book, request a quote or send a message. If the contact form is hidden at the bottom of one page, or there is no button above the fold, you are losing enquiries.
 
 ### 7. It does not show up in Google for what you sell
-If people cannot find you when they search for your service and your area, look at the basics: page titles, one page per service, clear headings and a sitemap. Older sites often miss these.
+If people cannot find you when they search for your service and your area, look at the basics: page titles, one page per service, clear headings and a sitemap. Older sites often miss these. If your site does not appear at all, even when you search for your business name, read [why a website does not show on Google](/blog/why-is-my-website-not-showing-on-google) first.
 
 ### 8. It looks dated next to similar businesses
 Visitors compare. If your site looks older and harder to use than the other businesses they find, they may assume your service is out of date too, even when it is not.

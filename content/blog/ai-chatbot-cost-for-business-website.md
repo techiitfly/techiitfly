@@ -69,7 +69,7 @@ Each connection adds design, security review and testing work. Common integratio
 - a product catalogue or stock system
 - an order or customer database
 
-Read-only access is simpler and safer than letting a chatbot change records. If you need live data, read how we approach [connecting an AI chatbot to a live database](/blog/connect-ai-chatbot-to-live-database).
+Read-only access is simpler and safer than letting a chatbot change records. If you need live data, read how we approach [connecting an AI chatbot to a live database](/blog/connect-ai-chatbot-to-live-database). Running an online store? Our [ecommerce chatbot guide](/blog/ai-chatbot-for-ecommerce-website) covers product, shipping, returns and order-status questions.
 
 ## 4. Languages
 
@@ -94,7 +94,7 @@ Most AI models are billed by **tokens**, roughly pieces of words read and writte
 - how long the answers are
 - how much source text the chatbot reads for each answer
 
-If tokens are new to you, read [what an AI model is and how tokens work](/blog/what-is-an-ai-model-tokens-explained). Ask any provider how usage is measured, who pays the model bill and whether you can set a monthly limit.
+If tokens are new to you, read [what an AI model is and how tokens work](/blog/what-is-an-ai-model-tokens-explained), or start one step earlier with [how AI chatbots actually work](/blog/ai-chatbot-day-1-how-chatbots-work). Ask any provider how usage is measured, who pays the model bill and whether you can set a monthly limit.
 
 ## 7. Hosting, maintenance and ownership
 

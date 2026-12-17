@@ -109,4 +109,4 @@ Once your website is clear, a chatbot can answer parents' repeated questions at 
 
 Related: [Websites for coaching classes and tutors](/websites-for-coaching-classes) · [Small business website cost in 2027](/blog/small-business-website-cost) · [Questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) · [Pricing](/pricing)
 
-Working in fitness rather than education? Our [gym website checklist](/blog/gym-website-checklist) covers the same ground for gyms and studios.
+Working in fitness rather than education? Our [gym website checklist](/blog/gym-website-checklist) covers the same ground for gyms and studios. Teaching yoga, or running teacher trainings and retreats? See our [yoga school website checklist](/blog/yoga-school-website-checklist).

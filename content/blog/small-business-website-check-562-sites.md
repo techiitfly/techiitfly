@@ -111,6 +111,8 @@ Want the quick version first? Our free [website checker](/website-checker) runs 
 
 Our [website maintenance checklist](/blog/website-maintenance-checklist) has a fuller list you can run every month.
 
+Run a yoga or pilates studio, the largest group in this study? Our [yoga school website checklist](/blog/yoga-school-website-checklist) lists what the site itself should show, including dates and prices.
+
 ## How we did this, and the limits
 
 - **Source.** OpenStreetMap listings in seven regions of the US that carry a website link and one of these tags: yoga, pilates, dance, martial arts, music school, tutoring or language school. We removed listings marked as chains or brands, which left 562.
@@ -128,4 +130,4 @@ Send us your website address. We will tell you honestly what we see, and if your
 
 [Button: Ask for a free website check]
 
-Related: [Website maintenance checklist](/blog/website-maintenance-checklist) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Website redesign cost in 2027](/blog/website-redesign-cost) · [Free website checker](/website-checker) · [Website cost calculator](/website-cost-calculator)
+Related: [Website maintenance checklist](/blog/website-maintenance-checklist) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Website redesign cost in 2027](/blog/website-redesign-cost) · [Free website checker](/website-checker) · [Website cost calculator](/website-cost-calculator) · [Why is my website not showing on Google?](/blog/why-is-my-website-not-showing-on-google)

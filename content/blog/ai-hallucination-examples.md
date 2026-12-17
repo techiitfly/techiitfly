@@ -38,7 +38,7 @@ That's an AI hallucination. Not a crazy answer. A calm, helpful-sounding one tha
 
 ## Why do chatbots make things up?
 
-In [Day 2](/blog/what-is-an-ai-model-tokens-explained) I wrote that an AI model never read your website. It learned patterns from text, and it doesn't look anything up on its own. So when it's missing a fact, it doesn't stop and say "I don't know". It writes whatever sounds most likely next.
+In [Day 1](/blog/ai-chatbot-day-1-how-chatbots-work) I explained that a chatbot is autocomplete on a very large scale. In [Day 2](/blog/what-is-an-ai-model-tokens-explained) I wrote that an AI model never read your website. It learned patterns from text, and it doesn't look anything up on its own. So when it's missing a fact, it doesn't stop and say "I don't know". It writes whatever sounds most likely next.
 
 Most of the time that's fine. But "most likely" is not the same as "true". And it goes wrong exactly where it hurts a business: prices, dates, places, names.
 

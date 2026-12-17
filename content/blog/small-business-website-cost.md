@@ -198,6 +198,6 @@ An online store costs more than a brochure site because it needs product pages, 
 
 ## Get a fixed quote
 
-TechIITFly builds websites for small businesses in the US, UK, Europe and India, with fixed prices, a written scope and full ownership of the code after final payment. See our [packages and process](/website-development) or [contact us](/contact) for a quote. Based in India? Our [website cost in India](/website-cost-india) guide covers local pricing. Want visitors to get instant answers too? Read about adding an [AI chatbot to your business website](/ai-chatbot-development).
+TechIITFly builds websites for small businesses in the US, UK, Europe and India, with fixed prices, a written scope and full ownership of the code after final payment. See our [packages and process](/website-development) or [contact us](/contact) for a quote. Based in India? Our [website cost in India](/website-cost-india) guide covers local pricing, and dental clinics can see our [dental clinic website cost in Pune](/blog/dental-clinic-website-cost-pune) guide. Want visitors to get instant answers too? Read about adding an [AI chatbot to your business website](/ai-chatbot-development).
 
 Wondering how long the build will take? Read [how long it takes to build a website for a small business](/blog/how-long-does-it-take-to-build-a-website).

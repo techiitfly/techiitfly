@@ -104,4 +104,4 @@ Send us your website address and the five questions your front desk answers most
 
 [Button: Ask about a chatbot for your dental practice]
 
-Related: [AI chatbot for small business websites](/blog/ai-chatbot-for-small-business-website) · [Dental practice website design](/websites-for-dentists) · [Dental clinic website checklist](/blog/dental-clinic-website-checklist) · [AI chatbot guide](/ai-chatbot-guide)
+Related: [AI chatbot for small business websites](/blog/ai-chatbot-for-small-business-website) · [Dental practice website design](/websites-for-dentists) · [Dental clinic website checklist](/blog/dental-clinic-website-checklist) · [Dental clinic website cost in Pune](/blog/dental-clinic-website-cost-pune) · [AI chatbot guide](/ai-chatbot-guide)

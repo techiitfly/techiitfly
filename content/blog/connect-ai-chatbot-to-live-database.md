@@ -37,7 +37,7 @@ Yesterday on [Day 4](/blog/multilingual-ai-chatbot-without-translating), we show
 
 Today on **Day 5 of building our AI chatbot in public**, we solved the next wall every growing business hits once their bot goes live: **static pages go stale the moment prices, stock counts, appointment slots, or batch seats change.**
 
-If a customer asks your website bot, *"How many seats are left in next week's batch?"* or *"Which products under $50 are in stock right now?"*, a bot reading yesterday's crawl will guess or quote old numbers. To fix that cleanly, you need to **connect an AI chatbot (and voice assistant) directly to a live database without syncing or copying every row into a vector store.**
+If a customer asks your website bot, *"How many seats are left in next week's batch?"* or *"Which products under $50 are in stock right now?"*, a bot reading yesterday's crawl will guess or quote old numbers. To fix that cleanly, you need to **connect an AI chatbot (and voice assistant) directly to a live database without syncing or copying every row into a vector store.** For the other questions an online store's chatbot gets, such as shipping and returns, see our guide to an [AI chatbot for an ecommerce website](/blog/ai-chatbot-for-ecommerce-website).
 
 [Video: Watch our new 60-second demo live on techiitfly.com across 9 accents and languages (US, British, and Indian English, plus French, German, Hindi, Spanish, Italian, and Portuguese) — the exact widget interface that connects read-only to PostgreSQL, MySQL, SQL Server, and MongoDB.]
 

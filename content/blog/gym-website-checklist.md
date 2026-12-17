@@ -130,4 +130,4 @@ Tell us about your gym or studio and we will suggest the simplest site that does
 
 [Button: Ask about a gym website]
 
-Related: [Websites for gyms](/websites-for-gyms) · [Small business website cost in 2027](/blog/small-business-website-cost) · [Tutoring business website checklist](/blog/tutoring-business-website-checklist) · [Pricing](/pricing)
+Related: [Websites for gyms](/websites-for-gyms) · [Small business website cost in 2027](/blog/small-business-website-cost) · [Tutoring business website checklist](/blog/tutoring-business-website-checklist) · [Yoga school website checklist](/blog/yoga-school-website-checklist) · [Pricing](/pricing)

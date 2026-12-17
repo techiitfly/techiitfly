@@ -30,7 +30,7 @@ Open ChatGPT right now and ask it what your store's return window is, what your 
 
 If it doesn't decline outright, watch how confidently it invents a plausible-sounding "30-day return policy" that your business does not honor.
 
-Back on [Day 2](/blog/what-is-an-ai-model-tokens-explained), we broke down why base models rely on frozen training snapshots and have never read your latest site updates. Today on **Day 6 of building our AI chatbot in public**, we are tackling the next question almost every business owner asks before launching AI support: **can we use ChatGPT (or build an OpenAI Custom GPT) for customer service, or do we need a website-trained RAG chatbot?**
+Back on [Day 1](/blog/ai-chatbot-day-1-how-chatbots-work) we explained that a chatbot predicts the next words rather than looking facts up, and on [Day 2](/blog/what-is-an-ai-model-tokens-explained) we broke down why base models rely on frozen training snapshots and have never read your latest site updates. Today on **Day 6 of building our AI chatbot in public**, we are tackling the next question almost every business owner asks before launching AI support: **can we use ChatGPT (or build an OpenAI Custom GPT) for customer service, or do we need a website-trained RAG chatbot?**
 
 ## Can you use ChatGPT or a Custom GPT for customer service on your website?
 
