@@ -19,6 +19,12 @@ faqs:
     a: "No. A multilingual AI chatbot can read your content in one language, usually English, detect the language a visitor writes or speaks in, and reply in that language. Legal terms, privacy notices and country-specific tax or shipping rules should still be translated and reviewed by a person."
   - q: "What should I look for in a multilingual AI chatbot?"
     a: "Five things: it answers from your own approved content, it replies in the visitor's language without a language menu, it says when it does not know, it hands over to a person in the visitor's language, and a native speaker has tested it in each key language."
+  - q: "What is a multilingual AI chatbot?"
+    a: "A multilingual AI chatbot answers website visitors in their own language, by text or voice, without you building a separate site for each language. It detects the language the visitor uses, looks up the answer in your approved content and replies in that language."
+  - q: "How does a multilingual chatbot work?"
+    a: "Ours works in four steps. It rewrites the visitor's question into one clear English search, finds the matching page, PDF passage or Google Sheet row in your English content, writes the answer from that source, and replies in the visitor's language, including right-to-left scripts such as Arabic. Every visitor gets the same facts, whatever language they use."
+  - q: "Which languages can a multilingual chatbot answer in?"
+    a: "Our demo answers in eight languages: US English, Hindi, Marathi, Tamil, Spanish, French, German and Arabic. The same method works for more than 50 languages, but before launch a native speaker should test the bot in each language your customers really use."
 ---
 
 Yesterday on [Day 3](/blog/ai-hallucination-examples), someone asked our test chatbot one simple question: "Can you speak French?"

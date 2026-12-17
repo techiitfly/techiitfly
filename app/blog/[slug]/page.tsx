@@ -168,6 +168,17 @@ export default async function BlogPostPage({
     },
   };
 
+  // FAQs from the front matter are also shown on the page (Google reads visible text, and
+  // structured data should match it). Questions the article already answers as headings are skipped.
+  const plain = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const bodyPlain = plain(post.content);
+  const extraFaqs = (post.faqs ?? []).filter((f) => !bodyPlain.includes(plain(f.q)));
+  const hasFaqHeading = /^#{2,3}\s+(frequently asked questions|common questions|faq)/im.test(post.content);
+  const faqMarkdown = extraFaqs.length
+    ? `\n\n## ${hasFaqHeading ? "More questions" : "Frequently asked questions"}\n\n` +
+      extraFaqs.map((f) => `### ${f.q}\n\n${f.a}`).join("\n\n")
+    : "";
+
   const faqJsonLd =
     post.faqs && post.faqs.length > 0
       ? {
@@ -806,7 +817,7 @@ export default async function BlogPostPage({
                 },
               }}
             >
-              {post.content}
+              {post.content + faqMarkdown}
             </ReactMarkdown>
           </div>
 

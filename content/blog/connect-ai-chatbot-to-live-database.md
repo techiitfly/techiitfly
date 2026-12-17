@@ -29,6 +29,8 @@ faqs:
     a: "The customer gives an order number and one more detail only they would know, such as the email address used for the order. The chatbot looks up that single order with read-only access and replies with its current status. It should never list other orders, change an order or ask for payment details."
   - q: "Do I need to redesign my database for an AI chatbot?"
     a: "Usually not. The chatbot does not need the whole database. A read-only role limited to the few tables or views it needs, such as products, stock, bookings or order status, is enough to start, and private columns stay out of its reach."
+  - q: "How do I connect a chatbot to live business data?"
+    a: "Give the chatbot a read-only connection to the system that holds the data, such as a PostgreSQL, MySQL or MongoDB database, and let it run a checked, read-only query each time a customer asks about stock, prices, orders or bookings. The answer then matches the live data, with no copy to keep in sync. Block every write, limit the rows returned and make the bot say so when nothing matches."
 ---
 
 Yesterday on [Day 4](/blog/multilingual-ai-chatbot-without-translating), we showed our multilingual AI chatbot answering visitors across text and real-time voice from a single English website.

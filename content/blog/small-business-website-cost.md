@@ -32,6 +32,8 @@ faqs:
     a: "Budget for the build plus the first year of running costs. With our prices that is from $623 for a Starter website with domain, hosting and one business mailbox, from $1,123 for a Business website and from $2,123 for a Premium website or online store. A maintenance plan is optional and adds $49 per month."
   - q: "How much does an ecommerce website cost in 2027?"
     a: "An online store costs more than a brochure site because it needs product pages, a cart and payments. Ours is the Premium package, from $1,999, with the same running costs as any other site. Your payment provider also charges its own fee on each sale, which is separate from the price of the website."
+  - q: "How much does a simple or basic website cost?"
+    a: "A simple small business website, with pages such as home, services, about and contact, costs from $499 at TechIITFly and takes about 7 days. Simple here means up to 5 pages without a store, bookings or online payments. Each added feature raises the price, so list what you really need before asking for quotes."
 ---
 
 "How much does a website cost?" is one of the first questions every small business owner asks, and one of the hardest to get a straight answer to. Quotes for what sounds like the same website can differ by thousands of dollars.

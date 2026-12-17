@@ -22,6 +22,12 @@ faqs:
     a: "Write an answer sheet from your own business information, ask questions the chatbot should answer and questions it should not, repeat key questions in a fresh chat and in other words, and record pass or fail for each."
   - q: "How do you test a RAG chatbot?"
     a: "A RAG chatbot answers from documents you give it, so test against those documents. Ask for facts that are in the source, facts you left out on purpose and facts that changed recently, and check that each answer matches the source."
+  - q: "What survey questions should you ask users about a chatbot?"
+    a: "Keep it short and ask right after the chat: Did the chatbot answer your question? Was the answer correct and up to date? Did you still need to contact a person? How easy was it to use, from 1 to 5? What did you ask that it could not answer? The last question shows which information to add next."
+  - q: "Is there a chatbot evaluation questionnaire I can use?"
+    a: "Yes. The 25 questions in this guide work as an evaluation questionnaire before you buy. Ask each one and mark the answer correct, partly correct, wrong, or 'said it did not know'. A good business chatbot gets the questions about your own information right and says it does not know, instead of guessing, when the information is missing."
+  - q: "What is a chatbot usability questionnaire (CUQ)?"
+    a: "The Chatbot Usability Questionnaire is a published survey that asks real users how easy and pleasant a chatbot was to use. It measures the experience, not whether the answers were true. Use it together with an accuracy test like the 25 questions in this guide, which checks facts, missing information and handover to a person."
 ---
 
 A chatbot that sounds convincing is not necessarily ready to answer your customers. Before buying, test it against your own information: prices, policies, services and contact details. Then ask questions whose answers you deliberately left out.

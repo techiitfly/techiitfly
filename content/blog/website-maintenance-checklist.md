@@ -22,6 +22,12 @@ faqs:
     a: "Yes, if you are comfortable installing updates and checking backups. The checklist and schedule on this page cover what to do. A maintenance plan suits owners who would rather not handle it."
   - q: "What is in a WordPress website maintenance checklist?"
     a: "Everything in the general checklist, plus updating WordPress itself, the theme and every plugin, removing plugins you no longer use, and checking the site after each update."
+  - q: "What is in a monthly website maintenance checklist?"
+    a: "Each month: install software and security updates, check that a recent backup exists, test page speed on a phone, update prices, offers and opening hours, and click through the main pages to find broken links. Every week, send a test message through the contact form. Every 3 months, restore a backup to make sure it really works."
+  - q: "What is a website maintenance schedule?"
+    a: "A website maintenance schedule lists which tasks to do every week, every month, every 3 months and every year, so nothing important is forgotten. A simple one: weekly form and button checks, monthly updates and backup checks, a backup restore test every 3 months, and yearly domain, hosting and SSL renewals."
+  - q: "What does Shopify website maintenance include?"
+    a: "Shopify looks after hosting, security and its own software updates, so Shopify maintenance is mostly about your store: removing apps you no longer use, checking that checkout and order emails work, keeping products, prices and stock up to date, fixing links to removed products and checking speed on a phone. Test theme updates on a copy first, because they can undo custom changes."
 ---
 
 Most business owners spend weeks building a website and then never touch it again. Website maintenance means keeping your website secure, fast and up to date after launch. This checklist shows what to look after, and what a maintenance plan covers.

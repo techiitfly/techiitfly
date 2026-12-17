@@ -83,6 +83,22 @@ const faqs = [
     q: "Does the estimate include an AI chatbot?",
     a: "No. AI chatbots are scoped and priced per project, because the cost depends on your content, integrations and languages. See our AI chatbot development page for details.",
   },
+  {
+    q: "How much does a 5-page website cost?",
+    a: "A 5-page website fits our Starter package, from $499, usually delivered in about 7 days. If you want a custom design or an admin panel to edit the content yourself, it moves to Business, from $999. Choose 5 pages in the calculator to see an estimate with your features.",
+  },
+  {
+    q: "How much does a landing page cost?",
+    a: "A single landing page sits inside our Starter package, from $499, because it still needs a design, a working contact form, mobile checks and fast loading. Choose 1 page in the calculator to see the estimate with the features you need.",
+  },
+  {
+    q: "How much does it cost to have a website built for you?",
+    a: "For a small business, having a website designed and built for you costs from $499 at TechIITFly for up to 5 pages. The final price depends on the number of pages, whether you need a custom design, and features such as a store, bookings or payments. After launch, plan for yearly domain and hosting costs too.",
+  },
+  {
+    q: "Is there a website price list?",
+    a: "Yes. Starter is from $499 (up to 5 pages, about 7 days), Business is from $999 (up to 10 pages, custom design and an admin panel) and Premium is from $1,999 (a store, bookings or payments). Our pricing page lists what each package includes, and you get a fixed written quote after a free call.",
+  },
 ];
 
 export default function WebsiteCostCalculatorPage() {

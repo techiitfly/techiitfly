@@ -125,6 +125,11 @@ export const ORGANIZATION_SCHEMA = {
         name: "National Institute of Technology Durgapur",
         sameAs: "https://nitdgp.ac.in/",
       },
+      sameAs: [
+        "https://www.linkedin.com/in/adityachavhan/",
+        "https://medium.com/@adityachavhan1489",
+        "https://www.quora.com/profile/Aditya-Chavhan-71",
+      ],
     },
   ],
 };

@@ -28,6 +28,8 @@ faqs:
     a: "It answers common questions at any hour, gives the same approved answer every time and passes enquiries to you with the details already collected. It does not replace your team for complaints, advice or anything that needs judgement."
   - q: "Is there a free AI chatbot for a small business website?"
     a: "Some chatbot tools have a free plan. Before you rely on one, check how many conversations it allows, whether it can answer from your own content, whether it shows the tool's branding on your site and what happens to your visitors' data."
+  - q: "How can a local business use an AI chatbot?"
+    a: "A local business such as a clinic, salon, gym, studio or shop gets the same questions every day: opening hours, prices, location, parking and how to book. A website chatbot answers them at any hour from the business's own information and hands harder questions to a person. That saves phone time and catches enquiries that arrive after closing."
 ---
 
 Small business owners often hear that an AI chatbot will "handle customer service 24/7". The reality is more modest and more useful: a well-scoped chatbot answers the repeated questions your team already answers every day, using the information you approve, and hands everything else to a person.

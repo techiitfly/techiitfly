@@ -28,6 +28,12 @@ faqs:
     a: "It should match the size of the job. For a small business, a fair redesign price covers the pages you need, the design, the features, moving your content and redirects from old page addresses. Our redesigns start from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages and from $1,999 for a store, bookings or payments. Compare quotes by what they include, not only by the total."
   - q: "Does a WordPress, Wix or Shopify redesign cost less?"
     a: "The platform matters less than the job. A new look inside the same platform is usually a refresh or a redesign. Moving to a different platform is a rebuild, because the pages and the code are made again."
+  - q: "How much does a nonprofit website redesign cost?"
+    a: "A nonprofit redesign is priced on the same things as any other site: the number of pages, the design and the features. A small charity site with a donate button that links to your existing donation platform fits our Starter or Business package, from $499 or from $999. Taking donations or event payments on the site itself is Premium work, from $1,999."
+  - q: "How much does it cost to update a website instead of redesigning it?"
+    a: "Updating text, photos, prices or opening hours on your current site costs far less than a redesign, because the layout and code stay the same. At TechIITFly these updates are part of website maintenance, from $49 per month with no long contract. If the site is slow, hard to use on a phone or hard to edit, a redesign is usually better value than paying for repeated fixes."
+  - q: "How much does it cost to revamp or redo a website?"
+    a: "Revamp, redo and redesign usually mean the same job: a new look and structure for a site you already have. We price a revamp like a redesign: from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages and from $1,999 for a store, bookings or payments. Reusing your current text, photos and logo keeps the cost down."
 ---
 
 "How much will it cost to redo our website?" is one of the first questions a business owner asks when the old site starts to feel dated. The honest answer is that a redesign costs about the same as a new website of the same size, and that you can lower the bill by reusing what you already have.

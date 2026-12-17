@@ -22,6 +22,10 @@ faqs:
     a: "You can't make them impossible, but you can make them rare and visible: answer only from the business's own content, check every number in an answer against that content, ask the visitor a question when the answer depends on them, and review answers visitors mark as unhelpful."
   - q: "Can TechIITFly build an AI chatbot for my business?"
     a: "Yes. We're building an AI chatbot in public over 45 days that answers customers from your own website, documents and Google Sheets, and checks itself for confident wrong answers. Message us on WhatsApp to get early access."
+  - q: "What are famous examples of AI hallucinations?"
+    a: "Three well-known public cases. In 2023, Google's Bard chatbot wrongly said in its launch demo that the James Webb Space Telescope took the first picture of a planet outside our solar system. Also in 2023, a New York judge fined lawyers who filed a brief citing court cases that ChatGPT had invented. In 2024, a Canadian tribunal held Air Canada responsible for a refund rule its website chatbot had made up."
+  - q: "What are examples of AI hallucinations in law?"
+    a: "The best-known case is from 2023 in New York, where lawyers filed a court brief that cited several cases ChatGPT had made up, and the judge fined them. Courts in other countries have since reported similar invented citations, which is why legal teams now check every source an AI tool gives them."
 ---
 
 Last night around 11 pm I was testing our chatbot the way a real visitor would. Typing in Hinglish, a bit lazy, a bit vague. I told it I want to do the 300-hour yoga course and don't want to travel far. Then: "abhi mai India mai hu." I'm in India right now.

@@ -20,6 +20,8 @@ faqs:
     a: "It can send patients to your online booking page or collect a name, contact and preferred time for your front desk. Booking directly inside the chat needs an agreed integration with your practice software, so many practices start with answers and appointment requests."
   - q: "Is patient information safe in a website chatbot?"
     a: "Treat the chat like a public enquiry form. Ask only for what you need to reply, such as a name and a contact, and tell patients not to share medical details in the chat. Check the privacy rules that apply to your practice in your country before you go live."
+  - q: "What should an AI chatbot for a dental clinic do?"
+    a: "It should answer only from the clinic's approved information, such as treatments, opening hours, fees you publish, insurance and location. It should never give clinical advice, should send urgent cases to your phone number, and should not ask for medical details in the chat. A good one also hands over to your front desk when it does not know the answer."
 ---
 
 A dental practice gets two very different kinds of questions. Some need a dentist: "my filling fell out, what should I do?" Most do not: "are you open on Saturday?", "do you take new patients?", "how much is a check-up?".
