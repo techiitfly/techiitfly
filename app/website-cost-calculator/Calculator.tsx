@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { WEB_PLANS, ADDON_PRICES } from "@/content/pricing";
 import { getWhatsAppUrl } from "@/content/site";
+import RollingNumber from "@/components/ui/RollingNumber";
 import css from "./calculator.module.css";
 
 const INCLUDED_PAGES: Record<string, number> = { starter: 5, business: 10, premium: 15 };
@@ -143,7 +144,7 @@ export default function Calculator() {
       <aside className={css.result} aria-live="polite">
         <p className={css.kicker}>{redesign ? "Your redesign estimate" : "Your estimate"}</p>
         <p className={css.total}>
-          <span>from</span> {usd(result.total)}
+          <span className={css.from}>from</span> <RollingNumber text={usd(result.total)} />
         </p>
         <p className={css.sub}>one-time{maintenance ? ` + ${usd(ADDON_PRICES.maintenancePerMonth)}/month maintenance` : ""}</p>
 

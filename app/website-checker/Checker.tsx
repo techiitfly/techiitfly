@@ -1,20 +1,45 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { getWhatsAppUrl } from "@/content/site";
+import CheckDraw from "@/components/ui/CheckDraw";
 import css from "./checker.module.css";
 
 type Check = { id: string; label: string; status: "pass" | "warn" | "fail"; detail: string };
 type Result = { host: string; checkedAt: string; checks: Check[]; score: { passed: number; total: number } | null; state: "ok" | "down" | "blocked" };
 
 const TAG: Record<Check["status"], string> = { pass: "OK", warn: "Check", fail: "Fix" };
+const SKELETON_ROWS = 7;
+
+// What the button says while a check runs. All true at any moment: the slow part is waiting for the site to answer.
+function stepLabel(seconds: number) {
+  if (seconds < 3) return "Opening your home page…";
+  if (seconds < 9) return "Reading the page…";
+  return "Waiting for your site to answer…";
+}
 
 export default function Checker() {
   const [url, setUrl] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [result, setResult] = useState<Result | null>(null);
+  const [progress, setProgress] = useState(0);
+  const [seconds, setSeconds] = useState(0);
+  const started = useRef(0);
+
+  // Button fills while the check runs: fast at first, then slower, never "done" until the answer arrives.
+  useEffect(() => {
+    if (!busy) return;
+    started.current = Date.now();
+    setProgress(4);
+    setSeconds(0);
+    const id = window.setInterval(() => {
+      setProgress((p) => p + (92 - p) * 0.04);
+      setSeconds((Date.now() - started.current) / 1000);
+    }, 200);
+    return () => window.clearInterval(id);
+  }, [busy]);
 
   async function run(e: React.FormEvent) {
     e.preventDefault();
@@ -62,8 +87,9 @@ export default function Checker() {
             required
             maxLength={200}
           />
-          <button className={css.button} type="submit" disabled={busy}>
-            {busy ? "Checking…" : "Check my website"}
+          <button className={css.button} type="submit" disabled={busy} aria-busy={busy}>
+            {busy && <span className={css.fill} style={{ transform: `scaleX(${progress / 100})` }} aria-hidden="true" />}
+            <span className={css.buttonLabel}>{busy ? stepLabel(seconds) : "Check my website"}</span>
           </button>
         </div>
         <p className={css.small}>Free, no sign-up. We check the home page only and do not save the address you enter. A check takes up to 20 seconds.</p>
@@ -71,6 +97,20 @@ export default function Checker() {
 
       <div aria-live="polite">
         {error && <p className={css.error}>{error}</p>}
+
+        {busy && (
+          <ul className={`${css.list} ${css.skeleton}`} aria-hidden="true">
+            {Array.from({ length: SKELETON_ROWS }, (_, i) => (
+              <li key={i} style={{ ["--i" as string]: i }}>
+                <span className={css.skTag} />
+                <div className={css.item}>
+                  <span className={css.skLine} />
+                  <span className={`${css.skLine} ${css.skShort}`} />
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
 
         {result && (
           <>
@@ -81,10 +121,13 @@ export default function Checker() {
                   ? `${result.host}: this site blocks automatic checks`
                   : `${result.host}: the site did not open`}
             </p>
-            <ul className={css.list}>
-              {result.checks.map((c) => (
-                <li key={c.id}>
-                  <span className={`${css.tag} ${css[c.status]}`}>{TAG[c.status]}</span>
+            <ul className={`${css.list} ${css.reveal}`}>
+              {result.checks.map((c, i) => (
+                <li key={c.id} style={{ ["--i" as string]: i }}>
+                  <span className={`${css.tag} ${css[c.status]}`}>
+                    {c.status === "pass" && <CheckDraw size={13} className={css.tick} />}
+                    {TAG[c.status]}
+                  </span>
                   <div className={css.item}>
                     <strong>{c.label}</strong>
                     <span>{c.detail}</span>

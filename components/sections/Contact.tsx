@@ -4,6 +4,7 @@ import { useState, FormEvent } from "react";
 import Link from "next/link";
 import { SITE, getConsultUrl } from "@/content/site";
 import { getWhatsAppHref, trackEvent, trackLead } from "@/lib/tracking";
+import CheckDraw from "@/components/ui/CheckDraw";
 
 export default function Contact() {
   const web3formsKey = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
@@ -418,7 +419,8 @@ export default function Contact() {
                   textAlign: "center",
                 }}
               >
-                ✓ Message received! Our team will get back to you within 24 hours.
+                <CheckDraw size={44} circle />
+                <p style={{ margin: "10px 0 0" }}>Message received! Our team will get back to you within 24 hours.</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "18px" }}>

@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 
 // ─── Techiitfly Brand Logo ────────────────────────────────────────────────────
 function TechiitflyLogo({ size = 36 }: { size?: number }) {
@@ -600,6 +600,7 @@ function FaqItem({ q, a }: { q: string; a: string }) {
 // ─── Main Client Component ────────────────────────────────────────────────────
 export default function PricingClient() {
   const [activeTab, setActiveTab] = useState<Tab>("web");
+  const reduceMotion = useReducedMotion();
 
   useEffect(() => {
     function handleHash() {
@@ -846,10 +847,11 @@ export default function PricingClient() {
                       padding: "10px 24px",
                       borderRadius: "999px",
                       cursor: "pointer",
-                      transition: "background 0.2s, color 0.2s, box-shadow 0.2s",
-                      background: isSelected ? "var(--accent)" : "transparent",
+                      transition: "color 0.2s, box-shadow 0.2s",
+                      background: "transparent",
                       color: isSelected ? "var(--primary-btn-text)" : "var(--muted)",
                       outline: "none",
+                      position: "relative",
                     }}
                     onFocus={(e) => {
                       e.currentTarget.style.boxShadow = "0 0 0 2px var(--accent)";
@@ -858,7 +860,15 @@ export default function PricingClient() {
                       e.currentTarget.style.boxShadow = "none";
                     }}
                   >
-                    {tab.label}
+                    {isSelected && (
+                      <motion.span
+                        layoutId="pricing-tab-pill"
+                        aria-hidden="true"
+                        transition={reduceMotion ? { duration: 0 } : { type: "spring", stiffness: 500, damping: 40 }}
+                        style={{ position: "absolute", inset: 0, borderRadius: "999px", background: "var(--accent)", zIndex: 0 }}
+                      />
+                    )}
+                    <span style={{ position: "relative", zIndex: 1 }}>{tab.label}</span>
                   </motion.button>
                 );
               })}
