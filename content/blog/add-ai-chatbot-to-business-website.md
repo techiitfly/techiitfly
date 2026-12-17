@@ -14,6 +14,8 @@ faqs:
     a: "Most chatbots install the same way: the provider gives you a short piece of code and you paste it into the site once. On WordPress that is usually a header and footer code plugin or the provider's plugin, on Wix the custom code settings, on Squarespace code injection and on Shopify the theme editor or the provider's app. Some platforms only allow custom code on paid plans."
   - q: "Can I add a chatbot to my website for free, with no coding?"
     a: "Often, yes. Many hosted chatbot tools have a free plan or a trial, and installing one is usually copy and paste. Check the limits first: the number of conversations, whether the provider's branding stays on the widget, and whether it can answer from your own content."
+  - q: "How do I create a chatbot for my website?"
+    a: "Start with one job, such as answering your most common customer questions. Gather the approved information it may use, decide when a person takes over, and test it with real questions. Then add the widget code to your site and run it as a small pilot before you rely on it. The steps in this guide cover each part."
 ---
 
 Adding an AI chatbot to a business website is not just a matter of placing a chat bubble on every page. Before choosing a tool or commissioning a custom build, decide what the assistant should help with, which business information it may use, and what it should do when the answer is missing.

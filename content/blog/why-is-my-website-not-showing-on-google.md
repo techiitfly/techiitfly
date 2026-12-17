@@ -26,6 +26,12 @@ faqs:
     a: "Google shows your favicon only after it recrawls your home page, which can take days or weeks. The favicon must be square, linked from the home page with a link rel='icon' tag, and not blocked by robots.txt. Google recommends an image larger than 48 x 48 pixels, and it does not guarantee to show a favicon even when every guideline is met."
   - q: "Can I pay Google to put my website in search results?"
     a: "No. Indexing and Google Search Console are free, and Google says paying for ads does not change where your site appears in the normal results. Ads appear in separate, labeled spots and stop when you stop paying."
+  - q: "Why is my Shopify website not showing on Google?"
+    a: "A Shopify store that still has its online store password turned on is hidden from Google, and new stores start with it on. On a free trial the password stays until you choose a paid plan. Once the store is ready, turn the password off in your Shopify admin under Online Store > Preferences, then submit your sitemap in Google Search Console."
+  - q: "Why is my website not showing up on Google anymore?"
+    a: "If your site used to appear and has gone, check the simple causes first: the site does not open, the domain has expired, or a redesign or plugin added a noindex setting or blocked Google in robots.txt. Then open Google Search Console. The Pages report shows which pages dropped out and why, and the Manual actions report shows whether Google has taken action against the site."
+  - q: "Why is Google not indexing my website?"
+    a: "Open Google Search Console and use URL Inspection on the page. It says whether the page is indexed and, if not, why: for example a noindex tag, a block in robots.txt, a redirect, or \"Crawled, currently not indexed\", which usually means Google found the page but has not judged it useful enough yet. Fix the cause, then click Request indexing."
 ---
 
 "Why is my website not showing on Google?" is one of the first worried questions after a launch. You search for your business and your own site is nowhere. Usually the cause is on a short list, and you can find it in an afternoon without a developer. This guide runs the checks in the order we would, for Wix, Squarespace, WordPress, GoDaddy and custom-built sites.

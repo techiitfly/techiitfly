@@ -22,6 +22,8 @@ faqs:
     a: "A one-page site or a template with placeholder text can go live in a day. A site that explains your services properly, loads fast on phones and can be found on Google normally needs more time."
   - q: "How can I get my website live faster?"
     a: "Send all text and photos in one go, name one person who approves changes, keep the page list short and decide on the main call to action before work starts."
+  - q: "How long does it take to build a website with AI?"
+    a: "An AI website builder can produce a first draft in minutes. Turning that draft into a site you can rely on still takes time: your real text and photos, contact forms that reach you, a domain, the Google basics and a check on a phone. For a small business that is usually days, not minutes. Our Starter websites take about 7 days."
 ---
 
 If you are asking how long it takes to build a website for a small business, the honest answer is: from a few days to a few weeks for most sites, and longer if you add a store, bookings or custom features. The tool you pick matters less than how fast you can supply your text, photos and decisions.

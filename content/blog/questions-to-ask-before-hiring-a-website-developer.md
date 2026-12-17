@@ -20,6 +20,8 @@ faqs:
     a: "It depends on the scope. Hourly freelancers and fixed-price studios quote in different ways, so compare the total for the same scope. Our fixed prices start from $499 for up to 5 pages, from $999 for up to 10 pages with a custom design and from $1,999 for a store, bookings or payments."
   - q: "Should I hire a freelance web developer or a web design company?"
     a: "A freelancer can suit a small, clearly defined site. A company or studio usually brings design, development and support together. In both cases ask the same 8 questions and get the answers in writing."
+  - q: "Do web designers charge by the hour or a fixed price?"
+    a: "Both exist. Hourly billing suits small, open-ended changes, but the total is hard to predict. A fixed price for a written scope is easier to budget for and to compare. TechIITFly quotes fixed prices: websites start from $499, $999 or $1,999 depending on the package, confirmed in a written quote after a free call."
 ---
 
 Many agencies say "it depends" and ask you to book a call before they share a price. A low quote can still turn into a high bill if the important details are missing. Ask these 8 questions before you sign with any website developer or web designer, whether they are a freelancer, a studio or an agency.

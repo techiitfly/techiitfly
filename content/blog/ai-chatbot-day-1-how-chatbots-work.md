@@ -18,6 +18,8 @@ faqs:
     a: "A general chatbot predicts what sounds right, not what is right. It has never seen a business's price list or policies, so it guesses unless it is given the business's own information."
   - q: "Is the TechIITFly AI chatbot available yet?"
     a: "Not yet. The core works in our test setup, and we are building it in public over 45 days. Message us on WhatsApp to get early access when it opens."
+  - q: "What is the difference between an AI chatbot and a rule-based chatbot?"
+    a: "A rule-based chatbot works like a vending machine: it follows set buttons and scripts and does nothing outside them. An AI chatbot works more like a waiter: it understands a question written in a person's own words and writes an answer. That makes it more flexible, but it also needs the business's own information so it does not guess."
 ---
 
 I'm building one right now, and for the next 45 days I'll show you exactly how, mistakes included.
