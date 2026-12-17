@@ -20,6 +20,11 @@ function ThemeToggle() {
 
   const toggle = (e: React.MouseEvent<HTMLButtonElement>) => {
     const next = !dark;
+    // Plain GA4 event (not a conversion, not sent to ad pixels): how many visitors use the theme switch.
+    (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag?.("event", "theme_toggle", {
+      theme: next ? "dark" : "light",
+      page_path: window.location.pathname,
+    });
     const apply = () => {
       flushSync(() => setDark(next));
       document.documentElement.setAttribute("data-theme", next ? "dark" : "light");
