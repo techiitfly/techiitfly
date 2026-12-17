@@ -91,7 +91,7 @@ export const PRICING_CONFIG: PricingConfig = {
     endsOn: "",
   },
   comparisonNote:
-    "Prices in USD. Many agencies charge $2,000–$5,000 for a 5-page website — ours is live in 7 days (Starter, up to 5 pages, within agreed scope).",
+    "Prices in USD. A Starter website (up to 5 pages, within agreed scope) is live in 7 days, with a fixed written quote after a free call.",
   addons: [
     { label: "Extra page", price: "$49" },
     {
