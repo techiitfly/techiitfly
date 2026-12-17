@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="28" viewBox="0 0 216 28" role="img" aria-label="Website checked by TechIITFly">
+  <title>Website checked by TechIITFly</title>
+  <clipPath id="r"><rect width="216" height="28" rx="6"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="134" height="28" fill="#1c140a"/>
+    <rect x="134" width="82" height="28" fill="#f59e0b"/>
+  </g>
+  <path d="M11 14.4l3.3 3.3L21 10.9" fill="none" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11.5">
+    <text x="28" y="18.2" fill="#fdf6ea" textLength="98" lengthAdjust="spacingAndGlyphs">Website checked</text>
+    <text x="142" y="18.2" fill="#1c140a" font-weight="700" textLength="66" lengthAdjust="spacingAndGlyphs">TechIITFly</text>
+  </g>
+</svg>

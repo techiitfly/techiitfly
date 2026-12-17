@@ -1,7 +1,7 @@
 ---
 title: "AI Chatbot for Yoga Studios, Schools and Retreats: A Practical Guide (2027)"
-metaTitle: "AI Chatbot for Yoga Studios & Retreats: What It Should Answer"
-description: "How a website chatbot helps yoga studios, teacher trainings and retreats answer class, course and booking questions day and night. Use cases, setup steps and a real example."
+metaTitle: "Live Chat or AI Chatbot for a Yoga Studio: Which to Choose"
+description: "Choosing a live chat tool or AI chatbot for a yoga studio: how it answers class, course and booking questions day and night. Use cases, setup steps and a real example."
 date: "2026-12-09"
 updated: "2026-12-15"
 displayUpdated: "December 2026"

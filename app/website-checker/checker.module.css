@@ -212,6 +212,47 @@
   color: var(--text) !important;
 }
 
+.share {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.shareTitle {
+  margin: 0 0 10px !important;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.btn {
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.badgeBox {
+  margin-top: 22px;
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+
+.badgeBox .shareTitle { margin: 0 !important; }
+
+.code {
+  width: 100%;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  resize: none;
+}
+
 @media (max-width: 560px) {
   .box { padding: 18px 16px; }
   .list li { grid-template-columns: minmax(0, 1fr); gap: 6px; }

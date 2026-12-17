@@ -28,6 +28,7 @@ export default function Checker() {
   const [seconds, setSeconds] = useState(0);
   const started = useRef(0);
   const sharedRun = useRef(false);
+  const [copied, setCopied] = useState<"" | "link" | "badge">("");
 
   // Button fills while the check runs: fast at first, then slower, never "done" until the answer arrives.
   useEffect(() => {
@@ -80,6 +81,26 @@ export default function Checker() {
   }
 
   const toFix = result ? result.checks.filter((c) => c.status !== "pass").length : 0;
+  // Sharing: the link re-runs the check for whoever opens it. Sites that pass most checks also get a badge
+  // their owner can put in the footer; it links back to a live check of their own site.
+  const shareUrl = result ? `https://www.techiitfly.com/website-checker?url=${encodeURIComponent(result.host)}` : "";
+  const badgeWorthy = !!result?.score && result.score.passed / result.score.total >= 0.8;
+  const badgeHtml = `<a href="${shareUrl}" title="Checked with the free TechIITFly Website Checker"><img src="https://www.techiitfly.com/badge/website-checked.svg" alt="Website checked by TechIITFly" width="216" height="28"></a>`;
+
+  function gaEvent(name: string, params: Record<string, string>) {
+    (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag?.("event", name, params);
+  }
+
+  async function copy(text: string, what: "link" | "badge") {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(what);
+      window.setTimeout(() => setCopied(""), 2000);
+      gaEvent("checker_share", { method: what === "link" ? "copy_link" : "badge_code" });
+    } catch {
+      // Clipboard blocked: the badge code stays selectable in the box below.
+    }
+  }
   const waText = result
     ? `Hi TechIITFly, I ran your website checker on ${result.host}${result.score ? ` (${result.score.passed} of ${result.score.total} checks passed)` : result.state === "blocked" ? " (it blocks automatic checks)" : " (the site did not open)"}. Can you take a look?`
     : undefined;
@@ -161,6 +182,49 @@ export default function Checker() {
               <Link className={css.secondary} href="/contact">Contact page</Link>
             </div>
             <p className={css.small}>We reply within 24 hours and tell you honestly what we see.</p>
+
+            {result.score && (
+              <div className={css.share}>
+                <p className={css.shareTitle}>Share this check</p>
+                <div className={css.actions}>
+                  <button type="button" className={`${css.secondary} ${css.btn}`} onClick={() => copy(shareUrl, "link")}>
+                    {copied === "link" ? "Link copied" : "Copy link"}
+                  </button>
+                  <a
+                    className={css.secondary}
+                    href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => gaEvent("checker_share", { method: "linkedin" })}
+                  >
+                    Share on LinkedIn
+                  </a>
+                </div>
+                <p className={css.small}>The link runs a fresh check when someone opens it, so it always shows the site as it is now.</p>
+
+                {badgeWorthy && (
+                  <div className={css.badgeBox}>
+                    <p className={css.shareTitle}>
+                      {result.score.passed} of {result.score.total} passed. Show it on your site
+                    </p>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src="/badge/website-checked.svg" alt="Website checked by TechIITFly" width={216} height={28} />
+                    <textarea
+                      className={css.code}
+                      readOnly
+                      rows={3}
+                      value={badgeHtml}
+                      aria-label="Badge code to paste into your website"
+                      onFocus={(e) => e.currentTarget.select()}
+                    />
+                    <button type="button" className={`${css.secondary} ${css.btn}`} onClick={() => copy(badgeHtml, "badge")}>
+                      {copied === "badge" ? "Code copied" : "Copy badge code"}
+                    </button>
+                    <p className={css.small}>Paste it into your site&apos;s footer. It links to a live check of your site.</p>
+                  </div>
+                )}
+              </div>
+            )}
           </>
         )}
       </div>
