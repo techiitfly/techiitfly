@@ -12,6 +12,10 @@ export const ORGANIZATION_ID = "https://www.techiitfly.com/#organization";
 export const ORGANIZATION_SAME_AS: string[] = [
   "https://www.linkedin.com/company/techiitfly",
   "https://www.instagram.com/techiitfly/",
+  "https://clutch.co/profile/techiitfly",
+  "https://www.goodfirms.co/company/techiitfly",
+  "https://www.designrush.com/agency/profile/techiitfly",
+  "https://www.sortlist.com/agency/techiitfly",
   // Add additional sameAs profiles below:
   // "https://twitter.com/techiitfly",
   // "https://www.youtube.com/@techiitfly",
