@@ -198,6 +198,55 @@ blockquote,
   hanging-punctuation: first;
 }
 
+/* Theme switch: the new theme is revealed by a circle that grows from the toggle (see Header). */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* Magnetic call-to-action (components/ui/Magnetic.tsx) */
+.magnetic {
+  display: inline-flex;
+  transform: translate(var(--mx, 0px), var(--my, 0px));
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.magnetic .magnetic-label {
+  display: inline-block;
+  transform: translate(calc(var(--mx, 0px) * 0.5), calc(var(--my, 0px) * 0.5));
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Hero: stacked co-founder faces that fan out on hover or keyboard focus */
+.hero-founders {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin: 2px 0 12px;
+  color: var(--text);
+  font-size: 0.9rem;
+  text-decoration: none;
+  min-height: 44px;
+}
+.hero-founders-stack { display: inline-flex; }
+.hero-founders-stack img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--bg);
+  margin-left: -12px;
+  transition: margin 280ms cubic-bezier(0.22, 1, 0.36, 1), transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.hero-founders-stack img:first-child { margin-left: 0; }
+.hero-founders:hover .hero-founders-stack img,
+.hero-founders:focus-visible .hero-founders-stack img { margin-left: 4px; }
+.hero-founders:hover .hero-founders-stack img:first-child,
+.hero-founders:focus-visible .hero-founders-stack img:first-child { margin-left: 0; transform: rotate(-6deg); }
+.hero-founders:hover .hero-founders-stack img:last-child,
+.hero-founders:focus-visible .hero-founders-stack img:last-child { transform: rotate(6deg); }
+.hero-founders:hover > span:last-child { color: var(--accent); }
+
 /* Respect reduced motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

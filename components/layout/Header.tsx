@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { flushSync } from "react-dom";
 import Link from "next/link";
 import { SITE, getConsultUrl } from "@/content/site";
 import { hasFounderBio } from "@/content/about";
@@ -17,11 +18,31 @@ function ThemeToggle() {
     setDark(!stored || stored === "dark");
   }, []);
 
-  const toggle = () => {
+  const toggle = (e: React.MouseEvent<HTMLButtonElement>) => {
     const next = !dark;
-    setDark(next);
-    document.documentElement.setAttribute("data-theme", next ? "dark" : "light");
-    localStorage.setItem("theme", next ? "dark" : "light");
+    const apply = () => {
+      flushSync(() => setDark(next));
+      document.documentElement.setAttribute("data-theme", next ? "dark" : "light");
+      localStorage.setItem("theme", next ? "dark" : "light");
+    };
+    // The new theme spreads out from the toggle like ink. Browsers without view transitions,
+    // and visitors who ask for less motion, get the plain switch.
+    const start = (document as unknown as { startViewTransition?: (cb: () => void) => { ready: Promise<void> } })
+      .startViewTransition;
+    if (!start || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      apply();
+      return;
+    }
+    const r = e.currentTarget.getBoundingClientRect();
+    const x = r.left + r.width / 2;
+    const y = r.top + r.height / 2;
+    const radius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+    start.call(document, apply).ready.then(() => {
+      document.documentElement.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+        { duration: 550, easing: "cubic-bezier(0.22, 1, 0.36, 1)", pseudoElement: "::view-transition-new(root)" },
+      );
+    }).catch(() => {});
   };
 
   return (
@@ -44,7 +65,16 @@ function ThemeToggle() {
         fontFamily: "var(--font-geist-sans)",
       }}
     >
-      {dark ? (
+      <AnimatePresence mode="wait" initial={false}>
+        <motion.span
+          key={dark ? "sun" : "moon"}
+          initial={{ opacity: 0, scale: 0.6, rotate: -45, filter: "blur(3px)" }}
+          animate={{ opacity: 1, scale: 1, rotate: 0, filter: "blur(0px)" }}
+          exit={{ opacity: 0, scale: 0.6, rotate: 45, filter: "blur(3px)" }}
+          transition={{ duration: 0.16 }}
+          style={{ display: "flex" }}
+        >
+          {dark ? (
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>
           <circle cx="12" cy="12" r="5" />
           <line x1="12" y1="1" x2="12" y2="3" />
@@ -61,6 +91,8 @@ function ThemeToggle() {
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
         </svg>
       )}
+        </motion.span>
+      </AnimatePresence>
     </motion.button>
   );
 }
@@ -297,11 +329,12 @@ export default function Header() {
                       <motion.div
                         role="menu"
                         aria-label="Industries"
-                        initial={{ opacity: 0, y: 8 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: 8 }}
-                        transition={{ duration: 0.18 }}
+                        initial={{ opacity: 0, scale: 0.94, y: -4 }}
+                        animate={{ opacity: 1, scale: 1, y: 0 }}
+                        exit={{ opacity: 0, scale: 0.96, y: -2 }}
+                        transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
                         style={{
+                          transformOrigin: "64px 0px",
                           position: "absolute",
                           top: "100%",
                           left: "-20px",

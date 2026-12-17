@@ -3,6 +3,14 @@
 import { useState, useEffect } from "react";
 import { SITE, getWhatsAppUrl } from "@/content/site";
 import { trackEvent } from "@/lib/tracking";
+import Image from "next/image";
+import Magnetic from "@/components/ui/Magnetic";
+
+const FOUNDER_FACES = [
+  "/images/founders/aditya-chavhan.webp",
+  "/images/founders/yashpal-baldaniya.webp",
+  "/images/founders/rahul-singh-kotiyal.webp",
+];
 
 interface HeroSlide {
   id: string;
@@ -189,6 +197,7 @@ export default function Hero() {
           <div style={{ marginBottom: "16px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap" }}>
               {/* Primary Filled CTA (consultUrl) */}
+              <Magnetic>
               <a
                 href={getWhatsAppUrl("Hi TechIITFly, I would like an AI chatbot demo for my business.")}
                 target="_blank"
@@ -210,9 +219,10 @@ export default function Hero() {
                   transition: "transform 0.15s ease, box-shadow 0.15s ease",
                 }}
               >
-                <span>Request a chatbot demo</span>
-                <span>↗</span>
+                <span className="magnetic-label">Request a chatbot demo</span>
+                <span className="magnetic-label">↗</span>
               </a>
+              </Magnetic>
 
               {/* Secondary CTA (scrolls to Work) */}
               <a
@@ -246,6 +256,16 @@ export default function Hero() {
               </a>
             </div>
           </div>
+
+          {/* The three co-founders: the faces fan out on hover */}
+          <a href="#about" className="hero-founders">
+            <span className="hero-founders-stack" aria-hidden="true">
+              {FOUNDER_FACES.map((src) => (
+                <Image key={src} src={src} alt="" width={34} height={34} />
+              ))}
+            </span>
+            <span>Work directly with the 3 co-founders</span>
+          </a>
 
           {/* Trust line */}
           <div

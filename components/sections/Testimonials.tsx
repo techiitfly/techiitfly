@@ -64,6 +64,8 @@ export default function Testimonials({ only }: { only?: string[] } = {}) {
         .tcar-viewport { overflow: hidden; border-radius: var(--radius-md); }
         .tcar-track { display: flex; transition: transform 600ms cubic-bezier(.22,.61,.36,1); will-change: transform; }
         .tcar-slide { flex: 0 0 100%; min-width: 0; padding: 0 2px; }
+        .tcar-slide > .tcar-card { transition: transform 600ms cubic-bezier(.22,.61,.36,1), opacity 600ms ease, filter 600ms ease; }
+        .tcar-slide[aria-hidden="true"] > .tcar-card { transform: scale(0.92); opacity: 0.35; filter: blur(2px); }
         .tcar-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 32px; min-height: 300px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; }
         .tcar-split { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 36px; align-items: center; }
         .tcar-video { width: 100%; aspect-ratio: 16 / 9; height: auto; border-radius: var(--radius-md); border: 1px solid var(--border); background: #000; object-fit: cover; }
@@ -83,7 +85,7 @@ export default function Testimonials({ only }: { only?: string[] } = {}) {
           .tcar-split { grid-template-columns: 1fr; gap: 20px; }
         }
         @media (prefers-reduced-motion: reduce) {
-          .tcar-track, .tcar-dot { transition: none !important; }
+          .tcar-track, .tcar-dot, .tcar-slide > .tcar-card { transition: none !important; }
         }
       `}</style>
 

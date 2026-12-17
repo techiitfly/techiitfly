@@ -30,6 +30,7 @@ import Analytics from "@/components/analytics/Analytics";
 import ChatWidget from "@/components/layout/ChatWidget";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 import { ORGANIZATION_SCHEMA, WEBSITE_SCHEMA } from "@/lib/schema";
+import MotionProvider from "@/components/MotionProvider";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.techiitfly.com"),
@@ -105,8 +106,10 @@ export default function RootLayout({
       </head>
       <body className="grain">
         <Analytics />
-        {children}
-        <ChatWidget />
+        <MotionProvider>
+          {children}
+          <ChatWidget />
+        </MotionProvider>
       </body>
     </html>
   );
