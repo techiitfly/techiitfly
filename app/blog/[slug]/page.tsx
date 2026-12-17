@@ -8,6 +8,7 @@ import BlogWhatsAppButton from "@/components/ui/BlogWhatsAppButton";
 import { getAllPostSlugs, getPostBySlug, getAllPosts } from "@/lib/blog";
 import { SITE } from "@/content/site";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
+import { BLOG_AUTHORS } from "@/lib/schema";
 
 export function generateStaticParams() {
   return getAllPostSlugs().map((slug) => ({ slug }));
@@ -143,6 +144,8 @@ export default async function BlogPostPage({
   const readTime = getReadTime(post.content);
   const tag = getPostTag(post.slug, post.category);
 
+  const authorProfile = post.author ? BLOG_AUTHORS[post.author] : undefined;
+
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -150,7 +153,17 @@ export default async function BlogPostPage({
     description: post.description,
     datePublished: post.date,
     dateModified: post.updated || post.date,
-    author: post.author
+    author: authorProfile
+      ? {
+          "@type": "Person",
+          "@id": authorProfile.id,
+          name: post.author,
+          jobTitle: post.authorRole,
+          url: authorProfile.url,
+          image: `${SITE.siteUrl}${authorProfile.photo}`,
+          sameAs: [...authorProfile.sameAs],
+        }
+      : post.author
       ? { "@type": "Person", name: post.author, jobTitle: post.authorRole }
       : {
           "@type": "ProfessionalService",
@@ -901,7 +914,54 @@ export default async function BlogPostPage({
             </div>
           )}
 
-          {/* About Author Box */}
+          {/* About the author (real founder profile), or the studio when no profile exists */}
+          {authorProfile ? (
+            <div
+              style={{
+                marginTop: "40px",
+                padding: "24px 28px",
+                background: "var(--surface)",
+                border: "1px solid var(--border)",
+                borderRadius: "16px",
+                display: "flex",
+                alignItems: "flex-start",
+                gap: "18px",
+                flexWrap: "wrap",
+              }}
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={authorProfile.photo}
+                alt={post.author}
+                width={56}
+                height={56}
+                loading="lazy"
+                style={{ width: "56px", height: "56px", borderRadius: "50%", objectFit: "cover", flexShrink: 0, border: "2px solid var(--border)" }}
+              />
+              <div style={{ flex: 1, minWidth: "220px" }}>
+                <div style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.98rem", fontWeight: 600, color: "var(--text)", marginBottom: "2px" }}>
+                  Written by {post.author}
+                </div>
+                <div style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.82rem", color: "var(--muted)", marginBottom: "8px" }}>
+                  {post.authorRole || "TechIITFly"} · {authorProfile.credential}
+                </div>
+                <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", lineHeight: 1.55, margin: 0 }}>
+                  {authorProfile.bio}
+                </p>
+                <div style={{ display: "flex", gap: "16px", flexWrap: "wrap", marginTop: "10px", fontFamily: "var(--font-geist-sans)", fontSize: "0.86rem" }}>
+                  <Link href={authorProfile.url.replace("https://www.techiitfly.com", "")} rel="author" style={{ color: "var(--accent)" }}>
+                    About the founders
+                  </Link>
+                  {authorProfile.linkedin && (
+                    <a href={authorProfile.linkedin} target="_blank" rel="noopener noreferrer" style={{ color: "var(--accent)" }}>
+                      LinkedIn
+                    </a>
+                  )}
+                </div>
+              </div>
+            </div>
+          ) : (
+            <>
           <div
             style={{
               marginTop: "40px",
@@ -959,6 +1019,9 @@ export default async function BlogPostPage({
               </p>
             </div>
           </div>
+
+            </>
+          )}
 
           {/* CTA Box */}
           <div

@@ -23,6 +23,33 @@ export const FOUNDERS_PERSON_IDS = {
   aditya: "https://www.techiitfly.com/about#aditya-chavhan",
 } as const;
 
+/** Aditya's public profiles, used in the founder schema and on blog bylines. */
+export const ADITYA_SAME_AS = [
+  "https://www.linkedin.com/in/adityachavhan/",
+  "https://medium.com/@adityachavhan1489",
+  "https://www.quora.com/profile/Aditya-Chavhan-71",
+] as const;
+
+/**
+ * Real people who write on the blog. The byline, the author box and the Article schema use this,
+ * so Google can connect each article to the founder's profile on /about and to their public profiles.
+ * Only add a person here with true details; never invent an author.
+ */
+export const BLOG_AUTHORS: Record<
+  string,
+  { id: string; url: string; photo: string; credential: string; bio: string; sameAs: readonly string[]; linkedin?: string }
+> = {
+  "Aditya Chavhan": {
+    id: FOUNDERS_PERSON_IDS.aditya,
+    url: FOUNDERS_PERSON_IDS.aditya,
+    photo: "/images/founders/aditya-chavhan.webp",
+    credential: "NIT Durgapur alumnus",
+    bio: "Aditya is a co-founder of TechIITFly. He writes about websites and AI chatbots for small businesses, runs our website checks and studies, and is building TechIITFly's own AI chatbot in public.",
+    sameAs: ADITYA_SAME_AS,
+    linkedin: "https://www.linkedin.com/in/adityachavhan/",
+  },
+};
+
 /**
  * Shared Organization schema (type: ProfessionalService)
  * Registered with stable @id: https://www.techiitfly.com/#organization
@@ -125,11 +152,7 @@ export const ORGANIZATION_SCHEMA = {
         name: "National Institute of Technology Durgapur",
         sameAs: "https://nitdgp.ac.in/",
       },
-      sameAs: [
-        "https://www.linkedin.com/in/adityachavhan/",
-        "https://medium.com/@adityachavhan1489",
-        "https://www.quora.com/profile/Aditya-Chavhan-71",
-      ],
+      sameAs: [...ADITYA_SAME_AS],
     },
   ],
 };

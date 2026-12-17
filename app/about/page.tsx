@@ -406,7 +406,9 @@ export default function AboutPage() {
               {CO_FOUNDERS.map((founder) => (
                 <div
                   key={founder.name}
+                  id={founder.name.toLowerCase().replace(/\s+/g, "-")}
                   style={{
+                    scrollMarginTop: "96px",
                     background: "var(--surface)",
                     border: "1px solid var(--border)",
                     borderRadius: "14px",

@@ -124,6 +124,8 @@ Run a yoga or pilates studio, the largest group in this study? Our [yoga school 
 
 We have not named any business, and we did not change or submit anything on any site.
 
+One week later we ran the same check on 636 UK dental practices. We compare both results, and answer whether a small business still needs its own website, in [does a small business still need a website in 2027?](/blog/do-small-businesses-still-need-a-website-2027)
+
 ## Want someone to check your site?
 
 Send us your website address. We will tell you honestly what we see, and if your site needs work you get a fixed written quote after a free call. Our website packages start from $499.
