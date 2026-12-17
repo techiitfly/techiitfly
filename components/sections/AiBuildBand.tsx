@@ -40,7 +40,7 @@ export default function AiBuildBand() {
                 display: "block",
                 borderRadius: "14px",
                 border: "1px solid var(--border)",
-                boxShadow: "0 14px 40px rgba(0,0,0,0.18)",
+                boxShadow: "0 14px 40px rgba(28, 18, 6,0.18)",
               }}
             />
           </Link>

@@ -100,7 +100,7 @@ export default function WebsitesLandingClient() {
   );
 
   return (
-    <div style={{ background: "var(--bg)", color: "var(--text)", minHeight: "100vh" }}>
+    <div style={{ background: "var(--bg)", color: "var(--text)", minHeight: "100svh" }}>
       {/* ── Minimal Header ─────────────────────────────────────────── */}
       <header
         style={{
@@ -330,7 +330,7 @@ export default function WebsitesLandingClient() {
                       right: "12px",
                       background: "#22c55e",
                       color: "#fff",
-                      fontSize: "0.72rem",
+                      fontSize: "0.75rem",
                       fontWeight: 700,
                       fontFamily: "var(--font-geist-mono)",
                       padding: "3px 9px",
@@ -359,7 +359,7 @@ export default function WebsitesLandingClient() {
                     <span
                       style={{
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.72rem",
+                        fontSize: "0.75rem",
                         color: "var(--muted)",
                       }}
                     >
@@ -465,7 +465,7 @@ export default function WebsitesLandingClient() {
                       left: "24px",
                       background: "var(--accent)",
                       color: "var(--primary-btn-text)",
-                      fontSize: "11px",
+                      fontSize: "12px",
                       fontWeight: 700,
                       padding: "4px 12px",
                       borderRadius: "999px",
@@ -544,7 +544,7 @@ export default function WebsitesLandingClient() {
                     <div
                       style={{
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.72rem",
+                        fontSize: "0.75rem",
                         fontWeight: 700,
                         color: "var(--accent)",
                         marginTop: "4px",
@@ -643,7 +643,7 @@ export default function WebsitesLandingClient() {
                   <p
                     style={{
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.7rem",
+                      fontSize: "0.75rem",
                       color: "var(--muted)",
                       margin: "2px 0 0",
                       textAlign: "center",

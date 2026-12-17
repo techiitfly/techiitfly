@@ -282,7 +282,7 @@ export default function Header() {
                     <span>{link.label}</span>
                     <span
                       style={{
-                        fontSize: "0.65rem",
+                        fontSize: "0.75rem",
                         transition: "transform 0.2s ease",
                         transform: industriesOpen ? "rotate(180deg)" : "rotate(0)",
                       }}
@@ -310,7 +310,7 @@ export default function Header() {
                           border: "1px solid var(--border)",
                           borderRadius: "10px",
                           padding: "8px",
-                          boxShadow: "0 18px 40px rgba(0,0,0,0.5)",
+                          boxShadow: "0 18px 40px rgba(28, 18, 6,0.5)",
                           display: "flex",
                           flexDirection: "column",
                           gap: "4px",
@@ -530,7 +530,7 @@ export default function Header() {
                       <span>{link.label}</span>
                       <span
                         style={{
-                          fontSize: "0.7rem",
+                          fontSize: "0.75rem",
                           color: "var(--muted)",
                           transition: "transform 0.2s ease",
                           transform: mobileIndustriesOpen ? "rotate(180deg)" : "rotate(0deg)",

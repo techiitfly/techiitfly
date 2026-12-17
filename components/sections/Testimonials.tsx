@@ -69,6 +69,7 @@ export default function Testimonials({ only }: { only?: string[] } = {}) {
         .tcar-video { width: 100%; aspect-ratio: 16 / 9; height: auto; border-radius: var(--radius-md); border: 1px solid var(--border); background: #000; object-fit: cover; }
         .tcar-quote { font-family: var(--font-geist-sans); font-size: 1.05rem; line-height: 1.65; color: var(--text); margin: 0 0 18px; }
         .tcar-quote--plain { font-style: italic; }
+        @supports not (hanging-punctuation: first) { .tcar-quote--plain { text-indent: -0.42em; } }
         .tcar-controls { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 24px; }
         .tcar-btn { width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; font-size: 18px; line-height: 1; }
         .tcar-btn:focus-visible, .tcar-dot:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

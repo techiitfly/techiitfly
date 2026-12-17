@@ -25,7 +25,7 @@
     --vignette-bg: rgba(14, 13, 11, 0.96);
     --vignette-mid: rgba(14, 13, 11, 0.85);
     --vignette-transparent: rgba(14, 13, 11, 0.2);
-    --card-shadow: 0 10px 30px -15px rgba(0,0,0,0.5);
+    --card-shadow: 0 10px 30px -15px rgba(28, 18, 6,0.5);
     --card-hover-border: #f59e0b;
     --card-hover-shadow: 0 16px 40px -12px rgba(245,158,11,0.2);
     --primary-btn-text: #0e0d0b;
@@ -69,7 +69,7 @@
     --vignette-bg: rgba(14, 13, 11, 0.96);
     --vignette-mid: rgba(14, 13, 11, 0.85);
     --vignette-transparent: rgba(14, 13, 11, 0.2);
-    --card-shadow: 0 10px 30px -15px rgba(0,0,0,0.5);
+    --card-shadow: 0 10px 30px -15px rgba(28, 18, 6,0.5);
     --card-hover-border: #f59e0b;
     --card-hover-shadow: 0 16px 40px -12px rgba(245,158,11,0.2);
     --primary-btn-text: #0e0d0b;
@@ -157,7 +157,7 @@
   /* Section label */
   .section-label {
     font-family: var(--font-geist-mono), monospace;
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
     color: var(--accent);
@@ -175,6 +175,27 @@
     align-items: center;
     justify-content: center;
   }
+}
+
+/* Keyboard focus ring: always visible for keyboard users, never shown on mouse click */
+:where(a, button, input, select, textarea, summary, [tabindex], [role="tab"]):focus-visible {
+  outline: 2px solid var(--accent) !important;
+  outline-offset: 2px;
+}
+
+/* Slashed zeros in monospace text (codes, labels, numbers) */
+.font-mono,
+code,
+pre,
+kbd,
+[style*="geist-mono"] {
+  font-variant-numeric: slashed-zero;
+}
+
+/* Hang the opening quote mark so the text lines up on one edge */
+blockquote,
+.tcar-quote {
+  hanging-punctuation: first;
 }
 
 /* Respect reduced motion */
@@ -206,7 +227,7 @@ details.faq-item[open] {
 .blog-card:hover {
   border-color: var(--accent) !important;
   transform: translateY(-2px);
-  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.3) !important;
+  box-shadow: 0 16px 36px -10px rgba(28, 18, 6, 0.3) !important;
 }
 
 /* Industry Card Hover */

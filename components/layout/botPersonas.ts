@@ -313,8 +313,8 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       right: 18px !important;
       width: 400px !important;
       max-width: calc(100vw - 32px) !important;
-      height: min(605px, calc(100vh - 126px)) !important;
-      max-height: calc(100vh - 126px) !important;
+      height: min(605px, calc(100svh - 126px)) !important;
+      max-height: calc(100svh - 126px) !important;
       background: var(--tf-bg) !important;
       border: 1.5px solid var(--tf-border) !important;
       border-radius: 24px !important;
@@ -360,7 +360,7 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       border-bottom: 1px solid var(--tf-border-subtle) !important;
       gap: 10px !important;
       position: relative;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+      box-shadow: 0 6px 20px rgba(28, 18, 6, 0.12);
     }
 
     :host([data-theme="light"]) .head {
@@ -412,7 +412,7 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
     }
 
     .head .t small {
-      font-size: 11px !important;
+      font-size: 12px !important;
       color: var(--tf-head-sub, #bfb6aa) !important;
       opacity: 1 !important;
       display: flex !important;
@@ -497,7 +497,7 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       border: 1px solid var(--tf-border-subtle) !important;
       color: var(--tf-text) !important;
       border-bottom-left-radius: 5px !important;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      box-shadow: 0 4px 16px rgba(28, 18, 6, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.05);
     }
 
     :host([data-theme="light"]) .m.bot {
@@ -559,7 +559,7 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
-      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+      box-shadow: 0 1px 4px rgba(28, 18, 6, 0.06);
       transition: all 0.18s ease;
     }
 
@@ -582,13 +582,13 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
       padding: 5px 6px 5px 12px !important;
       gap: 6px !important;
       align-items: center !important;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06) !important;
+      box-shadow: 0 4px 16px rgba(28, 18, 6, 0.06) !important;
       transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
     }
 
     .form:focus-within {
       border-color: var(--tf-accent) !important;
-      box-shadow: 0 0 0 3px var(--tf-accent-dim), 0 6px 20px rgba(0, 0, 0, 0.08) !important;
+      box-shadow: 0 0 0 3px var(--tf-accent-dim), 0 6px 20px rgba(28, 18, 6, 0.08) !important;
     }
 
     textarea {
@@ -646,8 +646,8 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
     @media (max-width: 1024px) and (min-width: 641px) {
       .panel {
         width: min(404px, calc(100vw - 32px)) !important;
-        height: min(585px, calc(100vh - 126px)) !important;
-        max-height: calc(100vh - 126px) !important;
+        height: min(585px, calc(100svh - 126px)) !important;
+        max-height: calc(100svh - 126px) !important;
         bottom: 100px !important;
         right: 16px !important;
       }
@@ -656,8 +656,8 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
     @media (min-width: 641px) {
       :host([data-bottom-offset="true"]) .panel {
         bottom: 154px !important;
-        height: min(555px, calc(100vh - 176px)) !important;
-        max-height: calc(100vh - 176px) !important;
+        height: min(555px, calc(100svh - 176px)) !important;
+        max-height: calc(100svh - 176px) !important;
       }
     }
 
@@ -696,11 +696,11 @@ export function buildShadowWidgetCss(persona: BotPersona): string {
         gap: 6px !important;
       }
       .tf-quick-bar::-webkit-scrollbar { display: none; }
-      .tf-quick-chip { font-size: 11px !important; padding: 5px 10px !important; }
+      .tf-quick-chip { font-size: 12px !important; padding: 5px 10px !important; }
       .form { margin: 4px 10px 6px !important; padding: 4px 6px 4px 12px !important; border-radius: 16px !important; }
       textarea { font-size: 16px !important; padding: 6px 2px !important; min-height: 34px !important; }
       .mic, .lang, .send { width: 34px !important; height: 34px !important; min-width: 34px !important; border-radius: 11px !important; }
-      .brand { padding: 0 0 8px !important; font-size: 10px !important; }
+      .brand { padding: 0 0 8px !important; font-size: 12px !important; }
     }
 
     @media (max-width: 380px) {

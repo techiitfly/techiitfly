@@ -61,7 +61,7 @@ export default function MobileStickyBar() {
         padding: "10px 16px 14px",
         background: "var(--surface)",
         borderTop: "1px solid var(--border)",
-        boxShadow: "0 -8px 24px rgba(0,0,0,0.35)",
+        boxShadow: "0 -8px 24px rgba(28, 18, 6,0.35)",
         backdropFilter: "blur(16px)",
         display: "flex",
         alignItems: "center",

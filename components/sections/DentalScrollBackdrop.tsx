@@ -139,7 +139,7 @@ export default function DentalScrollBackdrop() {
           border: "1px solid var(--border)",
           borderRadius: "999px",
           padding: "8px 16px",
-          boxShadow: "0 8px 30px rgba(0,0,0,0.25)",
+          boxShadow: "0 8px 30px rgba(28, 18, 6,0.25)",
           display: "flex",
           alignItems: "center",
           gap: "10px",

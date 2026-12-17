@@ -38,7 +38,7 @@ export default function StandaloneContactPage() {
   return (
     <>
       <Header />
-      <main style={{ minHeight: "100vh", paddingTop: "80px", background: "var(--bg)" }}>
+      <main style={{ minHeight: "100svh", paddingTop: "80px", background: "var(--bg)" }}>
         {/* Contact Info Overview Banner */}
         <section
           style={{

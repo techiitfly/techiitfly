@@ -443,18 +443,27 @@ export default function ChatWidget() {
     }
   }, [persona, hasBottomPill, pathname, isWidgetReady, syncShadowDomWithPersona]);
 
-  // Proactive greeting speech bubble pops up after 1.5s
+  // Proactive greeting speech bubble pops up after 1.5s on larger screens.
+  // On phones it covers the page's own buttons, so it waits 15s and hides itself after 9s.
   useEffect(() => {
+    const isPhone = typeof window !== "undefined" && window.matchMedia("(max-width: 640px)").matches;
     const timer = setTimeout(() => {
       const dismissed =
         typeof window !== "undefined" && sessionStorage.getItem("techiitfly_greeting_closed");
       if (!dismissed && !isChatOpen) {
         setIsGreetingVisible(true);
       }
-    }, 1500);
+    }, isPhone ? 15000 : 1500);
 
     return () => clearTimeout(timer);
   }, [isChatOpen]);
+
+  useEffect(() => {
+    if (!isGreetingVisible || typeof window === "undefined") return;
+    if (!window.matchMedia("(max-width: 640px)").matches) return;
+    const hide = setTimeout(() => setIsGreetingVisible(false), 9000);
+    return () => clearTimeout(hide);
+  }, [isGreetingVisible]);
 
   // Periodic playful flip every 14s when closed & awake
   useEffect(() => {
@@ -680,7 +689,7 @@ export default function ChatWidget() {
           font-family: var(--font-geist-sans), system-ui, sans-serif;
           font-size: 0.78rem;
           font-weight: 600;
-          box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55), 0 0 16px var(--bot-accent-dim);
+          box-shadow: 0 10px 26px rgba(28, 18, 6, 0.55), 0 0 16px var(--bot-accent-dim);
           animation: bubbleBounceIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
           white-space: nowrap;
         }
@@ -703,7 +712,7 @@ export default function ChatWidget() {
           animation: zzzFloat 2.6s ease-in-out infinite;
         }
 
-        .sleep-zzz .z-1 { font-size: 0.65rem; animation-delay: 0s; right: 0; }
+        .sleep-zzz .z-1 { font-size: 0.75rem; animation-delay: 0s; right: 0; }
         .sleep-zzz .z-2 { font-size: 0.8rem; animation-delay: 0.7s; right: -7px; }
         .sleep-zzz .z-3 { font-size: 0.95rem; animation-delay: 1.4s; right: -14px; }
 
@@ -822,7 +831,7 @@ export default function ChatWidget() {
           border: 1.5px solid var(--bot-accent-glow);
           border-radius: 20px;
           padding: 13px 15px 11px;
-          box-shadow: 0 18px 44px -10px rgba(0, 0, 0, 0.78), 0 0 28px var(--bot-accent-dim);
+          box-shadow: 0 18px 44px -10px rgba(28, 18, 6, 0.78), 0 0 28px var(--bot-accent-dim);
           cursor: pointer;
           animation: bubbleBounceIn 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
           transition: transform 0.25s ease, border-color 0.25s ease;
@@ -842,7 +851,7 @@ export default function ChatWidget() {
 
         .bubble-bot-tag {
           font-family: var(--font-geist-mono), monospace;
-          font-size: 0.66rem;
+          font-size: 0.75rem;
           font-weight: 700;
           color: var(--bot-accent-bright);
           text-transform: uppercase;
@@ -862,9 +871,10 @@ export default function ChatWidget() {
           color: #a39e94;
           font-size: 0.85rem;
           cursor: pointer;
-          width: 22px;
-          height: 22px;
-          border-radius: 6px;
+          width: 36px;
+          height: 36px;
+          margin: -7px -7px -7px 0;
+          border-radius: 8px;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -903,7 +913,7 @@ export default function ChatWidget() {
           background: var(--bot-accent-dim);
           color: var(--bot-accent-bright);
           border: 1px solid var(--bot-accent-glow);
-          font-size: 0.74rem;
+          font-size: 0.75rem;
           font-weight: 600;
           padding: 3.5px 10px;
           border-radius: 12px;
@@ -913,10 +923,12 @@ export default function ChatWidget() {
         .bubble-action-flip {
           background: transparent;
           border: 0;
-          font-size: 0.72rem;
+          font-size: 0.75rem;
           color: #b8b0a4;
           cursor: pointer;
-          padding: 3px 6px;
+          padding: 8px 8px;
+          margin: -5px -2px;
+          min-height: 34px;
           border-radius: 8px;
           transition: color 0.15s ease, background 0.15s ease;
           white-space: nowrap;
@@ -1037,7 +1049,7 @@ export default function ChatWidget() {
           display: flex;
           align-items: center;
           gap: 3.5px;
-          box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6), 0 0 8px var(--bot-accent-dim);
+          box-shadow: 0 3px 10px rgba(28, 18, 6, 0.6), 0 0 8px var(--bot-accent-dim);
           white-space: nowrap;
         }
 
@@ -1070,7 +1082,7 @@ export default function ChatWidget() {
           font-size: 0.78rem;
           font-weight: 600;
           white-space: nowrap;
-          box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+          box-shadow: 0 10px 28px rgba(28, 18, 6, 0.55);
           opacity: 0;
           transform: translateX(10px);
           pointer-events: none;

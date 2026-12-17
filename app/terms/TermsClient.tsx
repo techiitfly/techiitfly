@@ -173,7 +173,7 @@ export default function TermsClient() {
             style={{
               position: "sticky",
               top: "100px",
-              maxHeight: "calc(100vh - 120px)",
+              maxHeight: "calc(100svh - 120px)",
               overflowY: "auto",
               paddingRight: "16px",
               display: "none",

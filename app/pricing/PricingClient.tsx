@@ -97,6 +97,8 @@ const TABS: { id: Tab; label: string }[] = [
   ...(SITE.showItServices ? [{ id: "it" as Tab, label: "Managed IT" }] : []),
 ];
 
+const PRIMARY_TABS = 2;
+
 const PLAN_MAP: Record<"web" | "chat" | "aiplat" | "app" | "it", Plan[]> = {
   web: getWebPlans(),
   chat: CHATBOT_PLANS,
@@ -134,7 +136,7 @@ function PlanCard({ plan, index }: { plan: Plan; index: number }) {
             left: "22px",
             background: "var(--accent)",
             color: "var(--primary-btn-text)",
-            fontSize: "11px",
+            fontSize: "12px",
             fontWeight: 700,
             padding: "4px 12px",
             borderRadius: "999px",
@@ -208,7 +210,7 @@ function PlanCard({ plan, index }: { plan: Plan; index: number }) {
               <span
                 style={{
                   fontFamily: "var(--font-geist-mono)",
-                  fontSize: "0.72rem",
+                  fontSize: "0.75rem",
                   fontWeight: 700,
                   color: "var(--accent)",
                   display: "block",
@@ -383,7 +385,7 @@ function PlanCard({ plan, index }: { plan: Plan; index: number }) {
           <p
             style={{
               fontFamily: "var(--font-geist-mono)",
-              fontSize: "0.7rem",
+              fontSize: "0.75rem",
               color: "var(--muted)",
               margin: "2px 0 0",
               textAlign: "center",
@@ -501,7 +503,7 @@ function PlanCard({ plan, index }: { plan: Plan; index: number }) {
         style={{
           marginTop: "10px",
           textAlign: "center",
-          fontSize: "0.72rem",
+          fontSize: "0.75rem",
           fontFamily: "var(--font-geist-mono)",
           color: "var(--muted)",
         }}
@@ -601,6 +603,10 @@ function FaqItem({ q, a }: { q: string; a: string }) {
 export default function PricingClient() {
   const [activeTab, setActiveTab] = useState<Tab>("web");
   const reduceMotion = useReducedMotion();
+  // Hick's law: show the two main services first; the rest open with "More services".
+  const [showAllTabs, setShowAllTabs] = useState(false);
+  const tabsExpanded = showAllTabs || TABS.findIndex((t) => t.id === activeTab) >= PRIMARY_TABS;
+  const visibleTabs = tabsExpanded ? TABS : TABS.slice(0, PRIMARY_TABS);
 
   useEffect(() => {
     function handleHash() {
@@ -659,7 +665,7 @@ export default function PricingClient() {
   };
 
   return (
-    <div style={{ background: "var(--bg)", color: "var(--text)", minHeight: "100vh" }}>
+    <div style={{ background: "var(--bg)", color: "var(--text)", minHeight: "100svh" }}>
       <div style={{ maxWidth: "1140px", margin: "0 auto", padding: "0 20px" }}>
 
         {/* ── Hero ─────────────────────────────────────────────────────── */}
@@ -701,7 +707,7 @@ export default function PricingClient() {
             <span
               style={{
                 fontFamily: "var(--font-geist-mono)",
-                fontSize: "0.68rem",
+                fontSize: "0.75rem",
                 letterSpacing: "0.12em",
                 textTransform: "uppercase",
                 color: "var(--muted)",
@@ -796,7 +802,7 @@ export default function PricingClient() {
                       borderRadius: "50%",
                       background: "var(--accent-dim)",
                       color: "var(--accent)",
-                      fontSize: "11px",
+                      fontSize: "12px",
                       fontWeight: 800,
                     }}
                   >
@@ -811,7 +817,7 @@ export default function PricingClient() {
 
         {/* ── Tabs (hidden if only Websites available) ───────────────── */}
         {TABS.length > 1 && (
-          <div style={{ display: "flex", justifyContent: "center", margin: "10px 0 36px" }}>
+          <div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: "10px", flexWrap: "wrap", margin: "10px 0 36px" }}>
             <div
               role="tablist"
               aria-label="Service packages"
@@ -826,7 +832,7 @@ export default function PricingClient() {
                 justifyContent: "center",
               }}
             >
-              {TABS.map((tab, idx) => {
+              {visibleTabs.map((tab, idx) => {
                 const isSelected = activeTab === tab.id;
                 return (
                   <motion.button
@@ -850,14 +856,8 @@ export default function PricingClient() {
                       transition: "color 0.2s, box-shadow 0.2s",
                       background: "transparent",
                       color: isSelected ? "var(--primary-btn-text)" : "var(--muted)",
-                      outline: "none",
                       position: "relative",
-                    }}
-                    onFocus={(e) => {
-                      e.currentTarget.style.boxShadow = "0 0 0 2px var(--accent)";
-                    }}
-                    onBlur={(e) => {
-                      e.currentTarget.style.boxShadow = "none";
+                      whiteSpace: "nowrap",
                     }}
                   >
                     {isSelected && (
@@ -873,6 +873,28 @@ export default function PricingClient() {
                 );
               })}
             </div>
+            {!tabsExpanded && (
+              <button
+                type="button"
+                onClick={() => setShowAllTabs(true)}
+                aria-expanded={false}
+                style={{
+                  fontFamily: "var(--font-geist-sans)",
+                  fontWeight: 600,
+                  fontSize: "0.92rem",
+                  padding: "10px 18px",
+                  minHeight: "44px",
+                  borderRadius: "999px",
+                  border: "1px dashed var(--border)",
+                  background: "transparent",
+                  color: "var(--muted)",
+                  cursor: "pointer",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                More services ({TABS.length - PRIMARY_TABS}) +
+              </button>
+            )}
           </div>
         )}
 
@@ -882,7 +904,6 @@ export default function PricingClient() {
           id={`panel-${activeTab}`}
           aria-labelledby={`tab-${activeTab}`}
           tabIndex={0}
-          style={{ outline: "none" }}
         >
           <AnimatePresence mode="wait">
             <motion.div
@@ -1087,7 +1108,7 @@ export default function PricingClient() {
                                 style={{
                                   background: "var(--accent)",
                                   color: "var(--primary-btn-text)",
-                                  fontSize: "11px",
+                                  fontSize: "12px",
                                   fontWeight: 700,
                                   padding: "4px 12px",
                                   borderRadius: "999px",
@@ -1104,7 +1125,7 @@ export default function PricingClient() {
                                 background: "var(--surface-2)",
                                 border: "1px solid var(--border)",
                                 color: "var(--text)",
-                                fontSize: "11px",
+                                fontSize: "12px",
                                 fontWeight: 700,
                                 padding: "4px 10px",
                                 borderRadius: "999px",
@@ -1317,7 +1338,7 @@ export default function PricingClient() {
             <span
               style={{
                 fontFamily: "var(--font-geist-mono)",
-                fontSize: "0.72rem",
+                fontSize: "0.75rem",
                 color: "var(--accent)",
                 letterSpacing: "0.08em",
                 fontWeight: 700,

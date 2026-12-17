@@ -38,7 +38,7 @@ export default function ReceiptsPage() {
   return (
     <>
       <Header />
-      <main style={{ minHeight: "100vh", paddingTop: "80px", paddingBottom: "60px", background: "var(--bg)" }}>
+      <main style={{ minHeight: "100svh", paddingTop: "80px", paddingBottom: "60px", background: "var(--bg)" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px" }}>
           {/* Breadcrumb */}
           <div style={{ marginBottom: "20px" }}>

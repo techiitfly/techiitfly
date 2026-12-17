@@ -46,7 +46,7 @@ export default function DentalInteractiveSmile() {
           borderRadius: "28px",
           padding: "36px 28px",
           textAlign: "center",
-          boxShadow: "0 24px 60px rgba(0,0,0,0.22)",
+          boxShadow: "0 24px 60px rgba(28, 18, 6,0.22)",
           position: "relative",
           overflow: "hidden",
         }}
@@ -124,7 +124,7 @@ export default function DentalInteractiveSmile() {
               overflow: "hidden",
               border: "1px solid var(--border)",
               background: "#16191e",
-              boxShadow: "inset 0 0 50px rgba(0,0,0,0.8), 0 16px 36px rgba(0,0,0,0.2)",
+              boxShadow: "inset 0 0 50px rgba(28, 18, 6,0.8), 0 16px 36px rgba(28, 18, 6,0.2)",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",

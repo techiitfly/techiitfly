@@ -225,7 +225,7 @@ export default function AboutPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Header />
-      <main style={{ minHeight: "100vh", background: "var(--bg)", paddingTop: "80px" }}>
+      <main style={{ minHeight: "100svh", background: "var(--bg)", paddingTop: "80px" }}>
         <article style={{ maxWidth: "960px", margin: "0 auto", padding: "60px 24px 100px" }}>
           {/* Breadcrumb Navigation */}
           <nav
@@ -436,7 +436,7 @@ export default function AboutPage() {
                       color: "var(--accent)",
                       marginBottom: "18px",
                       letterSpacing: "0.04em",
-                      boxShadow: "0 4px 16px rgba(0, 0, 0, 0.2)",
+                      boxShadow: "0 4px 16px rgba(28, 18, 6, 0.2)",
                     }}
                     aria-label={`Avatar for ${founder.name}`}
                   >

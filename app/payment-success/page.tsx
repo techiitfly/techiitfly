@@ -35,7 +35,7 @@ export default function PaymentSuccessPage() {
   return (
     <>
       <Header />
-      <main style={{ minHeight: "100vh", paddingTop: "80px", background: "var(--bg)" }}>
+      <main style={{ minHeight: "100svh", paddingTop: "80px", background: "var(--bg)" }}>
         <Suspense
           fallback={
             <div style={{ textAlign: "center", padding: "100px 24px", color: "var(--muted)" }}>

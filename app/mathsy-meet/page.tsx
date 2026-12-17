@@ -130,7 +130,7 @@ export default function MathsyMeetPage() {
       />
       <Header />
 
-      <main style={{ minHeight: "100vh", background: "var(--bg)", paddingTop: "80px" }}>
+      <main style={{ minHeight: "100svh", background: "var(--bg)", paddingTop: "80px" }}>
         {/* ─── a) Hero Section ────────────────────────────────────────────── */}
         <section
           style={{

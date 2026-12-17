@@ -247,7 +247,7 @@ export default function PuneWebDevPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <Header />
-      <main style={{ minHeight: "100vh", background: "var(--bg)", paddingTop: "80px" }}>
+      <main style={{ minHeight: "100svh", background: "var(--bg)", paddingTop: "80px" }}>
         {/* Hero Section */}
         <section
           style={{
@@ -439,7 +439,7 @@ export default function PuneWebDevPage() {
                       <span
                         style={{
                           fontFamily: "var(--font-geist-mono)",
-                          fontSize: "0.74rem",
+                          fontSize: "0.75rem",
                           fontWeight: 700,
                           color: pkg.badgeColor,
                           border: `1px solid ${pkg.badgeColor}`,
@@ -596,7 +596,7 @@ export default function PuneWebDevPage() {
               <span
                 style={{
                   fontFamily: "var(--font-geist-mono)",
-                  fontSize: "0.72rem",
+                  fontSize: "0.75rem",
                   color: "var(--accent)",
                   textTransform: "uppercase",
                   fontWeight: 700,

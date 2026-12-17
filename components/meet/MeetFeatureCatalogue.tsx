@@ -215,7 +215,7 @@ export default function MeetFeatureCatalogue() {
               fontFamily: "var(--font-geist-mono)",
               fontSize: "0.85rem",
               color: "var(--text)",
-              boxShadow: "0 2px 8px rgba(0,0,0,0.15)",
+              boxShadow: "0 2px 8px rgba(28, 18, 6,0.15)",
             }}
           >
             <span style={{ color: "#10b981", fontWeight: 700 }}>● {availableCount} available now</span>
@@ -343,7 +343,7 @@ export default function MeetFeatureCatalogue() {
                     <span
                       style={{
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.74rem",
+                        fontSize: "0.75rem",
                         color: "var(--muted)",
                         background: "var(--bg)",
                         padding: "2px 8px",
@@ -412,7 +412,7 @@ export default function MeetFeatureCatalogue() {
                             style={{
                               padding: "12px 20px",
                               fontFamily: "var(--font-geist-mono)",
-                              fontSize: "0.74rem",
+                              fontSize: "0.75rem",
                               color: "var(--muted)",
                               letterSpacing: "0.05em",
                               textTransform: "uppercase",
@@ -426,7 +426,7 @@ export default function MeetFeatureCatalogue() {
                             style={{
                               padding: "12px 16px",
                               fontFamily: "var(--font-geist-mono)",
-                              fontSize: "0.74rem",
+                              fontSize: "0.75rem",
                               color: "var(--muted)",
                               letterSpacing: "0.05em",
                               textTransform: "uppercase",
@@ -440,7 +440,7 @@ export default function MeetFeatureCatalogue() {
                             style={{
                               padding: "12px 12px",
                               fontFamily: "var(--font-geist-mono)",
-                              fontSize: "0.74rem",
+                              fontSize: "0.75rem",
                               color: "var(--muted)",
                               letterSpacing: "0.05em",
                               textTransform: "uppercase",
@@ -455,7 +455,7 @@ export default function MeetFeatureCatalogue() {
                             style={{
                               padding: "12px 12px",
                               fontFamily: "var(--font-geist-mono)",
-                              fontSize: "0.74rem",
+                              fontSize: "0.75rem",
                               color: "var(--muted)",
                               letterSpacing: "0.05em",
                               textTransform: "uppercase",
@@ -470,7 +470,7 @@ export default function MeetFeatureCatalogue() {
                             style={{
                               padding: "12px 12px",
                               fontFamily: "var(--font-geist-mono)",
-                              fontSize: "0.74rem",
+                              fontSize: "0.75rem",
                               color: "var(--muted)",
                               letterSpacing: "0.05em",
                               textTransform: "uppercase",
@@ -841,7 +841,7 @@ export default function MeetFeatureCatalogue() {
               border: "1px solid var(--border)",
               borderRadius: "12px",
               overflow: "hidden",
-              boxShadow: "0 24px 60px rgba(0,0,0,0.6)",
+              boxShadow: "0 24px 60px rgba(28, 18, 6,0.6)",
               display: "flex",
               flexDirection: "column",
             }}
@@ -945,12 +945,12 @@ function StatusBadge({ status }: { status: MeetFeatureStatus }) {
           padding: "3px 9px",
           borderRadius: "999px",
           fontFamily: "var(--font-geist-mono)",
-          fontSize: "0.74rem",
+          fontSize: "0.75rem",
           fontWeight: 600,
           whiteSpace: "nowrap",
         }}
       >
-        <span style={{ fontSize: "0.6rem" }}>●</span>
+        <span style={{ fontSize: "0.75rem" }}>●</span>
         <span>Available now</span>
       </span>
     );
@@ -970,12 +970,12 @@ function StatusBadge({ status }: { status: MeetFeatureStatus }) {
           padding: "3px 9px",
           borderRadius: "999px",
           fontFamily: "var(--font-geist-mono)",
-          fontSize: "0.74rem",
+          fontSize: "0.75rem",
           fontWeight: 600,
           whiteSpace: "nowrap",
         }}
       >
-        <span style={{ fontSize: "0.6rem" }}>●</span>
+        <span style={{ fontSize: "0.75rem" }}>●</span>
         <span>Coming soon</span>
       </span>
     );
@@ -994,12 +994,12 @@ function StatusBadge({ status }: { status: MeetFeatureStatus }) {
         padding: "3px 9px",
         borderRadius: "999px",
         fontFamily: "var(--font-geist-mono)",
-        fontSize: "0.74rem",
+        fontSize: "0.75rem",
         fontWeight: 600,
         whiteSpace: "nowrap",
       }}
     >
-      <span style={{ fontSize: "0.6rem" }}>●</span>
+      <span style={{ fontSize: "0.75rem" }}>●</span>
       <span>On the roadmap</span>
     </span>
   );

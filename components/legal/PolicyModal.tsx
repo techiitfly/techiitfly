@@ -72,7 +72,7 @@ export default function PolicyModal({
           maxHeight: "85vh",
           display: "flex",
           flexDirection: "column",
-          boxShadow: "0 24px 60px rgba(0, 0, 0, 0.35)",
+          boxShadow: "0 24px 60px rgba(28, 18, 6, 0.35)",
           overflow: "hidden",
         }}
       >

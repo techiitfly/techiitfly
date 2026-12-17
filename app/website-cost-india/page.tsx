@@ -178,7 +178,7 @@ export default function WebsiteCostIndiaPage() {
       />
       <Header />
 
-      <main style={{ minHeight: "100vh", background: "var(--bg)", paddingTop: "80px" }}>
+      <main style={{ minHeight: "100svh", background: "var(--bg)", paddingTop: "80px" }}>
         <article style={{ maxWidth: "920px", margin: "0 auto", padding: "48px 24px 80px" }}>
           {/* Breadcrumb Navigation */}
           <nav
@@ -385,7 +385,7 @@ export default function WebsiteCostIndiaPage() {
                   <div
                     style={{
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.74rem",
+                      fontSize: "0.75rem",
                       fontWeight: 700,
                       textTransform: "uppercase",
                       letterSpacing: "0.08em",
@@ -488,7 +488,7 @@ export default function WebsiteCostIndiaPage() {
                           borderRadius: "50%",
                           background: "var(--accent-dim)",
                           color: "var(--accent)",
-                          fontSize: "0.72rem",
+                          fontSize: "0.75rem",
                           fontWeight: 800,
                           flexShrink: 0,
                           marginTop: "2px",
@@ -531,7 +531,7 @@ export default function WebsiteCostIndiaPage() {
                     fontFamily: "var(--font-geist-mono)",
                     letterSpacing: "0.06em",
                     textTransform: "uppercase",
-                    boxShadow: "0 2px 8px rgba(0, 0, 0, 0.25)",
+                    boxShadow: "0 2px 8px rgba(28, 18, 6, 0.25)",
                   }}
                 >
                   Most Popular
@@ -541,7 +541,7 @@ export default function WebsiteCostIndiaPage() {
                   <div
                     style={{
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.74rem",
+                      fontSize: "0.75rem",
                       fontWeight: 700,
                       textTransform: "uppercase",
                       letterSpacing: "0.08em",
@@ -643,7 +643,7 @@ export default function WebsiteCostIndiaPage() {
                           borderRadius: "50%",
                           background: "var(--accent-dim)",
                           color: "var(--accent)",
-                          fontSize: "0.72rem",
+                          fontSize: "0.75rem",
                           fontWeight: 800,
                           flexShrink: 0,
                           marginTop: "2px",
@@ -676,7 +676,7 @@ export default function WebsiteCostIndiaPage() {
                   <div
                     style={{
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.74rem",
+                      fontSize: "0.75rem",
                       fontWeight: 700,
                       textTransform: "uppercase",
                       letterSpacing: "0.08em",
@@ -779,7 +779,7 @@ export default function WebsiteCostIndiaPage() {
                           borderRadius: "50%",
                           background: "var(--accent-dim)",
                           color: "var(--accent)",
-                          fontSize: "0.72rem",
+                          fontSize: "0.75rem",
                           fontWeight: 800,
                           flexShrink: 0,
                           marginTop: "2px",

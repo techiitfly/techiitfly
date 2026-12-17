@@ -328,7 +328,7 @@ export default function MeetFeatureShowcase() {
                       overflow: "hidden",
                       border: "1px solid var(--border)",
                       background: "#0e0d0b",
-                      boxShadow: "0 8px 30px rgba(0, 0, 0, 0.4)",
+                      boxShadow: "0 8px 30px rgba(28, 18, 6, 0.4)",
                       aspectRatio: "16 / 10",
                     }}
                   >

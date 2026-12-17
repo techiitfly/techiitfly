@@ -59,7 +59,7 @@ export default function BlogIndexPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <Header />
-      <main style={{ minHeight: "100vh", background: "var(--bg)", paddingTop: "80px", position: "relative" }}>
+      <main style={{ minHeight: "100svh", background: "var(--bg)", paddingTop: "80px", position: "relative" }}>
         {/* Subtle Ambient Top Glow */}
         <div
           aria-hidden="true"
@@ -97,7 +97,7 @@ export default function BlogIndexPage() {
               background: "var(--surface)",
               border: "1px solid var(--border)",
               marginBottom: "16px",
-              boxShadow: "0 2px 8px rgba(0,0,0,0.06)",
+              boxShadow: "0 2px 8px rgba(28, 18, 6,0.06)",
             }}
           >
             <span

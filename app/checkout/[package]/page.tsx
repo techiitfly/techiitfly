@@ -61,7 +61,7 @@ export default async function CheckoutPage({ params }: PageProps) {
   return (
     <>
       <Header />
-      <main style={{ minHeight: "100vh", paddingTop: "80px", background: "var(--bg)" }}>
+      <main style={{ minHeight: "100svh", paddingTop: "80px", background: "var(--bg)" }}>
         <CheckoutClient packageSlug={slug} />
       </main>
       <Footer />

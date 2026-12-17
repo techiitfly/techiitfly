@@ -76,7 +76,7 @@ export default function MeetOffersStrip() {
             <span
               style={{
                 fontFamily: "var(--font-geist-mono)",
-                fontSize: "0.72rem",
+                fontSize: "0.75rem",
                 fontWeight: 700,
                 color: "var(--accent)",
                 background: "rgba(245, 158, 11, 0.12)",

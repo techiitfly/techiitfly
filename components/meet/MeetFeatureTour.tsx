@@ -230,7 +230,7 @@ export default function MeetFeatureTour() {
                 borderRadius: "6px",
                 padding: "4px 12px",
                 fontFamily: "var(--font-geist-mono)",
-                fontSize: "0.74rem",
+                fontSize: "0.75rem",
                 color: "var(--muted)",
                 textAlign: "center",
                 display: "flex",
@@ -346,7 +346,7 @@ export default function MeetFeatureTour() {
                         fontSize: "0.78rem",
                         fontWeight: 600,
                         fontFamily: "var(--font-geist-sans)",
-                        boxShadow: "0 8px 24px rgba(0,0,0,0.5)",
+                        boxShadow: "0 8px 24px rgba(28, 18, 6,0.5)",
                         zIndex: 30,
                         pointerEvents: "none",
                       }}

@@ -608,7 +608,7 @@ export default function XrayClient() {
         }}
       >
         <span>{score}</span>
-        <span style={{ fontSize: "0.68rem", opacity: 0.9 }}>{text}</span>
+        <span style={{ fontSize: "0.75rem", opacity: 0.9 }}>{text}</span>
       </span>
     );
   };
@@ -957,7 +957,6 @@ export default function XrayClient() {
                         color: "var(--text)",
                         fontFamily: "var(--font-geist-sans)",
                         fontSize: "1rem",
-                        outline: "none",
                         boxSizing: "border-box",
                       }}
                     />
@@ -1041,7 +1040,6 @@ export default function XrayClient() {
                             color: "var(--text)",
                             fontFamily: "var(--font-geist-sans)",
                             fontSize: "1rem",
-                            outline: "none",
                             boxSizing: "border-box",
                           }}
                         />
@@ -1432,7 +1430,7 @@ export default function XrayClient() {
                           background: "var(--surface-2)",
                           borderBottom: "1px solid var(--border)",
                           fontFamily: "var(--font-geist-mono)",
-                          fontSize: "0.74rem",
+                          fontSize: "0.75rem",
                           letterSpacing: "0.05em",
                           textTransform: "uppercase",
                           color: "var(--muted)",
@@ -1491,7 +1489,7 @@ export default function XrayClient() {
                                     style={{
                                       background: "var(--accent)",
                                       color: "var(--primary-btn-text)",
-                                      fontSize: "0.68rem",
+                                      fontSize: "0.75rem",
                                       fontWeight: 800,
                                       padding: "1px 6px",
                                       borderRadius: "999px",
@@ -1503,7 +1501,7 @@ export default function XrayClient() {
                                 )}
                               </div>
                               {site.cachedAt && (
-                                <span style={{ fontSize: "0.72rem", color: "var(--muted)", display: "block" }}>
+                                <span style={{ fontSize: "0.75rem", color: "var(--muted)", display: "block" }}>
                                   Measured {Math.max(1, Math.round((Date.now() - site.cachedAt) / 60000))}m ago
                                 </span>
                               )}
@@ -1537,44 +1535,44 @@ export default function XrayClient() {
                                 <td style={{ padding: "16px" }}>
                                   <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                                     {renderScoreBadge(site.overallScore)}
-                                    {isBestOverall && <span style={{ color: "#22c55e", fontSize: "0.7rem", fontWeight: 800 }}>★ Best</span>}
+                                    {isBestOverall && <span style={{ color: "#22c55e", fontSize: "0.75rem", fontWeight: 800 }}>★ Best</span>}
                                   </div>
                                 </td>
                                 <td style={{ padding: "16px" }}>
                                   <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                                     {renderScoreBadge(site.perfScore)}
-                                    {isBestPerf && <span style={{ color: "#22c55e", fontSize: "0.7rem", fontWeight: 800 }}>★ Best</span>}
+                                    {isBestPerf && <span style={{ color: "#22c55e", fontSize: "0.75rem", fontWeight: 800 }}>★ Best</span>}
                                   </div>
                                 </td>
                                 <td style={{ padding: "16px" }}>
                                   <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                                     {renderScoreBadge(site.seoScore)}
-                                    {isBestSeo && <span style={{ color: "#22c55e", fontSize: "0.7rem", fontWeight: 800 }}>★ Best</span>}
+                                    {isBestSeo && <span style={{ color: "#22c55e", fontSize: "0.75rem", fontWeight: 800 }}>★ Best</span>}
                                   </div>
                                 </td>
                                 <td style={{ padding: "16px" }}>
                                   <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                                     {renderScoreBadge(site.a11yScore)}
-                                    {isBestA11y && <span style={{ color: "#22c55e", fontSize: "0.7rem", fontWeight: 800 }}>★ Best</span>}
+                                    {isBestA11y && <span style={{ color: "#22c55e", fontSize: "0.75rem", fontWeight: 800 }}>★ Best</span>}
                                   </div>
                                 </td>
                                 <td style={{ padding: "16px" }}>
                                   <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                                     {renderScoreBadge(site.bestPracticesScore)}
-                                    {isBestBp && <span style={{ color: "#22c55e", fontSize: "0.7rem", fontWeight: 800 }}>★ Best</span>}
+                                    {isBestBp && <span style={{ color: "#22c55e", fontSize: "0.75rem", fontWeight: 800 }}>★ Best</span>}
                                   </div>
                                 </td>
                                 <td style={{ padding: "16px", fontWeight: 600 }}>
-                                  {site.lcp} {isBestLcp && <span style={{ color: "#22c55e", fontSize: "0.7rem" }}>★</span>}
+                                  {site.lcp} {isBestLcp && <span style={{ color: "#22c55e", fontSize: "0.75rem" }}>★</span>}
                                 </td>
                                 <td style={{ padding: "16px" }}>
-                                  {site.clsDisplay} {isBestCls && <span style={{ color: "#22c55e", fontSize: "0.7rem" }}>★</span>}
+                                  {site.clsDisplay} {isBestCls && <span style={{ color: "#22c55e", fontSize: "0.75rem" }}>★</span>}
                                 </td>
                                 <td style={{ padding: "16px" }}>
-                                  {site.tbt} {isBestTbt && <span style={{ color: "#22c55e", fontSize: "0.7rem" }}>★</span>}
+                                  {site.tbt} {isBestTbt && <span style={{ color: "#22c55e", fontSize: "0.75rem" }}>★</span>}
                                 </td>
                                 <td style={{ padding: "16px" }}>
-                                  {site.pageSize} {isBestSize && <span style={{ color: "#22c55e", fontSize: "0.7rem" }}>★</span>}
+                                  {site.pageSize} {isBestSize && <span style={{ color: "#22c55e", fontSize: "0.75rem" }}>★</span>}
                                 </td>
                                 <td style={{ padding: "16px" }}>{site.requests}</td>
                               </>
@@ -1627,7 +1625,7 @@ export default function XrayClient() {
                               style={{
                                 background: "var(--accent)",
                                 color: "var(--primary-btn-text)",
-                                fontSize: "0.68rem",
+                                fontSize: "0.75rem",
                                 fontWeight: 800,
                                 padding: "2px 6px",
                                 borderRadius: "999px",
@@ -1646,7 +1644,7 @@ export default function XrayClient() {
                             color: "var(--text)",
                             padding: "4px 8px",
                             borderRadius: "6px",
-                            fontSize: "0.74rem",
+                            fontSize: "0.75rem",
                             cursor: "pointer",
                           }}
                         >
@@ -1735,7 +1733,7 @@ export default function XrayClient() {
                       <h4 style={{ margin: 0, fontSize: "1.05rem", fontWeight: 700 }}>
                         Core Scores Comparison
                       </h4>
-                      <span style={{ fontSize: "0.74rem", color: "var(--muted)", fontFamily: "var(--font-geist-mono)" }}>
+                      <span style={{ fontSize: "0.75rem", color: "var(--muted)", fontFamily: "var(--font-geist-mono)" }}>
                         Higher is better (0–100)
                       </span>
                     </div>
@@ -1852,7 +1850,7 @@ export default function XrayClient() {
                       <h4 style={{ margin: 0, fontSize: "1.05rem", fontWeight: 700 }}>
                         Mobile Load Speed (LCP)
                       </h4>
-                      <span style={{ fontSize: "0.74rem", color: "var(--muted)", fontFamily: "var(--font-geist-mono)" }}>
+                      <span style={{ fontSize: "0.75rem", color: "var(--muted)", fontFamily: "var(--font-geist-mono)" }}>
                         Lower is better (seconds)
                       </span>
                     </div>
@@ -2093,7 +2091,7 @@ export default function XrayClient() {
                                   style={{
                                     background: "rgba(34, 197, 94, 0.15)",
                                     color: "#22c55e",
-                                    fontSize: "0.72rem",
+                                    fontSize: "0.75rem",
                                     fontWeight: 700,
                                     padding: "2px 8px",
                                     borderRadius: "999px",
@@ -2146,7 +2144,7 @@ export default function XrayClient() {
                       border: "1px solid var(--border)",
                       color: "var(--muted)",
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.7rem",
+                      fontSize: "0.75rem",
                       fontWeight: 700,
                       padding: "2px 10px",
                       borderRadius: "999px",
@@ -2171,7 +2169,7 @@ export default function XrayClient() {
 
                   <div style={{ display: "flex", gap: "14px", marginBottom: "18px" }}>
                     <div style={{ flex: 1 }}>
-                      <span style={{ fontSize: "0.72rem", fontFamily: "var(--font-geist-mono)", color: "var(--muted)" }}>
+                      <span style={{ fontSize: "0.75rem", fontFamily: "var(--font-geist-mono)", color: "var(--muted)" }}>
                         OFFICIAL TARGET
                       </span>
                       <div style={{ fontSize: "2.2rem", fontWeight: 800, color: "#22c55e", lineHeight: 1, marginTop: "4px" }}>
@@ -2180,7 +2178,7 @@ export default function XrayClient() {
                       <span style={{ fontSize: "0.75rem", color: "var(--muted)" }}>Core Web Vitals</span>
                     </div>
                     <div style={{ flex: 1 }}>
-                      <span style={{ fontSize: "0.72rem", fontFamily: "var(--font-geist-mono)", color: "var(--muted)" }}>
+                      <span style={{ fontSize: "0.75rem", fontFamily: "var(--font-geist-mono)", color: "var(--muted)" }}>
                         SOURCE
                       </span>
                       <div style={{ fontSize: "2.2rem", fontWeight: 800, color: "var(--text)", lineHeight: 1, marginTop: "4px" }}>
@@ -2233,7 +2231,7 @@ export default function XrayClient() {
                       background: "#22c55e",
                       color: "#fff",
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.7rem",
+                      fontSize: "0.75rem",
                       fontWeight: 800,
                       padding: "2px 10px",
                       borderRadius: "999px",
@@ -2258,7 +2256,7 @@ export default function XrayClient() {
 
                   <div style={{ display: "flex", gap: "14px", marginBottom: "18px" }}>
                     <div style={{ flex: 1 }}>
-                      <span style={{ fontSize: "0.72rem", fontFamily: "var(--font-geist-mono)", color: "var(--muted)" }}>
+                      <span style={{ fontSize: "0.75rem", fontFamily: "var(--font-geist-mono)", color: "var(--muted)" }}>
                         PERFORMANCE AIM
                       </span>
                       <div style={{ fontSize: "2.2rem", fontWeight: 800, color: "#22c55e", lineHeight: 1, marginTop: "4px" }}>
@@ -2267,7 +2265,7 @@ export default function XrayClient() {
                       </div>
                     </div>
                     <div style={{ flex: 1 }}>
-                      <span style={{ fontSize: "0.72rem", fontFamily: "var(--font-geist-mono)", color: "var(--muted)" }}>
+                      <span style={{ fontSize: "0.75rem", fontFamily: "var(--font-geist-mono)", color: "var(--muted)" }}>
                         SEO AIM
                       </span>
                       <div style={{ fontSize: "2.2rem", fontWeight: 800, color: "#22c55e", lineHeight: 1, marginTop: "4px" }}>
@@ -2311,7 +2309,7 @@ export default function XrayClient() {
                       paddingTop: "10px",
                       borderTop: "1px dashed rgba(34,197,94,0.25)",
                       fontFamily: "var(--font-geist-sans)",
-                      fontSize: "0.74rem",
+                      fontSize: "0.75rem",
                       color: "var(--muted)",
                       lineHeight: 1.45,
                     }}

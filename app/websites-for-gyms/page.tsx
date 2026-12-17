@@ -252,7 +252,7 @@ export default function WebsitesForGymsPage() {
       {/* Themed Interactive Athletic Scroll Backdrop */}
       <GymScrollBackdrop />
 
-      <main style={{ minHeight: "100vh", background: "transparent", paddingTop: "80px", position: "relative", zIndex: 1 }}>
+      <main style={{ minHeight: "100svh", background: "transparent", paddingTop: "80px", position: "relative", zIndex: 1 }}>
         {/* Hero Section */}
         <section
           style={{
@@ -809,7 +809,7 @@ export default function WebsitesForGymsPage() {
                         background: "var(--accent-dim)",
                         color: "var(--accent)",
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.72rem",
+                        fontSize: "0.75rem",
                         fontWeight: 700,
                         letterSpacing: "0.08em",
                         textTransform: "uppercase",

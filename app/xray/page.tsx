@@ -95,7 +95,7 @@ export default function XrayPage() {
       <Header />
       <main
         style={{
-          minHeight: "100vh",
+          minHeight: "100svh",
           paddingTop: "90px",
           paddingBottom: "80px",
           background: "var(--bg)",

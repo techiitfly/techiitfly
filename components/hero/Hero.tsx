@@ -304,7 +304,7 @@ export default function Hero() {
               border: "1px solid var(--border)",
               borderRadius: "999px",
               marginBottom: "20px",
-              boxShadow: "0 4px 16px rgba(0,0,0,0.12)",
+              boxShadow: "0 4px 16px rgba(28, 18, 6,0.12)",
               zIndex: 10,
               maxWidth: "100%",
               overflowX: "auto",
@@ -339,6 +339,7 @@ export default function Hero() {
                     alignItems: "center",
                     gap: "6px",
                     padding: "6px 14px",
+                    minHeight: "40px",
                     borderRadius: "999px",
                     border: "none",
                     background: isActive ? "var(--surface-2)" : "transparent",
@@ -368,7 +369,7 @@ export default function Hero() {
                       className="hero-slide-badge"
                       style={{
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.68rem",
+                        fontSize: "0.75rem",
                         color: slide.badgeColor,
                         background: "rgba(245,158,11,0.1)",
                         padding: "1px 6px",
@@ -433,7 +434,7 @@ export default function Hero() {
                   borderRadius: "12px",
                   background: "#100E0C",
                   border: "1px solid rgba(255,255,255,0.12)",
-                  boxShadow: "var(--card-shadow), 0 20px 40px rgba(0,0,0,0.4)",
+                  boxShadow: "var(--card-shadow), 0 20px 40px rgba(28, 18, 6,0.4)",
                   transform: "translate3d(-35px, -25px, -60px)",
                   opacity: 0.82,
                   overflow: "hidden",
@@ -455,14 +456,14 @@ export default function Hero() {
                     <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#ef4444" }} />
                     <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#f59e0b" }} />
                     <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#10b981" }} />
-                    <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.65rem", color: "var(--muted)", marginLeft: "6px" }}>
+                    <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--muted)", marginLeft: "6px" }}>
                       {nextSlide.domain}
                     </span>
                   </div>
                   <span
                     style={{
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.62rem",
+                      fontSize: "0.75rem",
                       color: nextSlide.badgeColor,
                       background: "rgba(255,255,255,0.06)",
                       padding: "2px 8px",
@@ -500,7 +501,7 @@ export default function Hero() {
                   borderRadius: "12px",
                   background: "#100E0C",
                   border: "1.5px solid var(--accent)",
-                  boxShadow: "0 25px 60px rgba(0,0,0,0.6), 0 0 25px rgba(245,158,11,0.18)",
+                  boxShadow: "0 25px 60px rgba(28, 18, 6,0.6), 0 0 25px rgba(245,158,11,0.18)",
                   transform: "translate3d(0px, 0px, 10px)",
                   opacity: 1,
                   overflow: "hidden",
@@ -529,7 +530,7 @@ export default function Hero() {
                       aria-label={`Visit ${current.name} at ${current.domain} (opens in new tab)`}
                       style={{
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.65rem",
+                        fontSize: "0.75rem",
                         color: "#f3eee6",
                         marginLeft: "6px",
                         display: "flex",
@@ -554,7 +555,7 @@ export default function Hero() {
                       className="hero-visit-site-link"
                       style={{
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.62rem",
+                        fontSize: "0.75rem",
                         color: "var(--muted)",
                         textDecoration: "underline",
                         textUnderlineOffset: "2px",
@@ -566,7 +567,7 @@ export default function Hero() {
                     <span
                       style={{
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.62rem",
+                        fontSize: "0.75rem",
                         color: current.badgeColor,
                         background: "rgba(245,158,11,0.12)",
                         padding: "2px 8px",
@@ -620,7 +621,7 @@ export default function Hero() {
                   borderRadius: "18px",
                   background: "#100E0C",
                   border: "2px solid rgba(255,255,255,0.18)",
-                  boxShadow: "0 30px 60px rgba(0,0,0,0.75), 0 0 20px rgba(0,0,0,0.5)",
+                  boxShadow: "0 30px 60px rgba(28, 18, 6,0.75), 0 0 20px rgba(28, 18, 6,0.5)",
                   transform: "translate3d(35px, 35px, 70px)",
                   overflow: "hidden",
                   zIndex: 3,
@@ -687,7 +688,7 @@ export default function Hero() {
                 justifyContent: "center",
                 cursor: "pointer",
                 zIndex: 12,
-                boxShadow: "0 4px 14px rgba(0,0,0,0.3)",
+                boxShadow: "0 4px 14px rgba(28, 18, 6,0.3)",
                 transition: "all 0.15s ease",
               }}
             >
@@ -716,7 +717,7 @@ export default function Hero() {
                 justifyContent: "center",
                 cursor: "pointer",
                 zIndex: 12,
-                boxShadow: "0 4px 14px rgba(0,0,0,0.3)",
+                boxShadow: "0 4px 14px rgba(28, 18, 6,0.3)",
                 transition: "all 0.15s ease",
               }}
             >

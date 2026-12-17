@@ -309,7 +309,7 @@ function ActiveGallery({
                 style={{
                   fontFamily: "var(--font-geist-mono)",
                   fontSize: "0.78rem",
-                  padding: "5px 14px",
+                  padding: "9px 16px",
                   borderRadius: "999px",
                   border: "none",
                   cursor: "pointer",
@@ -329,7 +329,7 @@ function ActiveGallery({
               style={{
                 fontFamily: "var(--font-geist-mono)",
                 fontSize: "0.78rem",
-                padding: "5px 14px",
+                padding: "9px 16px",
                 borderRadius: "999px",
                 border: "none",
                 cursor: "pointer",
@@ -349,7 +349,7 @@ function ActiveGallery({
                 style={{
                   fontFamily: "var(--font-geist-mono)",
                   fontSize: "0.78rem",
-                  padding: "5px 14px",
+                  padding: "9px 16px",
                   borderRadius: "999px",
                   border: "none",
                   cursor: "pointer",
@@ -391,7 +391,7 @@ function ActiveGallery({
                 onClick={() => firstIdx !== -1 && handleSelectTab(firstIdx)}
                 style={{
                   fontFamily: "var(--font-geist-mono)",
-                  fontSize: "0.74rem",
+                  fontSize: "0.75rem",
                   textTransform: "uppercase",
                   letterSpacing: "0.06em",
                   padding: "5px 12px",
@@ -595,7 +595,7 @@ function ActiveGallery({
             <span
               style={{
                 fontFamily: "var(--font-geist-mono)",
-                fontSize: "0.72rem",
+                fontSize: "0.75rem",
                 color: "var(--accent)",
                 textTransform: "uppercase",
                 letterSpacing: "0.06em",
@@ -769,7 +769,7 @@ function ActiveGallery({
                     onClick={() => setLightboxDevice("desktop")}
                     style={{
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.72rem",
+                      fontSize: "0.75rem",
                       padding: "4px 10px",
                       borderRadius: "999px",
                       border: "none",
@@ -786,7 +786,7 @@ function ActiveGallery({
                     onClick={() => setLightboxDevice("mobile")}
                     style={{
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.72rem",
+                      fontSize: "0.75rem",
                       padding: "4px 10px",
                       borderRadius: "999px",
                       border: "none",
@@ -879,7 +879,7 @@ function ActiveGallery({
                 borderRadius: "14px",
                 border: "1px solid rgba(255, 255, 255, 0.15)",
                 overflow: "hidden",
-                boxShadow: "0 25px 60px rgba(0,0,0,0.8)",
+                boxShadow: "0 25px 60px rgba(28, 18, 6,0.8)",
                 alignSelf: "flex-start",
               }}
             >
@@ -948,7 +948,7 @@ function BrowserFrame({
         borderRadius: "14px",
         background: "#100E0C",
         border: "1px solid rgba(255, 255, 255, 0.14)",
-        boxShadow: "0 20px 45px rgba(0, 0, 0, 0.55), 0 0 20px rgba(0, 0, 0, 0.4)",
+        boxShadow: "0 20px 45px rgba(28, 18, 6, 0.55), 0 0 20px rgba(28, 18, 6, 0.4)",
         overflow: "hidden",
         position: "relative",
         transition: "border-color 0.2s ease, box-shadow 0.2s ease",
@@ -989,7 +989,7 @@ function BrowserFrame({
             <span
               style={{
                 fontFamily: "var(--font-geist-mono)",
-                fontSize: "0.68rem",
+                fontSize: "0.75rem",
                 color: "#e2ddd5",
                 whiteSpace: "nowrap",
                 overflow: "hidden",
@@ -1008,7 +1008,7 @@ function BrowserFrame({
           title="Click to expand full page"
           style={{
             fontFamily: "var(--font-geist-mono)",
-            fontSize: "0.68rem",
+            fontSize: "0.75rem",
             color: "var(--muted)",
             background: "transparent",
             border: "none",
@@ -1099,7 +1099,7 @@ function BrowserFrame({
             padding: "4px 10px",
             borderRadius: "999px",
             fontFamily: "var(--font-geist-mono)",
-            fontSize: "0.68rem",
+            fontSize: "0.75rem",
             opacity: isHovered ? 0 : 0.88,
             pointerEvents: "none",
             transition: "opacity 0.25s ease",
@@ -1163,7 +1163,7 @@ function PhoneFrame({
         borderRadius: "26px",
         background: "#100E0C",
         border: "2px solid rgba(255, 255, 255, 0.18)",
-        boxShadow: "0 25px 60px rgba(0, 0, 0, 0.75), 0 0 25px rgba(0, 0, 0, 0.5)",
+        boxShadow: "0 25px 60px rgba(28, 18, 6, 0.75), 0 0 25px rgba(28, 18, 6, 0.5)",
         overflow: "hidden",
         position: "relative",
       }}
@@ -1269,7 +1269,7 @@ function PhoneFrame({
             padding: "3px 9px",
             borderRadius: "999px",
             fontFamily: "var(--font-geist-mono)",
-            fontSize: "0.62rem",
+            fontSize: "0.75rem",
             opacity: isHovered ? 0 : 0.88,
             pointerEvents: "none",
             transition: "opacity 0.25s ease",

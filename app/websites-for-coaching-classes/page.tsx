@@ -125,7 +125,7 @@ export default function CoachingClassesPage() {
       <Header />
       {/* Themed background backdrop for Coaching & Education */}
       <CoachingScrollBackdrop />
-      <main style={{ minHeight: "100vh", background: "transparent", paddingTop: "80px", position: "relative", zIndex: 1 }}>
+      <main style={{ minHeight: "100svh", background: "transparent", paddingTop: "80px", position: "relative", zIndex: 1 }}>
         {/* Hero */}
         <section
           style={{
@@ -282,7 +282,7 @@ export default function CoachingClassesPage() {
             }}
           >
             <div>
-              <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.72rem", color: "var(--accent)", textTransform: "uppercase", fontWeight: 700 }}>
+              <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--accent)", textTransform: "uppercase", fontWeight: 700 }}>
                 CUSTOM PLATFORMS &amp; LIVE CLASSROOM SOFTWARE
               </span>
               <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.95rem", color: "var(--text)", margin: "4px 0 0", fontWeight: 500 }}>

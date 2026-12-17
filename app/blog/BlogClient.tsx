@@ -233,7 +233,7 @@ function BlogListDisplay({ posts, selectedCategory }: BlogListProps) {
                   borderRadius: "18px",
                   padding: "32px 32px",
                   transition: "border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease",
-                  boxShadow: "0 4px 20px rgba(0,0,0,0.1)",
+                  boxShadow: "0 4px 20px rgba(28, 18, 6,0.1)",
                   overflow: "hidden",
                 }}
               >
@@ -265,7 +265,7 @@ function BlogListDisplay({ posts, selectedCategory }: BlogListProps) {
                       <span
                         style={{
                           fontFamily: "var(--font-geist-mono)",
-                          fontSize: "0.72rem",
+                          fontSize: "0.75rem",
                           fontWeight: 600,
                           color: "var(--text)",
                           background: "var(--surface-2)",
@@ -284,7 +284,7 @@ function BlogListDisplay({ posts, selectedCategory }: BlogListProps) {
                         alignItems: "center",
                         gap: "6px",
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.72rem",
+                        fontSize: "0.75rem",
                         fontWeight: 700,
                         color: tag.color,
                         background: tag.bg,
@@ -380,7 +380,7 @@ function BlogListDisplay({ posts, selectedCategory }: BlogListProps) {
                         justifyContent: "center",
                         color: "#fff",
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.68rem",
+                        fontSize: "0.75rem",
                         fontWeight: 700,
                       }}
                     >

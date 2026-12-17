@@ -247,7 +247,7 @@ export default async function BlogPostPage({
         />
       )}
       <Header />
-      <main style={{ minHeight: "100vh", background: "var(--bg)", paddingTop: "80px", position: "relative" }}>
+      <main style={{ minHeight: "100svh", background: "var(--bg)", paddingTop: "80px", position: "relative" }}>
         {/* Subtle Ambient Radial Glow */}
         <div
           aria-hidden="true"
@@ -320,7 +320,7 @@ export default async function BlogPostPage({
                   display: "inline-flex",
                   alignItems: "center",
                   fontFamily: "var(--font-geist-mono)",
-                  fontSize: "0.74rem",
+                  fontSize: "0.75rem",
                   fontWeight: 600,
                   color: "var(--text)",
                   background: "var(--surface-2)",
@@ -339,7 +339,7 @@ export default async function BlogPostPage({
                 alignItems: "center",
                 gap: "6px",
                 fontFamily: "var(--font-geist-mono)",
-                fontSize: "0.74rem",
+                fontSize: "0.75rem",
                 fontWeight: 700,
                 color: tag.color,
                 background: tag.bg,
@@ -460,14 +460,14 @@ export default async function BlogPostPage({
               borderRadius: "0 14px 14px 0",
               padding: "20px 24px",
               marginBottom: "36px",
-              boxShadow: "0 4px 16px rgba(0,0,0,0.08)",
+              boxShadow: "0 4px 16px rgba(28, 18, 6,0.08)",
             }}
           >
             <span
               style={{
                 display: "block",
                 fontFamily: "var(--font-geist-mono)",
-                fontSize: "0.72rem",
+                fontSize: "0.75rem",
                 color: tag.color,
                 fontWeight: 700,
                 letterSpacing: "0.08em",
@@ -573,7 +573,7 @@ export default async function BlogPostPage({
                           background: "var(--surface)",
                           border: "1px solid var(--border)",
                           borderRadius: "16px",
-                          boxShadow: "0 8px 30px rgba(0,0,0,0.16)",
+                          boxShadow: "0 8px 30px rgba(28, 18, 6,0.16)",
                         }}
                       >
                         <video
@@ -701,7 +701,7 @@ export default async function BlogPostPage({
                       borderRadius: "14px",
                       border: "1px solid var(--border)",
                       background: "var(--surface)",
-                      boxShadow: "0 8px 30px rgba(0,0,0,0.14)",
+                      boxShadow: "0 8px 30px rgba(28, 18, 6,0.14)",
                       WebkitOverflowScrolling: "touch",
                     }}
                   >
@@ -756,7 +756,7 @@ export default async function BlogPostPage({
                       borderRadius: "0 12px 12px 0",
                       fontStyle: "italic",
                       color: "var(--text)",
-                      boxShadow: "0 2px 12px rgba(0,0,0,0.06)",
+                      boxShadow: "0 2px 12px rgba(28, 18, 6,0.06)",
                     }}
                     {...props}
                   />
@@ -822,13 +822,13 @@ export default async function BlogPostPage({
                 display: "flex",
                 flexDirection: "column",
                 gap: "12px",
-                boxShadow: "0 6px 24px rgba(0,0,0,0.08)",
+                boxShadow: "0 6px 24px rgba(28, 18, 6,0.08)",
               }}
             >
               <span
                 style={{
                   fontFamily: "var(--font-geist-mono)",
-                  fontSize: "0.74rem",
+                  fontSize: "0.75rem",
                   color: "var(--accent)",
                   fontWeight: 700,
                   textTransform: "uppercase",
@@ -958,7 +958,7 @@ export default async function BlogPostPage({
               border: "1px solid var(--border)",
               borderRadius: "18px",
               textAlign: "center",
-              boxShadow: "0 8px 32px rgba(0,0,0,0.12)",
+              boxShadow: "0 8px 32px rgba(28, 18, 6,0.12)",
             }}
           >
             <span className="section-label">7-DAY CUSTOM WEBSITES · GLOBAL STUDIO</span>

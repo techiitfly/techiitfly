@@ -102,7 +102,7 @@ export default function MeetCustomiseSection() {
                   fontFamily: "var(--font-geist-sans)",
                   fontSize: "0.88rem",
                   color: "var(--text)",
-                  boxShadow: "0 2px 8px rgba(0,0,0,0.06)",
+                  boxShadow: "0 2px 8px rgba(28, 18, 6,0.06)",
                 }}
               >
                 ✦ {item}

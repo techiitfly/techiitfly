@@ -77,7 +77,7 @@ export default function IndustryLanding({ config }: { config: IndustryLandingCon
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Header />
-      <main style={{ minHeight: "100vh", paddingTop: "80px" }}>
+      <main style={{ minHeight: "100svh", paddingTop: "80px" }}>
         <section style={{ padding: "80px 24px 48px", maxWidth: "1140px", margin: "0 auto", textAlign: "center" }}>
           <span className="section-label">{config.label}</span>
           <h1 style={{ fontFamily: serif, fontSize: "clamp(2.5rem, 5.5vw, 4.4rem)", fontWeight: 400, lineHeight: 1.1, color: "var(--text)", marginTop: "12px", marginBottom: "18px" }}>

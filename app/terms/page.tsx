@@ -73,7 +73,7 @@ export default function TermsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <Header />
-      <main style={{ minHeight: "100vh", paddingTop: "80px", background: "var(--bg)" }}>
+      <main style={{ minHeight: "100svh", paddingTop: "80px", background: "var(--bg)" }}>
         <TermsClient />
       </main>
       <Footer />

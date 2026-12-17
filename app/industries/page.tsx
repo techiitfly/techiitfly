@@ -60,7 +60,7 @@ export default function IndustriesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <Header />
-      <main style={{ minHeight: "100vh", background: "var(--bg)", paddingTop: "80px", position: "relative" }}>
+      <main style={{ minHeight: "100svh", background: "var(--bg)", paddingTop: "80px", position: "relative" }}>
         {/* Subtle Ambient Radial Glow */}
         <div
           aria-hidden="true"
@@ -191,7 +191,7 @@ export default function IndustriesPage() {
                   padding: "32px 28px",
                   textDecoration: "none",
                   transition: "all 0.2s ease",
-                  boxShadow: "0 4px 20px rgba(0,0,0,0.06)",
+                  boxShadow: "0 4px 20px rgba(28, 18, 6,0.06)",
                   position: "relative",
                   overflow: "hidden",
                 }}
@@ -387,7 +387,7 @@ export default function IndustriesPage() {
                       alignItems: "center",
                       gap: "6px",
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.72rem",
+                      fontSize: "0.75rem",
                       fontWeight: 700,
                       color:
                         industry.id === "yoga-wellness"

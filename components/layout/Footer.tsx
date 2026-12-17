@@ -84,7 +84,7 @@ export default function Footer() {
           <span
             style={{
               fontFamily: "var(--font-geist-mono)",
-              fontSize: "0.72rem",
+              fontSize: "0.75rem",
               fontWeight: 700,
               color: "var(--accent)",
               letterSpacing: "0.1em",
@@ -194,7 +194,7 @@ export default function Footer() {
           <span
             style={{
               fontFamily: "var(--font-geist-mono)",
-              fontSize: "0.72rem",
+              fontSize: "0.75rem",
               fontWeight: 700,
               color: "var(--accent)",
               letterSpacing: "0.1em",
@@ -220,7 +220,7 @@ export default function Footer() {
           <span
             style={{
               fontFamily: "var(--font-geist-mono)",
-              fontSize: "0.72rem",
+              fontSize: "0.75rem",
               fontWeight: 700,
               color: "var(--accent)",
               letterSpacing: "0.1em",
@@ -252,7 +252,7 @@ export default function Footer() {
           <span
             style={{
               fontFamily: "var(--font-geist-mono)",
-              fontSize: "0.72rem",
+              fontSize: "0.75rem",
               fontWeight: 700,
               color: "var(--accent)",
               letterSpacing: "0.1em",
@@ -303,7 +303,7 @@ export default function Footer() {
           >
             Instagram
           </a>
-          <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.74rem", color: "var(--muted)", marginTop: "4px" }}>
+          <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--muted)", marginTop: "4px" }}>
             ● {SITE.replyHours}
           </span>
         </div>

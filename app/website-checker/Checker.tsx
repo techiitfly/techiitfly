@@ -144,6 +144,7 @@ export default function Checker() {
               <a className={css.primary} href={getWhatsAppUrl(waText)} target="_blank" rel="noopener noreferrer">Ask us to take a look (free)</a>
               <Link className={css.secondary} href="/contact">Contact page</Link>
             </div>
+            <p className={css.small}>We reply within 24 hours and tell you honestly what we see.</p>
           </>
         )}
       </div>

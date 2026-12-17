@@ -226,7 +226,7 @@ export default function EcommercePunePage() {
       <Header />
       {/* Themed background backdrop for Ecommerce */}
       <EcommerceScrollBackdrop />
-      <main style={{ minHeight: "100vh", background: "transparent", paddingTop: "80px", position: "relative", zIndex: 1 }}>
+      <main style={{ minHeight: "100svh", background: "transparent", paddingTop: "80px", position: "relative", zIndex: 1 }}>
         {/* Hero Section */}
         <section
           style={{
@@ -364,7 +364,7 @@ export default function EcommercePunePage() {
                 border: "1.5px solid var(--accent)",
                 borderRadius: "14px",
                 padding: "36px 32px",
-                boxShadow: "0 8px 30px rgba(0, 0, 0, 0.15)",
+                boxShadow: "0 8px 30px rgba(28, 18, 6, 0.15)",
                 position: "relative",
               }}
             >
@@ -384,7 +384,7 @@ export default function EcommercePunePage() {
                   <span
                     style={{
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.74rem",
+                      fontSize: "0.75rem",
                       fontWeight: 700,
                       color: "var(--accent)",
                       border: "1px solid var(--accent)",

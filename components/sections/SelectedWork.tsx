@@ -140,7 +140,7 @@ export default function SelectedWork() {
                     <span
                       style={{
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.72rem",
+                        fontSize: "0.75rem",
                         fontWeight: 700,
                         color: "var(--accent)",
                         letterSpacing: "0.06em",
@@ -168,7 +168,7 @@ export default function SelectedWork() {
                     <span
                       style={{
                         fontFamily: "var(--font-geist-mono)",
-                        fontSize: "0.72rem",
+                        fontSize: "0.75rem",
                         fontWeight: 700,
                         color: "var(--accent)",
                         letterSpacing: "0.06em",
@@ -197,7 +197,7 @@ export default function SelectedWork() {
                       <span
                         style={{
                           fontFamily: "var(--font-geist-mono)",
-                          fontSize: "0.72rem",
+                          fontSize: "0.75rem",
                           fontWeight: 700,
                           color: "var(--accent)",
                           letterSpacing: "0.06em",

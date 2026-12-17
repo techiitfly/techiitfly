@@ -28,7 +28,7 @@ export default function ConsultationBand() {
           style={{
             borderRadius: "var(--radius-lg)",
             padding: "44px 36px",
-            boxShadow: "0 14px 40px rgba(0,0,0,0.15)",
+            boxShadow: "0 14px 40px rgba(28, 18, 6,0.15)",
           }}
         >
           {/* Eyebrow */}
@@ -137,7 +137,7 @@ export default function ConsultationBand() {
                   fontSize: "1rem",
                   fontWeight: 700,
                   textDecoration: "none",
-                  boxShadow: "0 6px 20px rgba(0,0,0,0.18)",
+                  boxShadow: "0 6px 20px rgba(28, 18, 6,0.18)",
                   transition: "transform 0.15s ease, box-shadow 0.15s ease",
                 }}
               >

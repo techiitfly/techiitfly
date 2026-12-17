@@ -165,7 +165,7 @@ export default function WebsiteMaintenanceServicesPage() {
       />
       <Header />
 
-      <main style={{ minHeight: "100vh", background: "var(--bg)", paddingTop: "80px" }}>
+      <main style={{ minHeight: "100svh", background: "var(--bg)", paddingTop: "80px" }}>
         <article style={{ maxWidth: "920px", margin: "0 auto", padding: "48px 24px 80px" }}>
           {/* Breadcrumb Navigation */}
           <nav

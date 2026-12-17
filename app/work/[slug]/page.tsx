@@ -126,7 +126,7 @@ export default async function CaseStudyPage({
       <main
         style={{
           background: "var(--bg)",
-          minHeight: "100vh",
+          minHeight: "100svh",
           paddingTop: "100px",
           paddingBottom: "80px",
         }}
@@ -159,7 +159,7 @@ export default async function CaseStudyPage({
                   alignItems: "center",
                   gap: "5px",
                   fontFamily: "var(--font-geist-mono)",
-                  fontSize: "0.72rem",
+                  fontSize: "0.75rem",
                   color: "#34d399",
                   background: "rgba(16,185,129,0.12)",
                   border: "1px solid rgba(16,185,129,0.25)",

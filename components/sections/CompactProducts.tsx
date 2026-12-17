@@ -96,7 +96,7 @@ export default function CompactProducts() {
                   padding: "4px 10px",
                   borderRadius: "4px",
                   fontFamily: "var(--font-geist-mono)",
-                  fontSize: "0.72rem",
+                  fontSize: "0.75rem",
                   fontWeight: 700,
                   letterSpacing: "0.06em",
                   textTransform: "uppercase",

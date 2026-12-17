@@ -140,7 +140,7 @@ export default function WebsitesForDentistsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <Header />
-      <main style={{ minHeight: "100vh", background: "var(--bg)", paddingTop: "80px", position: "relative" }}>
+      <main style={{ minHeight: "100svh", background: "var(--bg)", paddingTop: "80px", position: "relative" }}>
         {/* Scroll-Driven Dynamic Mouth & Jaw Background */}
         <DentalScrollBackdrop />
 
@@ -288,7 +288,7 @@ export default function WebsitesForDentistsPage() {
               maxWidth: "820px",
               margin: "0 auto",
               textAlign: "left",
-              boxShadow: "0 16px 40px rgba(0,0,0,0.18)",
+              boxShadow: "0 16px 40px rgba(28, 18, 6,0.18)",
             }}
           >
             {/* Banner image showing modern clinic interior */}
@@ -311,7 +311,7 @@ export default function WebsitesForDentistsPage() {
                 style={{
                   position: "absolute",
                   inset: 0,
-                  background: "linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.2) 60%, transparent 100%)",
+                  background: "linear-gradient(to top, rgba(28,18,6,0.85) 0%, rgba(28,18,6,0.66) 18%, rgba(28,18,6,0.44) 38%, rgba(28,18,6,0.24) 58%, rgba(28,18,6,0.09) 80%, transparent 100%)",
                 }}
               />
               <div
@@ -328,16 +328,16 @@ export default function WebsitesForDentistsPage() {
                 }}
               >
                 <div>
-                  <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.72rem", color: "var(--accent)", fontWeight: 700, textTransform: "uppercase", background: "rgba(0,0,0,0.6)", padding: "3px 8px", borderRadius: "4px" }}>
+                  <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--accent)", fontWeight: 700, textTransform: "uppercase", background: "rgba(0,0,0,0.6)", padding: "3px 8px", borderRadius: "4px" }}>
                     PATIENT VIEW PREVIEW
                   </span>
-                  <h3 style={{ fontFamily: "var(--font-instrument-serif)", fontSize: "1.8rem", color: "#fff", margin: "4px 0 0", textShadow: "0 2px 4px rgba(0,0,0,0.5)" }}>
+                  <h3 style={{ fontFamily: "var(--font-instrument-serif)", fontSize: "1.8rem", color: "#fff", margin: "4px 0 0", textShadow: "0 2px 4px rgba(28, 18, 6,0.5)" }}>
                     Your Dental Clinic &amp; Implant Center
                   </h3>
                 </div>
-                <div style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: "rgba(16,185,129,0.9)", borderRadius: "999px", padding: "4px 12px", boxShadow: "0 2px 8px rgba(0,0,0,0.3)" }}>
+                <div style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: "rgba(16,185,129,0.9)", borderRadius: "999px", padding: "4px 12px", boxShadow: "0 2px 8px rgba(28, 18, 6,0.3)" }}>
                   <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#fff" }} />
-                  <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.74rem", color: "#fff", fontWeight: 700 }}>
+                  <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "#fff", fontWeight: 700 }}>
                     OPEN TODAY: 10 AM – 8:30 PM
                   </span>
                 </div>
@@ -354,20 +354,20 @@ export default function WebsitesForDentistsPage() {
                   <span style={{ color: "var(--accent)", fontSize: "1.2rem" }}>📍</span>
                   <div>
                     <div style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.85rem", fontWeight: 600, color: "var(--text)" }}>Your City / Neighborhood</div>
-                    <div style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.72rem", color: "var(--muted)" }}>1-Tap Google Maps Navigation</div>
+                    <div style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--muted)" }}>1-Tap Google Maps Navigation</div>
                   </div>
                 </div>
                 <div style={{ background: "var(--bg)", border: "1px solid var(--border)", borderRadius: "10px", padding: "12px 16px", display: "flex", alignItems: "center", gap: "10px" }}>
                   <span style={{ color: "var(--accent)", fontSize: "1.2rem" }}>💬</span>
                   <div>
                     <div style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.85rem", fontWeight: 600, color: "var(--text)" }}>Direct WhatsApp Booking</div>
-                    <div style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.72rem", color: "var(--muted)" }}>Pre-filled Treatment Enquiries</div>
+                    <div style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--muted)" }}>Pre-filled Treatment Enquiries</div>
                   </div>
                 </div>
               </div>
 
               <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", alignItems: "center" }}>
-                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.74rem", color: "var(--muted)", fontWeight: 600 }}>TREATMENTS:</span>
+                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--muted)", fontWeight: 600 }}>TREATMENTS:</span>
                 {["Single-Sitting RCT", "Clear Aligners", "Dental Implants", "Teeth Whitening", "Kids Dentistry"].map((t) => (
                   <span key={t} style={{ background: "var(--surface-2)", border: "1px solid var(--border)", borderRadius: "6px", padding: "4px 10px", fontFamily: "var(--font-geist-sans)", fontSize: "0.8rem", color: "var(--text)" }}>
                     {t}
@@ -460,7 +460,7 @@ export default function WebsitesForDentistsPage() {
                 />
               </div>
               <div style={{ padding: "20px 20px 24px", display: "flex", flexDirection: "column", gap: "8px" }}>
-                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.72rem", color: "var(--accent)", fontWeight: 700 }}>
+                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--accent)", fontWeight: 700 }}>
                   CLINIC AMBIENCE
                 </span>
                 <h3 style={{ fontFamily: "var(--font-instrument-serif)", fontSize: "1.55rem", color: "var(--text)", margin: 0 }}>
@@ -492,7 +492,7 @@ export default function WebsitesForDentistsPage() {
                 />
               </div>
               <div style={{ padding: "20px 20px 24px", display: "flex", flexDirection: "column", gap: "8px" }}>
-                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.72rem", color: "var(--accent)", fontWeight: 700 }}>
+                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--accent)", fontWeight: 700 }}>
                   PATIENT CONFIDENCE
                 </span>
                 <h3 style={{ fontFamily: "var(--font-instrument-serif)", fontSize: "1.55rem", color: "var(--text)", margin: 0 }}>
@@ -524,7 +524,7 @@ export default function WebsitesForDentistsPage() {
                 />
               </div>
               <div style={{ padding: "20px 20px 24px", display: "flex", flexDirection: "column", gap: "8px" }}>
-                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.72rem", color: "var(--accent)", fontWeight: 700 }}>
+                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--accent)", fontWeight: 700 }}>
                   HIGH-VALUE TREATMENTS
                 </span>
                 <h3 style={{ fontFamily: "var(--font-instrument-serif)", fontSize: "1.55rem", color: "var(--text)", margin: 0 }}>
@@ -556,7 +556,7 @@ export default function WebsitesForDentistsPage() {
                 />
               </div>
               <div style={{ padding: "20px 20px 24px", display: "flex", flexDirection: "column", gap: "8px" }}>
-                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.72rem", color: "var(--accent)", fontWeight: 700 }}>
+                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--accent)", fontWeight: 700 }}>
                   ANXIETY REDUCTION
                 </span>
                 <h3 style={{ fontFamily: "var(--font-instrument-serif)", fontSize: "1.55rem", color: "var(--text)", margin: 0 }}>
@@ -611,7 +611,7 @@ export default function WebsitesForDentistsPage() {
                   gap: "10px",
                 }}
               >
-                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.72rem", color: "var(--accent)", fontWeight: 700, letterSpacing: "0.06em" }}>
+                <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--accent)", fontWeight: 700, letterSpacing: "0.06em" }}>
                   {item.badge}
                 </span>
                 <h3 style={{ fontFamily: "var(--font-instrument-serif)", fontSize: "1.6rem", color: "var(--text)", margin: 0, lineHeight: 1.2 }}>
@@ -683,7 +683,7 @@ export default function WebsitesForDentistsPage() {
                     gap: "8px",
                   }}
                 >
-                  <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.74rem", color: "var(--accent)", fontWeight: 700 }}>
+                  <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "0.75rem", color: "var(--accent)", fontWeight: 700 }}>
                     INCLUDED IN PACKAGE
                   </span>
                   <h3 style={{ fontFamily: "var(--font-instrument-serif)", fontSize: "1.55rem", color: "var(--text)", margin: 0 }}>
@@ -739,7 +739,7 @@ export default function WebsitesForDentistsPage() {
               maxWidth: "760px",
               margin: "0 auto 60px",
               textAlign: "center",
-              boxShadow: "0 8px 24px rgba(0,0,0,0.08)",
+              boxShadow: "0 8px 24px rgba(28, 18, 6,0.08)",
             }}
           >
             <div style={{ display: "inline-block", padding: "4px 14px", borderRadius: "999px", background: "var(--surface-2)", border: "1px solid var(--border)", marginBottom: "16px" }}>

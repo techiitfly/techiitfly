@@ -204,7 +204,7 @@ export default function ServicesSection() {
                     background: "var(--accent)",
                     color: "var(--primary-btn-text)",
                     fontFamily: "var(--font-geist-mono)",
-                    fontSize: "0.7rem",
+                    fontSize: "0.75rem",
                     fontWeight: 700,
                     letterSpacing: "0.08em",
                     textTransform: "uppercase",

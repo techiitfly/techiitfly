@@ -172,7 +172,7 @@ export default function WebsitesForEcommercePage() {
       <EcommerceScrollBackdrop />
       <main
         style={{
-          minHeight: "100vh",
+          minHeight: "100svh",
           background: "transparent",
           paddingTop: "80px",
           position: "relative",
@@ -367,7 +367,7 @@ export default function WebsitesForEcommercePage() {
                   <div
                     style={{
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.72rem",
+                      fontSize: "0.75rem",
                       letterSpacing: "0.08em",
                       color: "var(--accent)",
                       marginBottom: "12px",

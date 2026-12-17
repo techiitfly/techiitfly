@@ -109,7 +109,7 @@ function EmptyPhotoSlot({
       <code
         style={{
           fontFamily: "var(--font-geist-mono)",
-          fontSize: "0.74rem",
+          fontSize: "0.75rem",
           color: "var(--yoga-muted)",
           background: "var(--yoga-surface)",
           padding: "3px 8px",
@@ -283,7 +283,7 @@ export default function YogaSchoolsPage() {
         {/* Fixed Sticky Background: Meditating Yogi in Dhyan Mudra + Scroll-Accelerated Rotating Sacred Mandala */}
         <YogaFixedZenBackdrop />
 
-        <main style={{ minHeight: "100vh", paddingTop: "80px", position: "relative", zIndex: 1 }}>
+        <main style={{ minHeight: "100svh", paddingTop: "80px", position: "relative", zIndex: 1 }}>
           {/* Subtle Ambient Sage Radial Gradient (Zero Yellow/Saffron glare) */}
           <div
             aria-hidden="true"
@@ -666,7 +666,7 @@ export default function YogaSchoolsPage() {
                       alignItems: "center",
                       gap: "8px",
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.74rem",
+                      fontSize: "0.75rem",
                       color: "var(--yoga-saffron)",
                       fontWeight: 700,
                       textTransform: "uppercase",
@@ -778,7 +778,7 @@ export default function YogaSchoolsPage() {
                       alignItems: "center",
                       gap: "8px",
                       fontFamily: "var(--font-geist-mono)",
-                      fontSize: "0.74rem",
+                      fontSize: "0.75rem",
                       color: "var(--yoga-saffron)",
                       fontWeight: 700,
                       textTransform: "uppercase",

@@ -167,6 +167,7 @@ export default function Calculator() {
         <a className={css.primary} href={getWhatsAppUrl(summary)} target="_blank" rel="noopener noreferrer">
           Get a fixed quote on WhatsApp
         </a>
+        <p className={css.reply}>We reply within 24 hours.</p>
         <Link className={css.secondary} href="/contact">
           Or send us your details
         </Link>
