@@ -127,6 +127,8 @@ Everything in the general checklist, plus updating WordPress itself, the theme a
 
 [Button: Get a maintenance quote on WhatsApp]
 
+Once you know the tasks, the next step is deciding who does them. Our [website maintenance plan template](/blog/website-maintenance-plan-template) turns this checklist into a one-page agreement you can copy.
+
 Related: [Website maintenance services](/website-maintenance-services) · [AI chatbot for your business website](/ai-chatbot-development) · [Website cost in India](/website-cost-india) · [Pricing](/pricing)
 
 

@@ -129,4 +129,6 @@ We look after websites remotely for small businesses in the US, UK, Europe and I
 
 [Button: Ask about website maintenance on WhatsApp]
 
+To write down exactly what a monthly fee covers, use our [website maintenance plan template](/blog/website-maintenance-plan-template).
+
 Related: [Website maintenance services](/website-maintenance-services) · [Website maintenance checklist](/blog/website-maintenance-checklist) · [Small business website cost in 2027](/blog/small-business-website-cost) · [Website cost calculator](/website-cost-calculator)
