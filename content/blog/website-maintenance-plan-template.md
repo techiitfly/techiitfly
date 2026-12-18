@@ -28,7 +28,7 @@ faqs:
 
 A website maintenance plan is a one-page agreement that says what is looked after, how often, by whom, and what you get to see each month. The table further down is a template you can copy and fill in, followed by an example filled in with our own plan.
 
-I'm Aditya, co-founder of TechIITFly. We look after websites for small businesses, and the most common problem I see is not a missing task. It is that nobody wrote down who owns it. This article is about that written part. If you only want the list of jobs, our [website maintenance checklist](/blog/website-maintenance-checklist) has it.
+I'm Aditya, co-founder of TechIITFly. We look after websites for small businesses. My view: most maintenance trouble doesn't come from a missing task. It comes from nobody writing down who owns it. This article is about that written part. If you only want the list of jobs, our [website maintenance checklist](/blog/website-maintenance-checklist) has it.
 
 ## The short version
 
@@ -97,7 +97,7 @@ This is the schedule I'd put in section 4. It is the same rhythm as our checklis
 | Every 3 months | Restore a backup to prove it works. Remove old admin accounts. Review which pages bring enquiries. | Maintainer, owner reviews |
 | Every year | Renew domain, hosting and SSL. Update the copyright year, team details and policies. | Whoever holds the account |
 
-The weekly check on links and contact is there for a reason. In December 2026 we checked the website links of 562 small class-based businesses in the US, and 72 of them (about 1 in 8) did not open. We also found that 163 of the 439 home pages we could analyse (37%) had neither a form nor a clickable email link. Both are things a weekly check would catch. The full numbers are in our [562-website check](/blog/small-business-website-check-562-sites).
+The weekly check on links and contact is there for a reason. In December 2026 we checked the website links of 562 small class-based businesses in the US, and 72 of them (about 1 in 8) did not open. We also found that 163 of the 439 home pages we could analyze (37%) had neither a form nor a clickable email link. Both are things a weekly check would catch. The full numbers are in our [562-website check](/blog/small-business-website-check-562-sites).
 
 ## Who is responsible for what?
 
@@ -138,7 +138,7 @@ If you receive no report, ask for one. It is the easiest proof that the work is 
 
 Here is a worked example with our published prices. It is an example, not a quote.
 
-A small studio has a Business website, which is from $999 for up to 10 pages with a custom design and admin panel. After the free support period (30 days for Business), they choose our maintenance plan at $49 per month, which is $588 over a year, billed month to month. Domain and hosting are $99 for the first year, and a business email mailbox is $25 a year.
+A small studio has a Business website, which is from $999 for up to 10 pages with a custom design and admin panel. After the free support period (30 days for Business), they choose our maintenance plan at $49 per month, which is $588 over a year, billed month to month. Domain and hosting are $99 for one year, and a business email mailbox is $25 a year.
 
 | Item | Example entry |
 |---|---|

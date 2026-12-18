@@ -57,7 +57,7 @@ Title: The One-Page Document That Tells You Who Is Looking After Your Website
 Subtitle: A simple maintenance plan for small business owners: what to write down, and a template to start from.
 Canonical: https://www.techiitfly.com/blog/website-maintenance-plan-template
 
-Ask a small business owner who looks after their website and you often get a pause. A cousin built it. A freelancer set up the hosting. The domain is under an email address nobody checks. Everyone assumes someone else is on it.
+Picture a typical small business website. A cousin built it. A freelancer set up the hosting. The domain is under an email address nobody checks. Everyone assumes someone else is on it.
 
 A maintenance plan fixes that. It is not a heavy contract. It is one page that answers six questions.
 
@@ -73,7 +73,7 @@ Use three roles: the owner, the maintainer and a backup contact. Put one name ag
 **4. How are problems reported?**
 Pick one channel. Ask people to send the page address, a screenshot and what they expected to see. Decide what counts as urgent: the site is down, the contact form fails, a payment page breaks. Then say what the reporter will be told: when it is fixed and what caused it.
 
-I would add one caution. Don't write a response time into the plan unless both sides can really keep it. A promise nobody can honour is worse than "we reply as soon as we can".
+I would add one caution. Don't write a response time into the plan unless both sides can really keep it. A promise nobody can keep is worse than "we reply as soon as we can".
 
 **5. What about backups?**
 Say how often a backup is made, where it is stored and who tests a restore. A backup that has never been restored is a hope, not a backup.
