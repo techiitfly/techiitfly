@@ -1,9 +1,9 @@
 ---
 title: "Website Maintenance Checklist: What Your Website Needs After Launch"
 metaTitle: "Website Maintenance Checklist: Monthly Tasks & Template (2027)"
-description: "A simple website maintenance checklist for small businesses: weekly, monthly and yearly tasks, a template to copy, WordPress extras and what a plan costs."
+description: "A simple website maintenance checklist for small businesses: weekly, monthly and yearly tasks, a template to copy, WordPress and Shopify extras and what a plan costs."
 date: "2026-11-13"
-updated: "2026-12-15"
+updated: "2026-12-18"
 displayUpdated: "December 2026"
 slug: "website-maintenance-checklist"
 category: "Website Guides"
@@ -87,6 +87,19 @@ A WordPress site needs everything above, plus a few extra checks:
 - Make a backup before each update, so you can go back if something breaks.
 - Look at the site after each update, because plugin updates can change layouts.
 - Clear spam comments and old drafts.
+
+## Shopify website maintenance checklist
+
+Shopify looks after the hosting, the SSL certificate and its own platform updates, so Shopify store maintenance is lighter than WordPress. These Shopify maintenance tasks are still yours:
+
+- **Apps:** remove apps you no longer use. Some apps add code to your theme that stays after you uninstall them, so check the app's uninstall steps first ([Shopify: uninstalling apps](https://help.shopify.com/en/manual/apps/uninstalling-apps)).
+- **Theme changes:** duplicate your theme and try updates or edits on the copy before you publish them ([Shopify: duplicating themes](https://help.shopify.com/en/manual/online-store/themes/managing-themes/duplicating-themes)).
+- **Checkout:** place a test order every month to check that checkout, payment and the order confirmation email still work ([Shopify: placing a test order](https://help.shopify.com/en/manual/checkout-settings/test-orders)).
+- **Products:** keep prices, stock, photos and descriptions up to date, and hide sold-out products you will not restock.
+- **Redirects:** when you delete a product or collection, redirect its old URL to a similar page, so visitors and Google do not land on an error page ([Shopify: URL redirects](https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect)).
+- **Speed:** open the store on a phone and check how fast the home page and a product page load.
+- **Staff accounts:** remove staff and collaborator accounts that no longer need access.
+- **Shipping, taxes and policies:** check that shipping rates, tax settings and your refund and privacy policies still match how you work.
 
 ## Do it yourself or use a maintenance plan?
 

@@ -96,6 +96,10 @@ const faqs = [
     a: "For a small business, having a website designed and built for you costs from $499 at TechIITFly for up to 5 pages. The final price depends on the number of pages, whether you need a custom design, and features such as a store, bookings or payments. After launch, plan for yearly domain and hosting costs too.",
   },
   {
+    q: "How can I estimate what an existing website cost to build?",
+    a: "Count the pages in its menu and footer, note whether the design looks custom or like a template, and check for features such as an online store, bookings or payments. Enter those choices in the calculator above for a ballpark at our prices. Other studios price differently, so treat the result as a guide to what a similar site would cost, not the exact amount the owner paid.",
+  },
+  {
     q: "Is there a website price list?",
     a: "Yes. Starter is from $499 (up to 5 pages, about 7 days), Business is from $999 (up to 10 pages, custom design and an admin panel) and Premium is from $1,999 (a store, bookings or payments). Our pricing page lists what each package includes, and you get a fixed written quote after a free call.",
   },
