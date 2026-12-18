@@ -3,7 +3,7 @@ title: "How to Connect an AI Chat & Voice Bot to a Live Database Without Copying
 metaTitle: "How to Sync an AI Chatbot or Voice Agent With a Live Database"
 description: "How to sync an AI voice agent or chatbot with a live PostgreSQL or MySQL database: no copying and no sync jobs. Read-only setup, safety checks and a demo."
 date: "2026-12-03"
-updated: "2026-12-15"
+updated: "2026-12-18"
 displayUpdated: "December 2026"
 slug: "connect-ai-chatbot-to-live-database"
 category: "AI & Chatbots"

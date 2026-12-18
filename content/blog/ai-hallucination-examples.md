@@ -3,7 +3,7 @@ title: "AI Hallucination Examples: Why Chatbots Make Things Up (and How to Stop 
 metaTitle: "AI Hallucination Examples: Real Chatbot Mistakes and Fixes"
 description: "Real AI hallucination examples from our own chatbot: it guessed a visitor's city, then admitted it. Why chatbots make things up and how we stop wrong answers."
 date: "2026-12-01"
-updated: "2026-12-08"
+updated: "2026-12-18"
 displayUpdated: "December 2026"
 slug: "ai-hallucination-examples"
 category: "AI & Chatbots"
