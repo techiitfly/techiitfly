@@ -1221,6 +1221,9 @@ export default function WebsitesForDentistsPage() {
               <Link href="/blog/dental-clinic-website-checklist" style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                 Dental Clinic Website Checklist
               </Link>
+              <Link href="/blog/uk-dental-practice-website-check-636-sites" style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                We Checked 636 UK Dental Practice Websites
+              </Link>
               <Link href="/website-maintenance-services" style={{ color: "var(--text)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                 Website Maintenance Plans
               </Link>

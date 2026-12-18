@@ -69,6 +69,8 @@ Answer the questions patients always ask: how long does a root canal take, is sc
 
 Each page needs its own title and description, one main heading and clean URLs. Submit the site to Google Search Console and link it from your Google Business Profile. This is the foundation for appearing when someone searches "dentist near me" or "dentist in [your area]".
 
+In December 2026 we checked 636 independent UK dental practice websites. 1 in 10 links didn't open, and 44% of home pages showed no sign of online booking. Here is [what we found on UK dental practice websites](/blog/uk-dental-practice-website-check-636-sites).
+
 ## Quick self-check
 
 If you can answer yes to most of these, your website is in good shape:

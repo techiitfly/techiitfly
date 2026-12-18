@@ -115,6 +115,8 @@ Run a yoga or pilates studio, the largest group in this study? Our [yoga school 
 
 Run a dance studio or a martial arts school? See the [dance studio website checklist](/blog/dance-studio-website-checklist) and the [martial arts school website checklist](/blog/martial-arts-school-website-checklist), each with that group's own numbers from this check.
 
+We later ran the same check on 636 independent dental practices in the UK. See [what we found on UK dental practice websites](/blog/uk-dental-practice-website-check-636-sites).
+
 ## How we did this, and the limits
 
 - **Source.** OpenStreetMap listings in seven regions of the US that carry a website link and one of these tags: yoga, pilates, dance, martial arts, music school, tutoring or language school. We removed listings marked as chains or brands, which left 562.
