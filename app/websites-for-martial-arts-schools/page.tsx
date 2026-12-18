@@ -54,6 +54,7 @@ const config: IndustryLandingConfig = {
     { title: "Prices or how membership works", text: "If you do not publish fees, say how membership works and how to get the details." },
   ],
   related: [
+    { href: "/blog/martial-arts-school-website-checklist", label: "Martial arts school website checklist" },
     { href: "/blog/small-business-website-check-562-sites", label: "562-website check" },
     { href: "/website-checker", label: "Free website checker" },
     { href: "/blog/signs-your-small-business-website-needs-a-redesign", label: "9 signs you need a redesign" },

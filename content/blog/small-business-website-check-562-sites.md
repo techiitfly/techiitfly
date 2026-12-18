@@ -113,6 +113,8 @@ Our [website maintenance checklist](/blog/website-maintenance-checklist) has a f
 
 Run a yoga or pilates studio, the largest group in this study? Our [yoga school website checklist](/blog/yoga-school-website-checklist) lists what the site itself should show, including dates and prices.
 
+Run a dance studio or a martial arts school? See the [dance studio website checklist](/blog/dance-studio-website-checklist) and the [martial arts school website checklist](/blog/martial-arts-school-website-checklist), each with that group's own numbers from this check.
+
 ## How we did this, and the limits
 
 - **Source.** OpenStreetMap listings in seven regions of the US that carry a website link and one of these tags: yoga, pilates, dance, martial arts, music school, tutoring or language school. We removed listings marked as chains or brands, which left 562.

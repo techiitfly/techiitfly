@@ -54,6 +54,7 @@ const config: IndustryLandingConfig = {
     { title: "A working link everywhere you are listed", text: "Check the website link on your map listing, Google Business Profile and social profiles. Old listings often still point to an old address." },
   ],
   related: [
+    { href: "/blog/dance-studio-website-checklist", label: "Dance studio website checklist" },
     { href: "/blog/small-business-website-check-562-sites", label: "562-website check" },
     { href: "/website-checker", label: "Free website checker" },
     { href: "/blog/signs-your-small-business-website-needs-a-redesign", label: "9 signs you need a redesign" },
