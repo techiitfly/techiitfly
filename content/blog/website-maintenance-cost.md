@@ -39,7 +39,7 @@ Every website pays for hosting, a domain and usually business email. On top of t
 | Running costs | Hosting, domain name, security certificate, business email | Every website, every year |
 | Care | Updates, backups, security checks, speed checks, content edits, support | Your own time, or a maintenance plan |
 
-Quotes that look far apart often cover different parts. One may include hosting and email; another may cover only updates. Ask what each price includes before you compare.
+Quotes that look far apart often cover different parts. One may include hosting and email; another may cover only updates. Ask what each price includes before you compare. For the hosting part on its own, see [how much website hosting costs](/blog/website-hosting-cost-small-business).
 
 ## Website maintenance cost per month
 

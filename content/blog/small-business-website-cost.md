@@ -102,7 +102,7 @@ Ask any developer for the same list. If a quote does not mention content writing
 
 A website is not finished when it launches. Budget for:
 
-- **Domain and hosting:** our add-on is $99 for the first year.
+- **Domain and hosting:** our add-on is $99 for the first year. Our guide to [website hosting cost](/blog/website-hosting-cost-small-business) explains the types of hosting and the costs people miss.
 - **Business email:** $25 per mailbox per year.
 - **Maintenance:** $49 per month for updates, backups and security checks.
 

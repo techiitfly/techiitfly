@@ -3,7 +3,7 @@ title: "Website Redesign Cost in 2027: What a Small Business Should Budget"
 metaTitle: "Website Redesign Cost in 2027: Breakdown for Small Business"
 description: "What a website redesign costs a small business in 2027: what drives the price, what you can reuse to pay less, costs people forget and packages from $499."
 date: "2026-12-11"
-updated: "2026-12-16"
+updated: "2026-12-19"
 displayUpdated: "December 2026"
 slug: "website-redesign-cost"
 category: "Website Guides"
@@ -156,6 +156,23 @@ If a redesign is on your list for the new year, three small jobs now make the qu
 - **Collect new photos and text.** Our 7-day Starter timeline starts when we have your content, so content that is ready early means an earlier launch.
 
 Then put two numbers in your 2027 budget: the one-time redesign price from the table above, and the yearly running costs (domain, hosting, email and any maintenance plan).
+
+## Refresh or full redesign? What our own website checks show
+
+Before you budget for a full redesign, check which kind of problem your site has. In December 2026 we checked 562 US small business websites and 636 UK dental practice websites. The pattern was the same in both: the expensive problems were rare, and the common ones were cheap to fix.
+
+| What we found | US small businesses | UK dental practices |
+|---|---|---|
+| No mobile setup (viewport tag) | 3% of home pages | 4% |
+| Still on plain http, no https | 4% | 4% |
+| No contact form and no email link on the home page | 37% | 24% |
+| No booking button or online booking on the home page | 22% (no booking or schedule) | 44% (no online booking) |
+
+A site that doesn't work on phones, or that can't be edited any more, usually needs a redesign or a rebuild. But only 3 to 4% of the sites we checked had the first problem. The gaps we found most often, a missing contact form or booking button, are page edits. They belong in a refresh, which costs far less than a redesign.
+
+We saw the same thing when we ran [basic accessibility checks](/blog/ada-website-compliance-small-business) on 307 of the US home pages: 71% had at least one issue, but most were missing alt text or unlabeled icon links. Those are content fixes, not a reason to start again.
+
+My view: fix the cheap gaps first, then decide whether you still want a new design. Our [US study](/blog/small-business-website-check-562-sites) and [UK study](/blog/uk-dental-practice-website-check-636-sites) have the full numbers.
 
 ## When a redesign is not worth the money
 

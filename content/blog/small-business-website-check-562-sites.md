@@ -68,6 +68,8 @@ We could analyse the home pages of 439 sites.
 
 So the great majority pass these two basic checks. If your site was built in the last few years on a common website builder, it almost certainly passes too. If it is one of the few that does not, it stands out, and not in a good way. Our guide to the [signs your small business website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) covers what to do next.
 
+In a follow-up on 19 December 2026 we ran six basic accessibility checks on 307 of these home pages. 71% had at least one issue, most often icon links with no label and images without alt text. The results are in our guide to [ADA website compliance for small businesses](/blog/ada-website-compliance-small-business).
+
 ## Finding 3: many home pages give visitors no easy way to get in touch
 
 - **268 of 439 (61%)** had no form on the home page.
