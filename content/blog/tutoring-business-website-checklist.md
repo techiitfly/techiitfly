@@ -16,6 +16,8 @@ faqs:
     a: "In most cases, yes. Clear prices or a starting price reduce back-and-forth and help parents decide faster."
   - q: "Can parents book and pay for lessons on the website?"
     a: "Yes. You can start with an enquiry form or a free trial request and add online booking and payments later."
+  - q: "What should the homepage of a tutoring business include?"
+    a: "One line near the top that says what you teach, to whom and where, such as 'Maths and science tutoring for ages 11 to 18, online and in person'. Then one clear button like 'Book a free trial lesson', your photo and qualifications, a price or starting price, and a page that works well on a phone."
   - q: "How much does a tutoring website cost?"
     a: "At TechIITFly, website packages start from $499 for up to 5 pages, with a fixed written quote after a free call."
   - q: "What do good tutoring website examples have in common?"

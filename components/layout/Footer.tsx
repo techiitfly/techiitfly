@@ -172,6 +172,12 @@ export default function Footer() {
           <Link href="/ai-chatbot-guide" style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}>
             AI Chatbot Guide
           </Link>
+          <Link href="/blog/small-business-website-check-562-sites" style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}>
+            Study: 562 US Small Business Sites
+          </Link>
+          <Link href="/blog/uk-dental-practice-website-check-636-sites" style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}>
+            Study: 636 UK Dental Practice Sites
+          </Link>
           <a
             href={getConsultUrl()}
             target="_blank"
