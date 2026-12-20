@@ -115,7 +115,7 @@ My view: if you take bookings online, the button belongs near the top of the hom
 - **87 of 322 (27%)** had no meta description, the short text Google may show under your page title in search results ([Google: control your snippets](https://developers.google.com/search/docs/appearance/snippet)).
 - **41 of the 161 home pages that show a copyright year (25%)** showed 2024 or older. Half of the pages showed no year at all.
 - **24 (7%)** still loaded without https, and **15 (5%)** had no mobile viewport tag.
-- **306 (95%)** had no chat widget. I wouldn't start there. A working link, a tappable phone number and a clear way to book come first.
+- **306 (95%)** had no chat widget. I wouldn't start there. A working link, a tappable phone number and a clear way to book come first. Once those are right, here's [what an AI chatbot can do for a small business website](/blog/ai-chatbot-for-small-business-website).
 
 ## Results by type of business
 
@@ -131,6 +131,8 @@ My view: if you take bookings online, the button belongs near the top of the hom
 | **Total** | **488** | **124 (25%)** | **322** | **129 (40%)** | **147 (46%)** | **139 (43%)** |
 
 Some of these groups are small, so one business moves the percentages a lot. Read the rows as a rough picture, not a ranking. Gyms and optometrists are too small to say much on their own.
+
+For a full list of what each type of site should show, see the [dental clinic website checklist](/blog/dental-clinic-website-checklist) and the [yoga school website checklist](/blog/yoga-school-website-checklist).
 
 ## A 10-minute check for your own website
 
@@ -157,9 +159,11 @@ If almost all your customers come by word of mouth and you're fully booked, onli
 - **Every home page that opened was requested twice:** once for the main check and once to confirm parked pages, spam pages and forms built with JavaScript.
 - **No names.** We don't name any business or make claims about a named site.
 
+**Using these numbers:** you're welcome to quote them in an article, a talk or a report. Please credit TechIITFly and link to this page.
+
 ## Fixing a site that has fallen behind
 
-If your link is broken or your home page hides the next step, the fix is often smaller than a full rebuild. When it is time for a new site, our Starter package is from $499 for up to 5 pages, in about 7 days, and the Business package is from $999 for up to 10 pages with a custom design and an admin panel. You get a fixed written quote after a free call. See how we approach [dental websites](/websites-for-dentists), [gym websites](/websites-for-gyms) and [yoga studio websites](/websites-for-yoga-schools).
+If your link is broken or your home page hides the next step, the fix is often smaller than a full rebuild. When it is time for a new site, our Starter package is from $499 for up to 5 pages, in about 7 days, and the Business package is from $999 for up to 10 pages with a custom design and an admin panel. You get a fixed written quote after a free call. Our guide to [website redesign cost](/blog/website-redesign-cost) shows what changes the price, and these [8 questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) help whoever you hire. See how we approach [dental websites](/websites-for-dentists), [gym websites](/websites-for-gyms) and [yoga studio websites](/websites-for-yoga-schools).
 
 [Button: Ask about your website]
 

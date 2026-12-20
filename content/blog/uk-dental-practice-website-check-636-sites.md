@@ -120,11 +120,13 @@ If your practice is full and isn't taking new patients, online booking and a cha
 - **Dead domains** were checked twice, with and without www, on 18 December 2026.
 - **No names.** We don't name any practice or make claims about a named site.
 
+**Using these numbers:** you're welcome to quote them in an article, a talk or a report. Please credit TechIITFly and link to this page.
+
 **In the press:** Aditya Chavhan wrote about these findings for practice managers in Dental Business News: [What 636 UK dental practice websites reveal about lost patients](https://dentalbusinessnews.com/what-636-uk-dental-practice-websites-reveal-about-lost-patients/).
 
 ## What a dental practice website needs
 
-For the full list, from treatment pages to reviews, see our [dental clinic website checklist](/blog/dental-clinic-website-checklist) and our [dental website design](/websites-for-dentists) page. Most practices that want a page for each treatment fit our Business package, from $999, with up to 10 pages, a custom design and an admin panel. You get a fixed written quote after a free call.
+For the full list, from treatment pages to reviews, see our [dental clinic website checklist](/blog/dental-clinic-website-checklist) and our [dental website design](/websites-for-dentists) page. Most practices that want a page for each treatment fit our Business package, from $999, with up to 10 pages, a custom design and an admin panel. You get a fixed written quote after a free call. If you're comparing agencies, these [8 questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) help.
 
 [Button: Ask about your practice website]
 

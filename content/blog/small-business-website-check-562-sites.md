@@ -117,7 +117,9 @@ Run a yoga or pilates studio, the largest group in this study? Our [yoga school 
 
 Run a dance studio or a martial arts school? See the [dance studio website checklist](/blog/dance-studio-website-checklist) and the [martial arts school website checklist](/blog/martial-arts-school-website-checklist), each with that group's own numbers from this check.
 
-We later ran the same check on 636 independent dental practices in the UK. See [what we found on UK dental practice websites](/blog/uk-dental-practice-website-check-636-sites).
+Run a tutoring or music school? Our [tutoring business website checklist](/blog/tutoring-business-website-checklist) lists what the site should show.
+
+We later ran the same check on 636 independent dental practices in the UK. See [what we found on UK dental practice websites](/blog/uk-dental-practice-website-check-636-sites). We also checked [488 appointment businesses in Portland, Oregon](/blog/portland-small-business-website-check-488-sites).
 
 ## How we did this, and the limits
 
@@ -130,11 +132,13 @@ We later ran the same check on 636 independent dental practices in the UK. See [
 
 We have not named any business, and we did not change or submit anything on any site.
 
+**Using these numbers:** you're welcome to quote them in an article, a talk or a report. Please credit TechIITFly and link to this page.
+
 One week later we ran the same check on 636 UK dental practices. We compare both results, and answer whether a small business still needs its own website, in [does a small business still need a website in 2027?](/blog/do-small-businesses-still-need-a-website-2027)
 
 ## Want someone to check your site?
 
-Send us your website address. We will tell you honestly what we see, and if your site needs work you get a fixed written quote after a free call. Our website packages start from $499.
+Send us your website address. We will tell you honestly what we see, and if your site needs work you get a fixed written quote after a free call. Our website packages start from $499. If you are comparing builders, take these [8 questions to ask before hiring a website developer](/blog/questions-to-ask-before-hiring-a-website-developer) with you.
 
 [Button: Ask for a free website check]
 
