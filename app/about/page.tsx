@@ -789,6 +789,67 @@ export default function AboutPage() {
             </div>
           </section>
 
+          {/* In the press */}
+          <section style={{ marginBottom: "64px" }}>
+            <h2
+              style={{
+                fontFamily: "var(--font-instrument-serif)",
+                fontSize: "clamp(2rem, 4vw, 2.8rem)",
+                fontWeight: 400,
+                lineHeight: 1.2,
+                color: "var(--text)",
+                marginBottom: "16px",
+              }}
+            >
+              In the press
+            </h2>
+            <div
+              style={{
+                background: "var(--surface)",
+                border: "1px solid var(--border)",
+                borderRadius: "12px",
+                padding: "24px 28px",
+              }}
+            >
+              <p
+                style={{
+                  fontFamily: "var(--font-geist-sans)",
+                  fontSize: "1rem",
+                  lineHeight: 1.6,
+                  color: "var(--text)",
+                  margin: 0,
+                }}
+              >
+                <strong>Dental Business News, December 2026:</strong>{" "}
+                <a
+                  href="https://dentalbusinessnews.com/what-636-uk-dental-practice-websites-reveal-about-lost-patients/"
+                  target="_blank"
+                  rel="noopener"
+                  style={{
+                    color: "var(--accent)",
+                    textDecoration: "underline",
+                    textUnderlineOffset: "4px",
+                    fontWeight: 700,
+                  }}
+                >
+                  What 636 UK dental practice websites reveal about lost patients
+                </a>
+                , an article by Aditya Chavhan based on{" "}
+                <Link
+                  href="/blog/uk-dental-practice-website-check-636-sites"
+                  style={{
+                    color: "var(--accent)",
+                    textDecoration: "underline",
+                    textUnderlineOffset: "4px",
+                  }}
+                >
+                  our check of 636 UK dental practice websites
+                </Link>
+                .
+              </p>
+            </div>
+          </section>
+
           {/* Policies */}
           <section style={{ marginBottom: "64px" }}>
             <h2
