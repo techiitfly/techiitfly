@@ -113,7 +113,7 @@ If your practice is full and isn't taking new patients, online booking and a cha
 
 ## How we did this, and the limits
 
-- **Source:** OpenStreetMap listings tagged as dentists in 12 UK cities, with a website link. Map data is kept by volunteers and can be out of date.
+- **Source:** OpenStreetMap listings tagged as dentists in 12 UK cities, with a website link. Map data is kept by volunteers and can be out of date. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database License.
 - **Home page only.** A practice with no form on the home page may have one on its contact page.
 - **Keyword checks are rough.** "Online booking" means words such as "book online" or "book now", or a booking tool we know. "Chat tool" means the code of a known chat widget, or the word "chatbot".
 - **Copyright year** is read from the page's HTML. 40% of sites showed no year, so the "2024 or older" figure only counts sites that show one.

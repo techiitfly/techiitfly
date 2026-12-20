@@ -67,7 +67,7 @@ One exception worth knowing: governments must make sure contractors who provide 
 
 ## What we found on 307 US small business websites
 
-On 19 December 2026 we ran six basic accessibility checks on the home pages from our [check of 562 small business websites](/blog/small-business-website-check-562-sites): dance, yoga, martial arts and music schools across the US. 307 home pages answered and could be analyzed.
+On 19 December 2026 we ran six basic accessibility checks on the home pages from our [check of 562 small business websites](/blog/small-business-website-check-562-sites): dance, yoga, martial arts and music schools across the US. 307 home pages answered and could be analyzed. The list of businesses comes from OpenStreetMap (map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License).
 
 | Check on the home page | Home pages with the issue |
 |---|---|

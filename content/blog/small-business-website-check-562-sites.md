@@ -121,7 +121,7 @@ We later ran the same check on 636 independent dental practices in the UK. See [
 
 ## How we did this, and the limits
 
-- **Source.** OpenStreetMap listings in seven regions of the US that carry a website link and one of these tags: yoga, pilates, dance, martial arts, music school, tutoring or language school. We removed listings marked as chains or brands, which left 562.
+- **Source.** OpenStreetMap listings in seven regions of the US that carry a website link and one of these tags: yoga, pilates, dance, martial arts, music school, tutoring or language school. We removed listings marked as chains or brands, which left 562. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database License.
 - **Check.** On 11 December 2026 a script requested each link once. Links that failed were tried again with four forms of the address (with and without "www", with http and https). We counted a site as "did not open" only if every attempt failed.
 - **Home page only.** The contact and booking findings describe the home page. A form or schedule on another page was not counted.
 - **Automatic, not by eye.** "No booking or schedule" means the home page contained none of the common words or booking tools we searched for. A page that shows its schedule only as a picture would be missed.
