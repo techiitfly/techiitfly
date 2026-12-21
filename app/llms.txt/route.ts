@@ -20,6 +20,7 @@ ${lines.join("\n")}
 ## Free Tools
 - Website Cost Calculator: instant estimate with a line-by-line breakdown based on TechIITFly's fixed prices. ${siteUrl}/website-cost-calculator
 - Website Checker: free check of a small business home page (opens, https, phone setup, contact options, booking or hours, title and description). ${siteUrl}/website-checker
+- Trading Simulator: free paper-trading practice on simulated candlestick charts with candle-by-candle replay, stop-loss and target orders, position sizing by risk and a discipline score. Not investment advice. ${siteUrl}/trading-simulator
 - Website X-ray: compare your website's speed, Core Web Vitals and SEO against competitors. ${siteUrl}/xray
 `;
 }

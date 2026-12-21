@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/website-development",
     "/website-cost-calculator",
     "/website-checker",
+    "/trading-simulator",
     "/website-cost-india",
     "/website-maintenance-services",
     "/outsource-website-development-india",

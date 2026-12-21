@@ -143,6 +143,12 @@ export default function Footer() {
             Free Website Checker
           </Link>
           <Link
+            href="/trading-simulator"
+            style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
+          >
+            Free Trading Simulator
+          </Link>
+          <Link
             href="/website-maintenance-services"
             style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}
           >

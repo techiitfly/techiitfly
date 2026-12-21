@@ -11,6 +11,7 @@ export const PAGE_DATES: Record<string, { display: string; iso: string }> = {
   "/website-development": { display: "December 2026", iso: "2026-12-15" },
   "/website-cost-calculator": { display: "December 2026", iso: "2026-12-18" },
   "/website-checker": { display: "December 2026", iso: "2026-12-15" },
+  "/trading-simulator": { display: "December 2026", iso: "2026-12-21" },
   "/website-development-pune": { display: "December 2026", iso: "2026-12-05" },
   "/websites-for-yoga-schools": { display: "December 2026", iso: "2026-12-15" },
   "/websites-for-coaching-classes": { display: "December 2026", iso: "2026-12-09" },

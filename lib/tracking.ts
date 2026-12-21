@@ -19,7 +19,12 @@ export type TrackingEventType =
   | "xray_share"
   | "xray_pdf"
   | "xray_whatsapp"
-  | "xray_to_seo_plans";
+  | "xray_to_seo_plans"
+  | "sim_first_trade"
+  | "sim_report"
+  | "sim_share"
+  | "sim_whatsapp"
+  | "sim_academy_click";
 
 export function getStoredUtmSource(): string | null {
   if (typeof window === "undefined") return null;
