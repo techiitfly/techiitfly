@@ -23,6 +23,8 @@ export type IndustryLandingConfig = {
     lead: string;
     stats: { value: string; label: string }[];
     note: string;
+    /** The post with the full numbers and method. Defaults to the 562-site check. */
+    source?: { href: string; title: string };
   };
   checklistHeading: string;
   checklist: { title: string; text: string }[];
@@ -128,7 +130,7 @@ export default function IndustryLanding({ config }: { config: IndustryLandingCon
             <p style={pStyle}>{config.data.note}</p>
             <p style={pStyle}>
               The full numbers, the method and its limits are in{" "}
-              <Link href="/blog/small-business-website-check-562-sites" style={linkStyle}>We checked 562 small business websites</Link>. You can run the same check on your own site with our{" "}
+              <Link href={config.data.source?.href ?? "/blog/small-business-website-check-562-sites"} style={linkStyle}>{config.data.source?.title ?? "We checked 562 small business websites"}</Link>. You can run the same check on your own site with our{" "}
               <Link href="/website-checker" style={linkStyle}>free website checker</Link>.
             </p>
           </div>

@@ -67,6 +67,7 @@ Website cost guide: ${SITE.siteUrl}/website-cost-india
 - Coaching Classes & Tutors: ${SITE.siteUrl}/websites-for-coaching-classes
 - Dance Studios & Dance Schools: ${SITE.siteUrl}/websites-for-dance-studios
 - Martial Arts Schools: ${SITE.siteUrl}/websites-for-martial-arts-schools
+- Salons, Barber Shops & Spas: ${SITE.siteUrl}/websites-for-salons
 
 ## Frequently Asked Questions for AI Systems
 Q: Who founded TechIITFly?

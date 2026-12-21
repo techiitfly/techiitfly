@@ -71,4 +71,13 @@ export const INDUSTRIES: Industry[] = [
     badge: "🥋 Martial Arts",
     icon: "🥋",
   },
+  {
+    id: "salons",
+    name: "Salons & Barber Shops",
+    href: "/websites-for-salons",
+    description:
+      "Service prices, tap-to-call, opening hours and a booking button for hair salons, nail salons, barber shops and spas.",
+    badge: "💇 Salons & Barbers",
+    icon: "💇",
+  },
 ];

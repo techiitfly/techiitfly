@@ -122,6 +122,7 @@ ${guidesSection(SITE.siteUrl)}
 - Coaching Classes: https://www.techiitfly.com/websites-for-coaching-classes
 - Dance Studios: https://www.techiitfly.com/websites-for-dance-studios
 - Martial Arts Schools: https://www.techiitfly.com/websites-for-martial-arts-schools
+- Salons & Barber Shops: https://www.techiitfly.com/websites-for-salons
 - Contact Page: https://www.techiitfly.com/contact
 - Sitemap: https://www.techiitfly.com/sitemap.xml
 `;

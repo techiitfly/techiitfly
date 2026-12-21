@@ -35,6 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/websites-for-dentists",
     "/websites-for-dance-studios",
     "/websites-for-martial-arts-schools",
+    "/websites-for-salons",
     "/contact",
     "/terms",
     "/privacy",
