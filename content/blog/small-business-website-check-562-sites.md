@@ -142,4 +142,6 @@ Send us your website address. We will tell you honestly what we see, and if your
 
 [Button: Ask for a free website check]
 
+For what to change on your own site after reading these numbers, see our [web design trends for 2027 for small businesses](/blog/web-design-trends-2027-small-business).
+
 Related: [Website maintenance checklist](/blog/website-maintenance-checklist) · [9 signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Website redesign cost in 2027](/blog/website-redesign-cost) · [Free website checker](/website-checker) · [Website cost calculator](/website-cost-calculator) · [Why is my website not showing on Google?](/blog/why-is-my-website-not-showing-on-google)
