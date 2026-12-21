@@ -31,7 +31,7 @@ I'm Aditya, co-founder of TechIITFly. Most "trends" lists describe what looks ne
 ## The short version
 
 - **Contact first.** In our check of 562 US studio and school websites, 37% of home pages had no form and no clickable email link.
-- **Plain and fast beats animated.** Speed and ease of use are what Google measures; effects are not.
+- **Plain and fast beats animated.** Google measures how fast and stable a page is, not how clever it looks.
 - **Accessibility is a design choice now.** 71% of the 307 home pages we tested had at least one basic accessibility issue.
 - **Answer the question near the top of each page,** for search and for AI answers alike.
 - **Skip what does not help a customer:** heavy animation, auto-playing video, mystery menus.
@@ -42,7 +42,7 @@ Eight that I would act on, each with what to do about it. None needs a big budge
 
 ### 1. Phone-first layouts with one-tap contact
 
-Most visitors to a local business arrive on a phone. The trend is not "responsive", which is now normal: only 13 of the 439 home pages we could analyse (3%) had no mobile viewport tag. The trend is making contact easy for a thumb.
+Many visitors to a local business arrive on a phone, often straight from a map listing. The trend is not "responsive", which is now normal: only 13 of the 439 home pages we could analyse (3%) had no mobile viewport tag. The trend is making contact easy for a thumb.
 
 **What to do:** put a call, WhatsApp or booking button at the top of the home page and keep it visible as people scroll. Our 562-site check found 163 home pages (37%) with neither a form nor a clickable email link. Details in the [full write-up](/blog/small-business-website-check-562-sites).
 

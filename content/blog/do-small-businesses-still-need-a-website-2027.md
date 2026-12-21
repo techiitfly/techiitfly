@@ -89,12 +89,12 @@ This is the part that surprised me. We wanted to see small business websites the
 | What we found | US studios and schools | UK dental practices |
 |---|---|---|
 | Website links checked | 562 | 636 |
-| Link did not open at all | 72 (13%) | 79 (12%) |
+| Link did not open at all | 72 (13%) | 64 (10%) |
 | Domain name no longer exists | 49 | 30 |
 | Home pages we could read | 439 | 557 |
 | Home page with no contact form and no email link | 163 (37%) | 136 (24%) |
 
-In plain terms, about 1 in 8 of these businesses still list a website that doesn't open. Map apps and directories copy links like these, so a customer who clicks one gets an error page, and to them it looks like the business has closed. Among the UK dental practices, 44% of the home pages we could read had no "book online" button or booking tool.
+In plain terms, about 1 in 8 of the US businesses and 1 in 10 of the UK practices still list a website that doesn't open. Map apps and directories copy links like these, so a customer who clicks one gets an error page, and to them it looks like the business has closed. Among the UK dental practices, 44% of the home pages we could read had no "book online" button or booking tool.
 
 So the real question isn't only "do I need a website?" It is also "does my website still work, and can people reach me from it?" You can check yours in a minute with our free [website checker](/website-checker).
 
