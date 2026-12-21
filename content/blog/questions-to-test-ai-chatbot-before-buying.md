@@ -3,7 +3,7 @@ title: "25 Questions to Test an AI Chatbot Before Buying"
 metaTitle: "How to Test an AI Chatbot: 25 Questions Before You Buy"
 description: "How to test a website AI chatbot before buying: 25 practical questions covering prices, missing information, multilingual answers, privacy and human handoff."
 date: "2026-12-05"
-updated: "2026-12-18"
+updated: "2026-12-21"
 slug: "questions-to-test-ai-chatbot-before-buying"
 category: "AI & Chatbots"
 author: "Aditya Chavhan"
@@ -28,6 +28,12 @@ faqs:
     a: "Yes. The 25 questions in this guide work as an evaluation questionnaire before you buy. Ask each one and mark the answer correct, partly correct, wrong, or 'said it did not know'. A good business chatbot gets the questions about your own information right and says it does not know, instead of guessing, when the information is missing."
   - q: "What is a chatbot usability questionnaire (CUQ)?"
     a: "The Chatbot Usability Questionnaire is a published survey that asks real users how easy and pleasant a chatbot was to use. It measures the experience, not whether the answers were true. Use it together with an accuracy test like the 25 questions in this guide, which checks facts, missing information and handover to a person."
+  - q: "How do you evaluate chatbot performance?"
+    a: "Ask the same set of real customer questions before and after every change, and mark each answer as correct, partly correct, wrong or made up. Also track how often it hands over to a person, how often it says it doesn't know, and whether visitors who used it went on to contact or book."
+  - q: "What is a chatbot stress test?"
+    a: "Asking tricky questions on purpose to see where the chatbot breaks: very long messages, typos, mixed languages, questions about things you don't sell, attempts to make it ignore its rules and several people chatting at once. Write down every wrong or made-up answer and fix the information behind it."
+  - q: "What are the most common questions customers ask a business chatbot?"
+    a: "Prices, opening hours, location and parking, availability and booking, delivery or order status, refunds and cancellations, and how to reach a person. Test these first, because visitors will ask them on day one."
 ---
 
 A chatbot that sounds convincing is not necessarily ready to answer your customers. Before buying, test it against your own information: prices, policies, services and contact details. Then ask questions whose answers you deliberately left out.

@@ -3,7 +3,7 @@ title: "How to Connect an AI Chat & Voice Bot to a Live Database Without Copying
 metaTitle: "How to Sync an AI Chatbot or Voice Agent With a Live Database"
 description: "How to sync an AI voice agent or chatbot with a live PostgreSQL or MySQL database: no copying and no sync jobs. Read-only setup, safety checks and a demo."
 date: "2026-12-03"
-updated: "2026-12-18"
+updated: "2026-12-21"
 displayUpdated: "December 2026"
 slug: "connect-ai-chatbot-to-live-database"
 category: "AI & Chatbots"
@@ -31,6 +31,12 @@ faqs:
     a: "Usually not. The chatbot does not need the whole database. A read-only role limited to the few tables or views it needs, such as products, stock, bookings or order status, is enough to start, and private columns stay out of its reach."
   - q: "How do I connect a chatbot to live business data?"
     a: "Give the chatbot a read-only connection to the system that holds the data, such as a PostgreSQL, MySQL or MongoDB database, and let it run a checked, read-only query each time a customer asks about stock, prices, orders or bookings. The answer then matches the live data, with no copy to keep in sync. Block every write, limit the rows returned and make the bot say so when nothing matches."
+  - q: "Can you connect ChatGPT to a database?"
+    a: "Not by pasting a database login into a chat. A language model like the one behind ChatGPT works with a database through tool calling: your own server offers a safe, read-only query tool, the model asks for the data it needs, and your code runs the query and returns the rows. Keep the database password on your server, never in the prompt."
+  - q: "How do you connect an AI agent to a database?"
+    a: "Give the agent one tool that runs read-only queries, connect that tool with a database user that can only read the tables it needs, and check every query before it runs. Limit the rows returned, set a timeout and log each query so you can review what the agent asked for."
+  - q: "How do you use AI to query a database?"
+    a: "You ask a question in plain language, the AI turns it into a query such as SQL using your table structure, your code checks that the query only reads data and runs it, and the AI explains the result. Test it with questions you already know the answers to before you rely on it."
 ---
 
 Yesterday on [Day 4](/blog/multilingual-ai-chatbot-without-translating), we showed our multilingual AI chatbot answering visitors across text and real-time voice from a single English website.

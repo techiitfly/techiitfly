@@ -3,7 +3,7 @@ title: "Tutoring Business Website Checklist: 12 Things to Include (2027)"
 metaTitle: "Tutoring Business Website: 12 Must-Haves for Tutors (2027)"
 description: "What a tutoring or tuition centre website needs to win parents' trust and bookings: subjects, tutors, pricing, safeguarding, booking and more. For US and UK tutors."
 date: "2026-12-08"
-updated: "2026-12-15"
+updated: "2026-12-21"
 displayUpdated: "December 2026"
 slug: "tutoring-business-website-checklist"
 category: "Website Guides"
@@ -22,6 +22,12 @@ faqs:
     a: "At TechIITFly, website packages start from $499 for up to 5 pages, with a fixed written quote after a free call."
   - q: "What do good tutoring website examples have in common?"
     a: "The first screen says who you teach and what for, there is one clear button such as a free trial lesson, the tutor's photo, qualifications and checks are easy to find, a price or starting price is shown, and the site works well on a phone."
+  - q: "How do private tutors advertise themselves?"
+    a: "Most start with a clear website, a Google Business Profile, reviews from parents and students, and word of mouth through schools and local parent groups. The website matters because every other channel sends people there to check subjects, prices and availability."
+  - q: "How can a tutor get more clients from their website?"
+    a: "Make the subjects and levels you teach obvious on the homepage, show prices or a starting price, add reviews and safeguarding details, and make booking a trial lesson one tap away on a phone. Ask every new family how they found you, so you know which channel works."
+  - q: "How do I make an online tutoring website?"
+    a: "Write down your subjects, levels, prices and lesson format first. Then build a site with a page for each subject, tutor profiles, reviews and a booking or enquiry form. If you teach online, add online payment and explain how lessons run on video."
 ---
 
 When a parent looks for a tutor, they are trusting you with their child's progress and, often, their child's safety. Most parents will look at your website before they call or message. If it answers their questions and feels trustworthy, they get in touch. If it is vague, they move on to the next tutor.
