@@ -871,3 +871,11 @@
   line-height: 1.3;
   margin: 0;
 }
+
+/* Two buttons side by side in the position card must fit the narrow panel. */
+.row2 > button {
+  min-width: 0;
+  padding: 6px 8px;
+  white-space: normal;
+  line-height: 1.2;
+}
