@@ -55,7 +55,7 @@ const config: IndustryLandingConfig = {
     { title: "Photos of real work", text: "Your own cuts, colors, nails and chairs, taken in your salon, with your clients' permission. A new client wants to see what you do, not a stock photo." },
     { title: "Address, map link and parking", text: "The full address with a link that opens in a map app, where to park, and anything that helps a first-time client find the door, such as a floor number or a side entrance." },
     { title: "Reviews you collected yourself", text: "Short quotes from real clients who agreed to be quoted, or a link to your Google reviews. Never copied from another site, edited or made up." },
-    { title: "A website link on your map listings that works", text: "Tap 'Website' on your own listings, including your Google Business Profile. In our check, 1 in 6 salon website links on the map didn't work, and some old salon domains now show spam. If you change your web address, keep renewing the old domain and point it to the new site." },
+    { title: "A website link on your map listings that works", text: "Tap 'Website' on your own listings, including your Google Business Profile. In our check, 1 in 6 salon website links on OpenStreetMap didn't work, and some old salon domains now show spam. If you change your web address, keep renewing the old domain and point it to the new site." },
   ],
   related: [
     { href: "/blog/us-salon-website-check-1397-sites", label: "1,397 US salon website check" },
@@ -72,7 +72,7 @@ const config: IndustryLandingConfig = {
     { q: "Should a salon show prices on its website?", a: "In most cases, yes, even if it's only a 'from' price for each service. In our December 2026 check of US salon websites, 58% of the home pages we could analyze showed no prices and no link to a price list or service menu. If a price depends on hair length or a consultation, the page can say so next to a starting price." },
     { q: "Is a salon website template or a free website builder good enough?", a: "Sometimes. A solo stylist with a full book may do fine with a simple builder site or a booking page that works. Our Starter package, from $499, uses a template-based design set up with your prices, hours, photos and booking link. The Business package, from $999, adds a custom design and an admin panel, which suits salons with a long service menu or several stylists." },
     { q: "What should a salon website include?", a: "Prices or 'from' prices for each service, a phone number clients can tap to call, your opening hours, one clear booking button, photos of your own work, and your address with a map link. In our check of 1,050 US salon home pages, 52% had no tap-to-call link and 44% showed no opening hours we could find." },
-    { q: "Can I update my prices and opening hours myself?", a: "Yes, with the Business package, which includes an admin panel for changing content such as your service menu, prices and hours. On a Starter site we can make the changes for you." },
+    { q: "Can I update my prices and opening hours myself?", a: "Yes, with the Business package, which includes an admin panel for changing content such as your service menu, prices and hours. On a Starter site, we make the changes for you: free for 7 days after launch, then through our monthly maintenance plan." },
   ],
 };
 

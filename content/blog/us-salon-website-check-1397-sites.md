@@ -148,7 +148,7 @@ If you're a solo stylist with a full book and a waitlist, you don't need a big w
 
 ## How we did this, and the limits
 
-- **Source:** OpenStreetMap listings tagged as hairdressers or beauty businesses inside the city limits of 11 US cities, with a website link. Map data is kept by volunteers and can be out of date. Only 1,823 of the 7,786 salon entries (23%) had a website link, so this says nothing about how many salons have no website. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database License.
+- **Source:** OpenStreetMap listings tagged as hairdressers or beauty businesses inside the city limits of 11 US cities, with a website link. Map data is kept by volunteers and can be out of date. When we later looked up a few of these salons on Google Maps, some listed a different website there that did work. So the 1 in 6 describes the links on OpenStreetMap, not on Google Maps. Check your own listings on both. Only 1,823 of the 7,786 salon entries (23%) had a website link, so this says nothing about how many salons have no website. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database License.
 - **Home page only.** A salon with no prices on the home page may have them on another page.
 - **Keyword checks are rough.** "Online booking" means words such as "book now" or "book online", or a booking tool we recognize. "Prices" means a dollar amount of $10 or more, or a link to a price list or service menu. "Opening hours" means a day name followed by a time.
 - **Not analyzed:** 46 sites blocked our automated check, 57 built all their text with JavaScript so a simple check couldn't read them, and 11 forwarded straight to a booking or social page.
@@ -164,4 +164,4 @@ A salon site that links to the booking tool you already use can fit our Starter 
 
 [Button: Ask about your salon website]
 
-Related: [We checked 562 small business websites](/blog/small-business-website-check-562-sites) · [Portland small business website check](/blog/portland-small-business-website-check-488-sites) · [Website maintenance checklist](/blog/website-maintenance-checklist) · [Signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign)
+Related: [Websites for salons, barber shops and spas](/websites-for-salons) · [We checked 562 small business websites](/blog/small-business-website-check-562-sites) · [Portland small business website check](/blog/portland-small-business-website-check-488-sites) · [Website maintenance checklist](/blog/website-maintenance-checklist) · [Signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign)
