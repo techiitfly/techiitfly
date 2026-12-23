@@ -60,7 +60,7 @@ Open [Google Search Console](https://support.google.com/webmasters/answer/757655
 
 ### 1. The link to your website doesn't work
 
-This is the one I'd check first, because it is invisible to you. When we checked the website links on public map listings, 13% of 562 US class-based businesses, 17% of 1,397 US salons and 10% of 636 UK dental practices had a link that didn't open for a visitor. Expired domains, certificate errors and pages that now show something else. In the salon check, 17 old domains were showing gambling or other spam.
+This is the one I'd check first, because it is invisible to you. When we checked the website links listed on [OpenStreetMap](https://www.openstreetmap.org/about), a public map, 13% of 562 US dance, yoga, martial arts and music schools, 17% of 1,397 US salons and 10% of 636 UK dental practices had a link that didn't open for a visitor. Expired domains, certificate errors and pages that now show something else. In the salon check, 17 old domains were showing gambling or other spam.
 
 Tap "Website" on your own Google Business Profile, Facebook page and any directory listing, on your phone. Then fix every one that fails.
 
@@ -104,7 +104,7 @@ Real photos of your work, real reviews, your address and the name of the person 
 | Next step | Look for a booking button or "how to book" | It is visible without scrolling |
 | Mobile | Scroll the home page on a phone | Text is readable, no sideways scrolling |
 
-Our free [website checker](/website-checker) runs several of these checks on your home page in about 20 seconds. A script can't judge whether your message is clear, though. That part needs a person.
+Our free [website checker](/website-checker) runs several of these checks on your home page for you. A script can't judge whether your message is clear, though. That part needs a person.
 
 ## What a client told us
 
