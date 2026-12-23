@@ -182,4 +182,6 @@ Send us your website address. We will tell you honestly whether it looks like a 
 
 [Button: Ask why my site is not on Google]
 
+If Google does show your site but nobody gets in touch, read [why your website is not getting leads](/blog/why-is-my-website-not-getting-leads).
+
 Related: [Free website checker](/website-checker) · [We checked 562 small business websites](/blog/small-business-website-check-562-sites) · [Website maintenance checklist](/blog/website-maintenance-checklist) · [Signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Website development](/website-development)
