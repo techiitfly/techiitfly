@@ -107,4 +107,6 @@ Send us your website address and we will tell you honestly whether a refresh is 
 
 Not sure which design changes are worth making? See our [web design trends for 2027 for small businesses](/blog/web-design-trends-2027-small-business), with what to do about each one and what to skip.
 
+If your site gets visitors but few enquiries, check the quick fixes first in our guide on [why your website is not getting leads](/blog/why-is-my-website-not-getting-leads).
+
 Related: [Custom website development](/website-development) · [Pricing](/pricing) · [Free website checker](/website-checker) · [Website cost calculator](/website-cost-calculator) · [Contact](/contact)
