@@ -178,6 +178,18 @@ export default function Footer() {
           <Link href="/blog/uk-dental-practice-website-check-636-sites" style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}>
             Study: 636 UK Dental Practice Sites
           </Link>
+          <Link href="/blog/small-business-website-cost" style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}>
+            Small Business Website Cost
+          </Link>
+          <Link href="/blog/website-redesign-cost" style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}>
+            Website Redesign Cost
+          </Link>
+          <Link href="/blog/how-long-does-it-take-to-build-a-website" style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}>
+            How Long a Website Takes
+          </Link>
+          <Link href="/blog/website-maintenance-checklist" style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.88rem", color: "var(--muted)", textDecoration: "none" }}>
+            Website Maintenance Checklist
+          </Link>
           <a
             href={getConsultUrl()}
             target="_blank"
