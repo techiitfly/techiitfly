@@ -3,7 +3,7 @@ title: "Website Maintenance Plan Template and Example for Small Businesses (2027
 metaTitle: "Website Maintenance Plan Template & Example (2027)"
 description: "A website maintenance plan template you can copy: scope, task schedule, who does what, backups, reporting and change requests, plus a filled-in example."
 date: "2026-12-18"
-updated: "2026-12-18"
+updated: "2026-12-25"
 displayUpdated: "December 2026"
 slug: "website-maintenance-plan-template"
 category: "Website Guides"
@@ -14,6 +14,12 @@ faqs:
     a: "A website maintenance plan is a written agreement between a business owner and whoever looks after the website. It says what work is included, how often it happens, who is responsible, how problems are reported and what the owner gets to see each month."
   - q: "What should a website maintenance plan include?"
     a: "At minimum: the scope (what is and is not covered), a task schedule, backups and how a restore works, how problems are reported and handled, how content changes are requested, a monthly report, and the price and notice period."
+  - q: "Can you give an example of a website maintenance plan?"
+    a: "Yes. This article has one filled in with our own numbers: a Business website of up to 10 pages, a $49 monthly plan billed month to month, what is included and excluded, the running costs for year one and what the owner is responsible for. A shorter version: weekly site and form checks, monthly updates and backup checks, a backup restore test every three months and yearly renewals of the domain, hosting and SSL certificate."
+  - q: "Is there a free website maintenance plan template?"
+    a: "Yes. The ten-section table in this article is free to copy into a document or spreadsheet. Replace the example wording with your own website, tasks, names and price. It is a planning document, not a legal contract."
+  - q: "Can I use this template as a website maintenance proposal?"
+    a: "Yes, if you look after websites for clients. A proposal needs the same parts as a plan: the website, what is included and excluded, the schedule, who does what, how problems are reported, the monthly report and the price. Fill in the template for that client and send it before work starts. Have a solicitor or attorney review it if you want it to be legally binding."
   - q: "What is the difference between a maintenance checklist and a maintenance plan?"
     a: "A checklist lists the tasks. A plan is the agreement around them: who does each task, how often, what is not included, how you report a problem and what you receive each month. You need the checklist to do the work and the plan to know who is doing it."
   - q: "Is there a website maintenance agreement template I can copy?"
@@ -43,6 +49,10 @@ I'm Aditya, co-founder of TechIITFly. We look after websites for small businesse
 Think of it as the difference between "my cousin looks after the site" and a short document that says what that means. When something breaks on a Friday evening, a plan tells you who to message, what counts as urgent and what happens next.
 
 It also protects the person doing the work. A developer who knows what is in scope can say yes or no clearly, and an owner who knows what is out of scope does not assume a redesign is included in a monthly fee.
+
+## What should a website maintenance plan include?
+
+A useful plan answers ten questions: which website and who holds the logins, what is included, what is not included, how often each task runs, who is responsible for each task, how problems are reported, how backups and restores work, how content changes are requested, what the monthly report contains, and the price with the notice period. The template below has one row for each.
 
 ## Website maintenance plan template
 
@@ -79,7 +89,7 @@ Scope is where most disagreements start, so spend the most time here.
 **Usually not included:**
 
 - new pages or new sections
-- a redesign or a change of platform
+- a redesign or a change of platform (see [what a website redesign costs](/blog/website-redesign-cost))
 - new features such as bookings, a store or a chatbot
 - writing new content, photos or ads
 - fixing damage caused by someone else editing the site without telling the maintainer
@@ -134,7 +144,7 @@ A monthly report can be five lines long:
 
 If you receive no report, ask for one. It is the easiest proof that the work is happening.
 
-## Example: a plan filled in with our own numbers
+## Website maintenance plan example: filled in with our own numbers
 
 Here is a worked example with our published prices. It is an example, not a quote.
 

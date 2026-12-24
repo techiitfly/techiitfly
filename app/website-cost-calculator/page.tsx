@@ -100,6 +100,14 @@ const faqs = [
     a: "Count the pages in its menu and footer, note whether the design looks custom or like a template, and check for features such as an online store, bookings or payments. Enter those choices in the calculator above for a ballpark at our prices. Other studios price differently, so treat the result as a guide to what a similar site would cost, not the exact amount the owner paid.",
   },
   {
+    q: "How long does it take to build a website?",
+    a: `It depends on the package and on how quickly your text and photos are ready. Starter websites are ${starter.timeline.toLowerCase()} within the agreed scope. Business websites are an estimated ${business.timeline.replace(/^Live in /, "")} and Premium websites with a store, bookings or payments an estimated ${premium.timeline.replace(/^Live in /, "")}. Waiting for content is the most common cause of delay.`,
+  },
+  {
+    q: "How much should a website cost per year?",
+    a: `After the one-time build, the yearly running costs are domain and hosting (${"$" + ADDON_PRICES.domainHosting} for the first year) and business email (${"$" + ADDON_PRICES.emailPerMailboxYear} per mailbox per year), which is ${usd(runningFirstYear)} for the first year. An optional maintenance plan adds ${usd(ADDON_PRICES.maintenancePerMonth * 12)} a year (${"$" + ADDON_PRICES.maintenancePerMonth} per month).`,
+  },
+  {
     q: "Is there a website price list?",
     a: "Yes. Starter is from $499 (up to 5 pages, about 7 days), Business is from $999 (up to 10 pages, custom design and an admin panel) and Premium is from $1,999 (a store, bookings or payments). Our pricing page lists what each package includes, and you get a fixed written quote after a free call.",
   },
@@ -194,7 +202,7 @@ export default function WebsiteCostCalculatorPage() {
           </section>
 
           <section style={{ marginTop: "48px" }}>
-            <h2>Web design price list: how the estimate is calculated</h2>
+            <h2>How the website cost estimator works: our web design price list</h2>
             <ul>
               <li><strong>Starter, from {starter.price}:</strong> up to 5 pages, template-based design. {starter.timeline} (7-day guarantee within the agreed scope).</li>
               <li><strong>Business, from {business.price}:</strong> up to 10 pages, custom design and an admin panel. {business.timeline} (estimate).</li>
@@ -204,6 +212,11 @@ export default function WebsiteCostCalculatorPage() {
               <li><strong>Other extras:</strong> logo ${ADDON_PRICES.logo}, domain + hosting ${ADDON_PRICES.domainHosting} for the first year, business email ${ADDON_PRICES.emailPerMailboxYear} per mailbox per year, AI Search Setup ${ADDON_PRICES.aiSearchSetup}, express delivery +30% of the build price.</li>
             </ul>
             <p>Every project gets a fixed written quote after a free call, and you own the code, content and design after the final payment. Full details are on our <Link href="/pricing">pricing page</Link>.</p>
+          </section>
+
+          <section style={{ marginTop: "48px" }}>
+            <h2>How long a website takes to build</h2>
+            <p>The calculator gives you a price; the package also sets the timeline. A Starter website is {starter.timeline.toLowerCase()}, guaranteed within the agreed scope. A Business website is an estimated {business.timeline.replace(/^Live in /, "")}, and a Premium website with a store, bookings or payments an estimated {premium.timeline.replace(/^Live in /, "")}. The clock starts when your text and photos are ready, so content that arrives early means an earlier launch. Express delivery is available for +30% of the build price. Our guide to <Link href="/blog/how-long-does-it-take-to-build-a-website">how long it takes to build a website</Link> breaks the timeline into stages and explains what slows a launch down.</p>
           </section>
 
           <section style={{ marginTop: "48px" }}>
@@ -231,7 +244,7 @@ export default function WebsiteCostCalculatorPage() {
 
           <section style={{ marginTop: "48px" }}>
             <h2>Website cost per month and per year</h2>
-            <p>The build is a one-time price. After launch, the running costs are small: domain and hosting cost ${ADDON_PRICES.domainHosting} for the first year and business email ${ADDON_PRICES.emailPerMailboxYear} per mailbox per year. Together that is {usd(runningFirstYear)} for the first year, or about {usd(runningFirstYear / 12)} per month. An optional maintenance plan adds ${ADDON_PRICES.maintenancePerMonth} per month. A website builder works the other way round, with little upfront and a subscription every month, so compare the total over two or three years.</p>
+            <p>The build is a one-time price. After launch, the running costs are small: domain and hosting cost ${ADDON_PRICES.domainHosting} for the first year and business email ${ADDON_PRICES.emailPerMailboxYear} per mailbox per year. Together that is {usd(runningFirstYear)} for the first year, or about {usd(runningFirstYear / 12)} per month. An optional maintenance plan adds ${ADDON_PRICES.maintenancePerMonth} per month. A website builder works the other way round, with little upfront and a subscription every month, so compare the total over two or three years. For what the monthly care covers, read our guide to <Link href="/blog/website-maintenance-cost">website maintenance cost</Link> and the <Link href="/blog/website-maintenance-checklist">website maintenance checklist</Link>.</p>
           </section>
 
           <section style={{ marginTop: "48px" }}>

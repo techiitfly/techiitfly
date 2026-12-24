@@ -3,7 +3,7 @@ title: "Tutoring Business Website Checklist: 12 Things to Include (2027)"
 metaTitle: "Tutoring Business Website: 12 Must-Haves for Tutors (2027)"
 description: "What a tutoring or tuition centre website needs to win parents' trust and bookings: subjects, tutors, pricing, safeguarding, booking and more. For US and UK tutors."
 date: "2026-12-08"
-updated: "2026-12-21"
+updated: "2026-12-25"
 displayUpdated: "December 2026"
 slug: "tutoring-business-website-checklist"
 category: "Website Guides"
@@ -16,7 +16,7 @@ faqs:
     a: "In most cases, yes. Clear prices or a starting price reduce back-and-forth and help parents decide faster."
   - q: "Can parents book and pay for lessons on the website?"
     a: "Yes. You can start with an enquiry form or a free trial request and add online booking and payments later."
-  - q: "What should the homepage of a tutoring business include?"
+  - q: "What should the homepage for a tutoring business include?"
     a: "One line near the top that says what you teach, to whom and where, such as 'Maths and science tutoring for ages 11 to 18, online and in person'. Then one clear button like 'Book a free trial lesson', your photo and qualifications, a price or starting price, and a page that works well on a phone."
   - q: "How much does a tutoring website cost?"
     a: "At TechIITFly, website packages start from $499 for up to 5 pages, with a fixed written quote after a free call."
@@ -37,6 +37,21 @@ This checklist is for private tutors, tutoring companies and tuition centres, in
 ## The short version
 
 A good tutoring website clearly lists your subjects and levels, introduces your tutors, explains how lessons work and what they cost, shows how you keep students safe, and makes booking a trial lesson easy on a phone.
+
+## What should the homepage for a tutoring business include?
+
+The homepage is where most parents decide whether to read on, so it needs to answer their first questions without a click. Put these on it, roughly in this order:
+
+- **One line that says what you teach, to whom and where.** For example: "Maths and science tutoring for ages 11 to 18, online and in person."
+- **One clear button,** such as "Book a free trial lesson", near the top and again further down.
+- **Your subjects and levels,** each linking to its own page.
+- **A photo of you or your tutors,** with qualifications and teaching experience.
+- **Your safeguarding checks,** only the ones you have actually completed.
+- **A price or a starting price,** so parents know whether to get in touch.
+- **Two or three genuine reviews** from parents or students, shared with their permission.
+- **How lessons run:** online, at your centre or at home, and the areas you cover.
+
+It also has to work on a phone, because that is where many parents will see it first. The checklist below explains each of these in more detail.
 
 ## Part 1: Clarity
 

@@ -3,7 +3,7 @@ title: "Website Redesign Cost in 2027: What a Small Business Should Budget"
 metaTitle: "Website Redesign Cost in 2027: Breakdown for Small Business"
 description: "What a website redesign costs a small business in 2027: what drives the price, what you can reuse to pay less, costs people forget and packages from $499."
 date: "2026-12-11"
-updated: "2026-12-19"
+updated: "2026-12-25"
 displayUpdated: "December 2026"
 slug: "website-redesign-cost"
 category: "Website Guides"
@@ -32,6 +32,8 @@ faqs:
     a: "A nonprofit redesign is priced on the same things as any other site: the number of pages, the design and the features. A small charity site with a donate button that links to your existing donation platform fits our Starter or Business package, from $499 or from $999. Taking donations or event payments on the site itself is Premium work, from $1,999."
   - q: "How much does it cost to update a website instead of redesigning it?"
     a: "Updating text, photos, prices or opening hours on your current site costs far less than a redesign, because the layout and code stay the same. At TechIITFly these updates are part of website maintenance, from $49 per month with no long contract. If the site is slow, hard to use on a phone or hard to edit, a redesign is usually better value than paying for repeated fixes."
+  - q: "How much does it cost to rebuild a website?"
+    a: "A rebuild moves your site to a new platform or new code, usually with a new design, so it is priced like a new website of the same size. At TechIITFly that is from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages with an admin panel, and from $1,999 for a store, bookings or payments. Ask that the quote includes moving your content and redirecting old page addresses."
   - q: "How much does it cost to revamp or redo a website?"
     a: "Revamp, redo and redesign usually mean the same job: a new look and structure for a site you already have. We price a revamp like a redesign: from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages and from $1,999 for a store, bookings or payments. Reusing your current text, photos and logo keeps the cost down."
 ---
@@ -58,7 +60,7 @@ These words are often used as if they mean the same thing. They do not, and the 
 
 Ask every developer which of the three their quote covers. Two quotes that look far apart are often for two different jobs.
 
-## What drives the cost of a redesign
+## How much does a website redesign cost? What drives the price
 
 - **Number of pages.** More pages means more design and build time. Count the pages you need now, not the pages the old site has. Many redesigns end with fewer pages than before.
 - **Features.** A contact form and a WhatsApp button are simple. Online booking, payments, a store or a customer login add work.
@@ -67,7 +69,7 @@ Ask every developer which of the three their quote covers. Two quotes that look 
 - **Moving the old site.** Blog posts, product lists and page addresses have to be carried over carefully. The bigger the old site, the more there is to move.
 - **Editing.** An admin panel that lets your team change text and photos is worth paying for if you update the site often.
 
-## Our redesign prices as a reference
+## Website redesign pricing: our packages as a reference
 
 At TechIITFly a redesign is priced like a new build. These are our current packages:
 
@@ -134,7 +136,7 @@ Send this list to the developer with your request. It makes the quote more accur
 - **Access.** You need the logins for your domain and your current hosting. Finding them late delays the launch.
 - **Running costs.** Hosting, email and maintenance continue after launch. Our domain and hosting add-on is $99 for the first year, business email is $25 per mailbox per year and maintenance is $49 per month.
 
-Our guide to [small business website cost in 2027](/blog/small-business-website-cost) covers these running costs in more detail.
+Our guide to [small business website cost in 2027](/blog/small-business-website-cost) covers these running costs in more detail, and [website maintenance cost per month and per year](/blog/website-maintenance-cost) shows what looking after the new site costs.
 
 ## How to get a redesign quote you can compare
 
@@ -191,6 +193,10 @@ It depends on the size of the site and on how quickly text, photos and feedback 
 ### How much should a website redesign cost?
 
 It should match the size of the job. A fair price covers the pages you need, the design, the features, moving your content and redirects from old page addresses. Our redesigns start from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages and from $1,999 for a store, bookings or payments. Compare quotes by what they include, not only by the total.
+
+### How much does it cost to rebuild a website?
+
+A rebuild moves the site to a new platform or new code, usually with a new design, so it costs about the same as a new website of the same size. Ours start from $499 for up to 5 pages, from $999 for a custom design of up to 10 pages and from $1,999 for a store, bookings or payments. Check that the quote includes moving your content and redirecting old page addresses, because those are the parts of a rebuild that people forget.
 
 ### Does a WordPress, Wix or Shopify redesign cost less?
 

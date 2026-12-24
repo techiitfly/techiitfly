@@ -1,9 +1,9 @@
 ---
 title: "AI Chatbot for a Small Business Website: Use Cases, Setup and Costs"
 metaTitle: "AI Chatbot for Small Business Websites: Is It Worth It? (2027)"
-description: "Is an AI chatbot worth it for your small business website? Use cases by industry, what to prepare, setup steps, cost factors and mistakes to avoid. For US, UK and EU owners."
+description: "Is an AI chatbot worth it for your small business website? Use cases by industry, what to prepare, setup steps, cost factors and mistakes to avoid."
 date: "2026-12-05"
-updated: "2026-12-15"
+updated: "2026-12-25"
 displayUpdated: "December 2026"
 slug: "ai-chatbot-for-small-business-website"
 category: "AI & Chatbots"
@@ -28,6 +28,8 @@ faqs:
     a: "It answers common questions at any hour, gives the same approved answer every time and passes enquiries to you with the details already collected. It does not replace your team for complaints, advice or anything that needs judgement."
   - q: "Is there a free AI chatbot for a small business website?"
     a: "Some chatbot tools have a free plan. Before you rely on one, check how many conversations it allows, whether it can answer from your own content, whether it shows the tool's branding on your site and what happens to your visitors' data."
+  - q: "How do businesses use a chatbot on their website?"
+    a: "Most start with one job: answering the questions customers ask every day from the business's own pages, prices and policies. Next come collecting enquiry details for the team, sending visitors to the booking or contact page, answering in the visitor's language and handing harder conversations to a person. A chatbot for a business website works best when each of these jobs is added and tested one at a time."
   - q: "How can a local business use an AI chatbot?"
     a: "A local business such as a clinic, salon, gym, studio or shop gets the same questions every day: opening hours, prices, location, parking and how to book. A website chatbot answers them at any hour from the business's own information and hands harder questions to a person. That saves phone time and catches enquiries that arrive after closing."
 ---
@@ -36,7 +38,7 @@ Small business owners often hear that an AI chatbot will "handle customer servic
 
 This guide is for small businesses in the US, UK, Europe, India and elsewhere that are deciding whether a chatbot on their website is worth it, and how to start without wasting money.
 
-## When an AI chatbot makes sense for a small business
+## When an AI chatbot makes sense for a business website
 
 A chatbot is worth considering when most of these are true:
 
@@ -58,7 +60,7 @@ It is probably **not** worth it yet when you get only a few enquiries a week, wh
 | Agency or consultant | Services, process, typical timelines, how to request a quote |
 | Local service business | Service areas, availability, what is included |
 
-Notice that each one starts with a single, clear job. That is the most reliable way to get value early.
+Notice that each one starts with a single, clear job. That is the most reliable way to get value early. If the answers change by the hour, such as stock, open slots or order status, the chatbot needs to read them from your system instead of a page: we explain how in [connecting an AI chatbot to a live database](/blog/connect-ai-chatbot-to-live-database).
 
 ## What to prepare before you start
 

@@ -3,7 +3,7 @@ title: "How to Connect an AI Chat & Voice Bot to a Live Database Without Copying
 metaTitle: "How to Sync an AI Chatbot or Voice Agent With a Live Database"
 description: "How to sync an AI voice agent or chatbot with a live PostgreSQL or MySQL database: no copying and no sync jobs. Read-only setup, safety checks and a demo."
 date: "2026-12-03"
-updated: "2026-12-21"
+updated: "2026-12-25"
 displayUpdated: "December 2026"
 slug: "connect-ai-chatbot-to-live-database"
 category: "AI & Chatbots"
@@ -54,6 +54,17 @@ Prefer watching in Drive? You can also [open the demo video on Google Drive](htt
 **Yes.** Instead of exporting your database into a separate vector database and trying to keep embeddings synchronized every few minutes, a zero-copy live database chatbot inspects only your **schema metadata** (table names, column types, and foreign-key relationships), translates the visitor's spoken or typed question into one read-only `SELECT` query, executes it against your live database, and responds from the returned rows.
 
 Your customer records, inventory, and live schedules stay inside your own database instead of getting duplicated into third-party vector chunks—and every reply reflects the state of your tables at that exact second.
+
+## How do you sync an AI voice agent with a database?
+
+You don't need a sync job. The voice agent uses the same read-only query tool as the text chatbot, during the call:
+
+1. The caller asks a question out loud.
+2. The speech is turned into text.
+3. The agent turns that question into one read-only query, which our backend checks before it runs against your live database.
+4. The rows that come back are turned into a short spoken answer in the caller's language.
+
+Because nothing is copied, there is nothing to keep in sync. The answer matches your tables at the moment the caller asks. The same safety rules apply as for text chat: a read-only database user, checked queries, row limits and timeouts, all described below.
 
 ## Why copying your database into a vector DB breaks at scale
 

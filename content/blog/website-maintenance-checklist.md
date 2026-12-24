@@ -1,9 +1,9 @@
 ---
 title: "Website Maintenance Checklist: What Your Website Needs After Launch"
 metaTitle: "Website Maintenance Checklist: Monthly Tasks & Template (2027)"
-description: "A simple website maintenance checklist for small businesses: weekly, monthly and yearly tasks, a template to copy, WordPress and Shopify extras and what a plan costs."
+description: "A website maintenance checklist for small businesses: weekly, monthly and yearly tasks, a schedule and template to copy, WordPress and Shopify extras and costs."
 date: "2026-11-13"
-updated: "2026-12-21"
+updated: "2026-12-25"
 displayUpdated: "December 2026"
 slug: "website-maintenance-checklist"
 category: "Website Guides"
@@ -32,10 +32,12 @@ faqs:
     a: "Security and software updates, regular backups, uptime and speed checks, fixing broken links and forms, renewing the domain, hosting and SSL certificate, and small text or price changes. A good plan also says how fast a problem gets fixed when something breaks."
   - q: "How do you do maintenance on a website?"
     a: "Work through the same list on a fixed schedule: install updates, make a backup, send a test message through each form, open the site on a phone, fix broken links and correct prices or opening hours. The checklist and template on this page cover each step."
-  - q: "Can you give an example of a website maintenance plan?"
-    a: "Here is a simple one for a small business site. Every week, check that the site opens and the forms work. Every month, install updates, make a backup and check speed and links. Every three months, test restoring a backup. Every year, renew the domain, hosting and SSL certificate and reread the main pages."
-  - q: "Is there a free website maintenance plan template?"
-    a: "Yes. The website maintenance checklist template on this page is free to copy into a document or spreadsheet. Go through it once a month and note the date you did it."
+  - q: "What are the main website maintenance tasks?"
+    a: "Six tasks cover most small business websites: install security and software updates, keep a recent backup, check speed on a phone, keep prices and contact details correct, test forms and buttons, and renew the domain, hosting and SSL certificate on time."
+  - q: "Is there a free website maintenance checklist template?"
+    a: "Yes. The website maintenance checklist template on this page is free to copy into a document or spreadsheet. Go through it once a month and note the date you did it. If you also need the written plan around it, with who does each task, what is included and the price, use our separate website maintenance plan template."
+  - q: "Is there a website maintenance checklist PDF?"
+    a: "We don't offer a separate PDF. Copy the checklist template on this page into a document, add your own site's details and save or print it as a PDF. That way the list matches your website instead of a generic one."
   - q: "How often should website content be updated?"
     a: "Change prices, offers, opening hours and contact details the day they change. Reread the main pages every few months, and check dated things such as the footer year, event pages and seasonal offers."
   - q: "What does maintenance mode mean on a website?"
@@ -44,7 +46,9 @@ faqs:
     a: "Say the site is being updated, when it will be back and how to reach you meanwhile. For example: 'We're updating our website and will be back by 6 pm. To book, call or email us.' Add your real phone number and email address."
 ---
 
-Most business owners spend weeks building a website and then never touch it again. Website maintenance means keeping your website secure, fast and up to date after launch. This checklist shows what to look after, and what a maintenance plan covers.
+Most business owners spend weeks building a website and then never touch it again. Website maintenance means keeping your website secure, fast and up to date after launch. This checklist shows what to look after, how often, and what a maintenance plan covers.
+
+This page is the task list. If you need the written agreement around it (who does each task, what is excluded and what it costs), our [website maintenance plan template](/blog/website-maintenance-plan-template) has a fill-in table and a worked example.
 
 ## What can go wrong when a website is not maintained
 
@@ -56,7 +60,7 @@ Most business owners spend weeks building a website and then never touch it agai
 
 None of these is a big problem if you catch it early. All of them can cost you enquiries if you do not.
 
-## Website maintenance checklist
+## Website maintenance checklist: the 6 core tasks
 
 - **Security updates:** keep the website's software and libraries up to date.
 - **Backups:** keep a recent copy so the site can be restored if something breaks.
@@ -75,6 +79,8 @@ Not every task needs doing every week. This schedule works for most small busine
 | Every month | Install software and security updates. Check that a recent backup exists. Test page speed on mobile. Update prices, offers and opening hours. Click through the main pages to find broken links. |
 | Every 3 months | Restore a backup to check that it really works. Review who has admin access and remove old accounts. Look at your analytics to see which pages bring enquiries. |
 | Every year | Renew the domain, hosting and SSL certificate. Update the copyright year, team details and policies. Decide whether the site still matches what the business offers. |
+
+If the yearly review shows the site no longer fits the business, compare the cost of patching it with a new design: our guide to [website redesign cost](/blog/website-redesign-cost) has the numbers.
 
 ## Website maintenance checklist template
 

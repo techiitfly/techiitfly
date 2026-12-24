@@ -1,9 +1,9 @@
 ---
 title: "How Long Does It Take to Build a Website for a Small Business? (2027 Guide)"
 metaTitle: "How Long Does It Take to Build a Website? (2027)"
-description: "How long it takes to build a website for a small business in 2027, with timelines for Wix, Squarespace, WordPress and custom builds, and what slows a launch down."
+description: "How long it takes to build a website in 2027: build times for a small business site, an online store, Wix, WordPress and custom builds, and what slows a launch."
 date: "2026-12-16"
-updated: "2026-12-16"
+updated: "2026-12-25"
 displayUpdated: "December 2026"
 slug: "how-long-does-it-take-to-build-a-website"
 category: "Website Guides"
@@ -16,6 +16,8 @@ faqs:
     a: "The platform itself can be set up quickly, often in a few days if your content is ready. Most of the time goes into writing the pages, choosing photos and making decisions, not into the tool."
   - q: "How long does it take to build a WordPress website?"
     a: "A WordPress site usually takes longer than a template builder because there is more to choose and configure: theme, plugins, hosting, security and backups. A small site is often a matter of weeks rather than days."
+  - q: "How long does it take to build an ecommerce website?"
+    a: "Longer than a brochure site of the same size, because products, the cart, payments, shipping and tax settings all have to be set up and tested with real test orders. Our online store builds are the Premium package, from $1,999, with an estimated timeline of 14 to 21 days. The biggest factor is how ready your product photos, descriptions and prices are."
   - q: "Why does my website take so long to finish?"
     a: "The most common cause is waiting for content: text, photos, prices and logos. Slow feedback rounds and changes of direction come next. The build is rarely the slow part."
   - q: "Can a website be built in a day?"
@@ -34,7 +36,7 @@ This guide breaks the timeline into stages, compares the usual routes (Wix, Squa
 
 A small brochure website of up to five pages can be live in about a week if the content is ready. A business site with custom design and an admin panel usually takes one to two weeks. A site with online payments, bookings or a store often takes two to three weeks or more. In almost every case, waiting for content and feedback takes longer than building.
 
-## How long does it take to build a website? The stages
+## How long does it take to build a website? Build time by stage
 
 | Stage | What happens | Where time goes |
 |---|---|---|
@@ -53,7 +55,7 @@ The catch is that the tool does not write your pages for you. Most people spend 
 
 ## How long does it take to build a WordPress website?
 
-WordPress gives more control, which also means more to set up: hosting, a theme, plugins, security, backups and updates. A small site is usually a matter of weeks, not days, unless a developer builds it for you. If you run it yourself, add time for ongoing updates later. Our [website maintenance checklist](/blog/website-maintenance-checklist) lists what that involves.
+WordPress gives more control, which also means more to set up: hosting, a theme, plugins, security, backups and updates. A small site is usually a matter of weeks, not days, unless a developer builds it for you. If you run it yourself, add time for ongoing updates later. Our [website maintenance checklist](/blog/website-maintenance-checklist) lists what that involves, and our guide to [website maintenance cost](/blog/website-maintenance-cost) shows what it costs if you hand it over.
 
 ## How long does a custom-built website take?
 
@@ -68,6 +70,12 @@ For our own work, the timelines are written into each package:
 | Premium | from $1,999 | Live in 14–21 days, store, bookings or payments |
 
 Every project gets a fixed written quote after a free call. See the [packages and process](/website-development) for what is included, or use the [website cost calculator](/website-cost-calculator) to estimate the right package.
+
+## How long does it take to build an ecommerce website?
+
+An online store takes longer than a brochure site with the same number of pages. Every product needs a photo, a description and a price. The cart and checkout have to be connected to a payment provider. Shipping rates, taxes and order emails need setting up, and the whole flow has to be tested with test orders before real customers see it.
+
+In our own packages an online store is Premium work, from $1,999, with an estimated timeline of 14 to 21 days. What moves that number most is the product data. A store with its photos, descriptions and prices ready in one spreadsheet goes much faster than one where products arrive a few at a time. If you are planning a store, our [ecommerce website](/websites-for-ecommerce) page explains what is included.
 
 ## What slows a website launch down
 
@@ -99,4 +107,4 @@ Tell us what your business does and when you need to be live. We will say honest
 
 [Button: Get a timeline for my website]
 
-Related: [Small business website cost](/blog/small-business-website-cost) · [Website maintenance checklist](/blog/website-maintenance-checklist) · [Signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Website development](/website-development) · [Why is my website not showing on Google?](/blog/why-is-my-website-not-showing-on-google)
+Related: [Small business website cost](/blog/small-business-website-cost) · [Website cost calculator](/website-cost-calculator) · [Website maintenance checklist](/blog/website-maintenance-checklist) · [Signs your website needs a redesign](/blog/signs-your-small-business-website-needs-a-redesign) · [Website development](/website-development) · [Why is my website not showing on Google?](/blog/why-is-my-website-not-showing-on-google)
