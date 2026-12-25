@@ -11,7 +11,7 @@ author: "Aditya Chavhan"
 authorRole: "Co-founder, TechIITFly"
 faqs:
   - q: "Will redesigning my website hurt my SEO?"
-    a: "It can, but it does not have to. Rankings drop when old page addresses stop working, when pages that earn visits are deleted, or when the new text says much less than the old text. If every old address either stays the same or redirects to the matching new page, and your best content moves across, most small sites keep their position. Some movement for a few weeks after launch is normal."
+    a: "It can, but it does not have to. Rankings drop when old page addresses stop working, when pages that earn visits are deleted, or when the new text says much less than the old text. If every old address either stays the same or redirects to the matching new page, and your best content moves across, you remove the usual causes of a drop. Some movement for a few weeks after launch is normal."
   - q: "What is a 301 redirect and do I need one?"
     a: "A 301 redirect is an instruction that says a page has moved permanently to a new address. Visitors and Google are sent to the new page automatically. You need one for every old page address that changes, otherwise people and Google land on an error page."
   - q: "How long should I keep redirects after a redesign?"
@@ -161,7 +161,7 @@ A redesigned site still needs looking after: working forms, renewed domains, che
 
 ## Planning a redesign?
 
-We build websites for small businesses in the US, UK, Europe and India. Starter sites are from $499, Business from $999 and Premium from $1,999, each with a fixed written quote after a free call. Send us your current address and we will look at it with you. Our [website development](/website-development) page has the details, and the [website cost calculator](/website-cost-calculator) gives a first number in about a minute.
+We build websites for small businesses in the US, UK, Europe and India. Starter sites are from $499, Business from $999 and Premium from $1,999, each with a fixed written quote after a free call. Send us your current website address and we will look at it with you. Our [website development](/website-development) page has the details, and the [website cost calculator](/website-cost-calculator) gives a first number in about a minute.
 
 [Button: Ask for a free redesign check]
 
