@@ -109,4 +109,6 @@ Not sure which design changes are worth making? See our [web design trends for 2
 
 If your site gets visitors but few enquiries, check the quick fixes first in our guide on [why your website is not getting leads](/blog/why-is-my-website-not-getting-leads).
 
+If you decide to go ahead, our checklist on [how to redesign a website without losing SEO](/blog/redesign-website-without-losing-seo) shows how to keep your Google traffic.
+
 Related: [Custom website development](/website-development) · [Pricing](/pricing) · [Free website checker](/website-checker) · [Website cost calculator](/website-cost-calculator) · [Contact](/contact)
