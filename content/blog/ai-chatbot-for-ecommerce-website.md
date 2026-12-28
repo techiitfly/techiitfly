@@ -119,3 +119,5 @@ Yes, if it has a secure, read-only connection to your order system. It asks for 
 ## How TechIITFly can help
 
 TechIITFly builds [custom ecommerce websites](/websites-for-ecommerce) and [AI chatbots for business websites](/ai-chatbot-development) for stores in the US, UK, Europe and India. [Contact us](/contact) with your store link and a few real customer questions, and we will suggest a sensible first pilot.
+
+Still deciding between a hosted store and a custom build? Read our comparison of [Shopify vs a custom website for a small business](/blog/shopify-vs-custom-website-small-business).
