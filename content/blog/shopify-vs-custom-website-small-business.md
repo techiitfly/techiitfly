@@ -17,7 +17,7 @@ faqs:
   - q: "Is a custom website cheaper than Shopify?"
     a: "It depends on how long you look. Shopify costs less on day one, but you pay a plan fee every month, usually more for apps, and payment fees. A custom store costs more up front and then mainly hosting, the domain and any maintenance. Add up three years of both before you decide. Check Shopify's own pricing page for current plan prices."
   - q: "Can I move from Shopify to a custom website later?"
-    a: "Yes. Products, customers and orders can be exported and imported into a new store, and old page addresses can be redirected so you keep your search visibility. Plan the move for a quiet sales period and test checkout before you switch over."
+    a: "Yes. Products, customers and orders can be exported and imported into a new store, and old page addresses can be redirected to help keep your search visibility. Plan the move for a quiet sales period and test checkout before you switch over."
   - q: "Do I own my store if I use Shopify?"
     a: "You own your products, customer list and content, and you can export them. You do not own the platform itself: you rent it, and the theme code and features depend on Shopify's rules and plans. With a custom website, you can own the full source code."
   - q: "Is a custom website better for SEO than Shopify?"
@@ -26,7 +26,7 @@ faqs:
     a: "Our Premium package, which covers a store, bookings or payments, starts from $1,999. Every project gets a fixed written quote after a free call."
 ---
 
-For most small shops that are starting out, Shopify is the easier choice, and I'd tell you to use it. A custom website makes sense when your shop needs something Shopify handles badly, or when you want to own the code and keep platform and app fees from growing with your sales. That is the honest answer from someone who builds custom sites for a living.
+For most small shops that are starting out, Shopify is the easier choice, and I'd tell you to use it. A custom website makes sense when your shop needs something Shopify isn't built for, or when you want to own the code and keep platform and app fees from growing with your sales. That is the honest answer from someone who builds custom sites for a living.
 
 I'm Aditya, co-founder of TechIITFly. We build custom stores, so I have an interest here. I'll tell you where we are not the right fit, and I'll keep to our own published prices instead of guessing what anyone else charges.
 
@@ -45,6 +45,8 @@ I'm Aditya, co-founder of TechIITFly. We build custom stores, so I have an inter
 **A custom website** is built for you in code. A developer designs the pages, connects a payment provider such as Stripe or PayPal, and adds an admin area where you manage products and orders. You own the code, and hosting is a separate, ongoing cost.
 
 For a store with a normal catalogue, both can work. The differences show up in cost, control and how the shop grows.
+
+One number from our own work: when we checked [562 small business websites in the US](/blog/small-business-website-check-562-sites) in December 2026, we also looked at what 439 of their home pages were built with. WordPress (24%), Squarespace (23%) and Wix (14%) were the three most common, and for about a quarter we could not tell. Those were local service businesses, not online shops, so it tells you nothing about stores. It does show that using a hosted builder is the normal choice for a small business, not a second-rate one.
 
 ## Shopify or custom website: a side-by-side view
 
@@ -70,9 +72,9 @@ Think of the costs in these buckets:
 1. **The build.** Shopify: your own time with a theme, or a designer. Custom: a one-time build fee.
 2. **Every month.** Shopify: the plan, plus each paid app, plus fees on payments depending on how you take them. Custom: hosting, the domain and, if you want it, maintenance.
 3. **Changes.** Shopify: usually an app or a theme tweak. Custom: a developer's time for anything new, unless the admin panel already covers it.
-4. **Payment fees.** You pay your payment provider on either route. Check whether the platform adds its own fee on top.
+4. **Payment fees.** You pay your payment provider on either route. Check whether the platform adds its own fee on top: Shopify explains when it does on its page about [third-party payment providers](https://help.shopify.com/en/manual/payments/third-party-providers/third-party-transaction-fees).
 
-**A worked example, with our prices.** Say a small shop wants a store with online payments and its own admin panel. At TechIITFly that is our Premium package, from $1,999 one time. If they want us to keep it updated and backed up, maintenance is $49 per month (excluding GST), billed month to month, so $588 a year. Over three years that is the build plus $1,764 of maintenance, plus the domain and hosting. This is an example from our published prices, not a quote. We fix your price in writing after a free call.
+**A worked example, with our prices.** Say a small shop wants a store with online payments and its own admin panel. At TechIITFly that is our Premium package, from $1,999 one time. If they want us to keep it updated and backed up, maintenance is $49 per month, billed month to month, so $588 a year. Over three years that is the build plus $1,764 of maintenance, plus the domain and hosting. This is an example from our published prices, not a quote. We fix your price in writing after a free call.
 
 To compare, put your own Shopify plan, the apps you would really use and your expected payment fees into a sheet for the same three years. If Shopify comes out lower, use Shopify. I mean that.
 
@@ -117,16 +119,16 @@ We build stores this way so that you own the code and the platform never takes a
 
 Be honest with yourself about these:
 
-- You have fewer than a handful of products and have not yet made a sale. Use Shopify, or even a simple payment link, and spend the money on photos and ads.
+- You have only a handful of products and have not yet made a sale. Use Shopify, or even a simple payment link, and spend the money on photos and ads.
 - You change your products daily and have no developer. A hosted platform's editor is built for that.
 - You need an obscure integration that Shopify has an app for and we would have to build from scratch.
 - You can't pay for upkeep. A custom site that is never checked will slowly break. Our [website maintenance checklist](/blog/website-maintenance-checklist) shows what that upkeep involves.
 
 ## Can I move from Shopify to a custom website later?
 
-Yes. Shopify lets you export products and customers, and a developer can import them into the new store. The two things people forget are:
+Yes. Shopify lets you export your [products](https://help.shopify.com/en/manual/products/import-export/export-products) and your [customer list](https://help.shopify.com/en/manual/customers/import-export-customers) as files, and a developer can import them into the new store. The two things people forget are:
 
-1. **Redirects.** Every old product and category address should point to its new page. If it doesn't, you lose the search visibility the old pages earned. Our guide to [redesigning a website without losing SEO](/blog/redesign-website-without-losing-seo) covers the steps.
+1. **Redirects.** Every old product and category address should point to its new page. If it doesn't, you can lose the search visibility the old pages earned. Our guide to [redesigning a website without losing SEO](/blog/redesign-website-without-losing-seo) covers the steps.
 2. **Testing checkout.** Place a real test order, on a phone, before you switch the domain.
 
 Plan a move for a quiet sales period, not the week before a holiday.
