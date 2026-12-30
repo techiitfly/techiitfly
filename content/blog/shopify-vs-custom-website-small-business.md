@@ -144,4 +144,6 @@ If you are still unsure, tell us what you sell and how orders work. We'll say ho
 
 [Button: Get a fixed quote for my online store]
 
+If you want the cost of a store broken into its parts, read our guide to [ecommerce website cost in 2027](/blog/ecommerce-website-cost-2027).
+
 Related: [Ecommerce website development](/websites-for-ecommerce) · [Small business website cost in 2027](/blog/small-business-website-cost) · [Next.js vs WordPress for a small business website](/blog/nextjs-vs-wordpress-small-business-website) · [AI chatbot for an ecommerce website](/blog/ai-chatbot-for-ecommerce-website)

@@ -203,3 +203,5 @@ TechIITFly builds websites for small businesses in the US, UK, Europe and India,
 Wondering how long the build will take? Read [how long it takes to build a website for a small business](/blog/how-long-does-it-take-to-build-a-website).
 
 Not sure you need a website at all, or whether a Google Business Profile is enough? Read [does a small business still need a website in 2027?](/blog/do-small-businesses-still-need-a-website-2027)
+
+Planning an online shop? See what goes into [ecommerce website cost in 2027](/blog/ecommerce-website-cost-2027).
