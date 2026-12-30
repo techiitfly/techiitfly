@@ -44,7 +44,7 @@ I can't tell you what the market charges, because prices vary and I can't verify
 
 You pay for the build (design, product and cart pages, checkout, an admin area). Then for a domain and hosting, which repeat every year. Then payment fees: Stripe, PayPal and others take a cut of each sale, and that goes to them, not to your developer. Add product photos and descriptions, tax and shipping setup (US sales tax, UK VAT, shipping zones), and upkeep such as updates and backups. If you use a hosted platform, there is also a monthly plan and often paid apps.
 
-For our own prices: an online store with payments is from $1,999 as a one-time build, with domain and hosting at $99 for the first year and optional maintenance at $49 a month. A small shop with a logo and maintenance comes to roughly $2,790 in year one. That is an example, not a quote.
+For our own prices: an online store with payments is from $1,999 as a one-time build, with domain and hosting at $99 for the first year and optional maintenance at $49 a month. A small shop with one business mailbox, a basic logo and a year of maintenance comes to from $2,790 in year one. That is an example, not a quote.
 
 If you have only a few products and no sales yet, start on a hosted platform. A custom store is worth it once you need rules the platform can't handle, or you want to own the code.
 
@@ -78,7 +78,7 @@ I co-founded TechIITFly, a studio that builds websites, so I'll keep to our own 
 
 **8. Paid apps.** On hosted platforms, extra features often arrive as monthly apps. On a custom build the feature is part of the work, so the cost lands up front.
 
-**A worked example.** A small shop with a store, one business mailbox and a basic logo, plus a year of maintenance: from $1,999 + $99 + $25 + $79 + $588 = $2,790 in year one. That is an example from published prices, not a quote.
+**A worked example.** A small shop with a store, one business mailbox and a basic logo, plus a year of maintenance: from $1,999 + $99 + $25 + $79 + $588 = from $2,790 in year one. That is an example from published prices, not a quote.
 
 **When to start smaller.** With fewer than a dozen products and no sales yet, a hosted platform or a payment link costs less to try. Our comparison of [Shopify and a custom website](https://www.techiitfly.com/blog/shopify-vs-custom-website-small-business) explains when each one fits.
 

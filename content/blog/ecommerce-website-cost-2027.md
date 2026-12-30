@@ -1,7 +1,7 @@
 ---
 title: "Ecommerce Website Cost in 2027: What You Pay For and Why"
 metaTitle: "Ecommerce Website Cost in 2027: What You Pay For"
-description: "How much does an ecommerce website cost in 2027? The parts of the bill for a small online shop, a worked example with our from prices, and UK and US notes."
+description: "How much does an ecommerce website cost in 2027? The parts of the bill for a small online shop, a worked example with our from prices, and notes for UK shops."
 date: "2026-12-30"
 updated: "2026-12-30"
 displayUpdated: "December 2026"
@@ -102,7 +102,7 @@ We configure UK and EU VAT, US sales tax and shipping zones as part of a store b
 
 Every online payment costs something. The provider takes a fee from each sale, and the exact amount depends on the provider, your country and how the customer pays. [Stripe publishes its current pricing](https://stripe.com/pricing), and PayPal does the same on its site.
 
-My view: read the fee page before you set your prices. A store with a thin margin can lose a surprising share of each sale to fees. We take no cut of your sales, but the provider does, on any platform.
+My view: read the fee page before you set your prices. On a thin margin, the fee can take a large part of your profit on each sale. We take no cut of your sales, but the provider does, on any platform.
 
 ## Ecommerce website cost calculator
 
@@ -114,7 +114,7 @@ If you want a quick estimate, our free [website cost calculator](/website-cost-c
 - **Who prepares the content.** Photos and descriptions are work. We offer content writing at $20 per standard page, or you can supply your own.
 - **Where you sell.** More countries mean more tax, shipping and currency rules.
 - **Special rules.** Bookings with products, deposits, trade pricing or custom ordering.
-- **Speed.** Rush delivery is an extra, +30%.
+- **Speed.** Express delivery is an extra, +30% of the build price.
 - **Connections.** Links to stock systems or accounting software are quoted separately.
 
 ## When a custom store is not worth it
@@ -123,7 +123,7 @@ I'd tell you to wait or start smaller if:
 
 - You have fewer than a dozen products and have not made a sale yet. A hosted platform or a payment link costs less to try.
 - You edit products every day with no developer. A platform's built-in editor is made for that.
-- You cannot pay for upkeep. A store that nobody checks will slowly break, and a broken checkout costs sales. Our [website maintenance cost guide](/blog/website-maintenance-cost) explains what upkeep involves, and the [maintenance services page](/website-maintenance-services) shows what we offer.
+- You cannot pay for upkeep. A store that nobody checks will slowly break, and a broken checkout costs sales. When we checked [562 small business websites in the US](/blog/small-business-website-check-562-sites) in December 2026, 72 of the links (about 1 in 8) did not open, and for 49 of them the domain name no longer existed. Those were local service businesses, not online shops, but the cause is the same: nobody was looking after the site. Our [website maintenance cost guide](/blog/website-maintenance-cost) explains what upkeep involves, and the [maintenance services page](/website-maintenance-services) shows what we offer.
 
 A store that sells well on a simple platform is not "behind". It is doing its job at a lower cost.
 
