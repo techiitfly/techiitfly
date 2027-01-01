@@ -22,6 +22,8 @@ faqs:
     a: "Set up the one where your customers already contact you. If most enquiries arrive by phone, start there. If people browse your site first and then message or leave, start with the site. Either way, write down your opening hours, prices and policies first, because both tools depend on them."
   - q: "Should an AI tell callers they are not speaking to a person?"
     a: "Yes, as a matter of good practice, and in some places the law may also require it. Rules on AI disclosure and on recording calls differ by country and state, so check the rules where you and your callers are. This is general guidance, not legal advice."
+  - q: "How much does an AI receptionist cost for a small business?"
+    a: "We don't sell a phone voice agent, so we won't quote a figure for one. Ask each provider for a written quote that shows the monthly fee, anything charged per call or per minute, and what happens if you go over your limit. Then compare that with what a missed call costs you."
   - q: "Can an AI receptionist or chatbot replace my staff?"
     a: "No. Both are for repeated, low-risk questions. Anything involving a complaint, an emergency, a health or legal matter, or a decision should go to a person quickly, with a clear way to reach them."
 ---
@@ -90,7 +92,7 @@ Ask yourself where the last ten enquiries came from.
 - your diary is already full;
 - your hours, prices and policies aren't written down anywhere. Fix that first, because no tool can answer from information that doesn't exist.
 
-Here's something from our own checks that I'd weigh before buying either tool. When we checked small business websites, most of them had no chat tool at all: 89% of 557 UK dental practice home pages, and 95% of 322 Portland small business home pages. But I wouldn't start there. In the same checks, 1 in 10 UK practice links and 1 in 4 Portland links didn't open, and many home pages had no tap-to-call number. If the website link is dead or people can't find a phone number, a chatbot or a voice agent sits on top of a problem it can't fix. You can test your own in a minute with our free [website checker](/website-checker).
+Here's something from our own checks that I'd weigh before buying either tool. When we checked small business websites, most of them had no chat tool at all: 89% of 557 UK dental practice home pages, and 95% of 322 Portland small business home pages. But I wouldn't start there. In the same checks, 1 in 10 UK practice links and 1 in 4 Portland links didn't open, and 23% of the UK practice home pages had no tap-to-call phone number. If the website link is dead or people can't find a phone number, a chatbot or a voice agent sits on top of a problem it can't fix. You can test your own in a minute with our free [website checker](/website-checker).
 
 ## What a real client told us about a chatbot
 
@@ -110,7 +112,7 @@ These limits matter more than the technology:
 - **Anything it isn't sure about.** "I'm not sure, but here's how to reach the team" is a good answer. A confident guess is not. Our post on [AI hallucination examples](/blog/ai-hallucination-examples) shows how invented answers happen.
 - **Private details.** Don't ask for card numbers or health details in chat or on a call.
 
-Tell callers and visitors clearly that they're talking to an automated assistant. In some places the law also covers disclosure and call recording. The rules differ by country and state, so check where you and your customers are. This is general guidance, not legal advice.
+Tell callers and visitors clearly that they're talking to an automated assistant. In some places the law also covers disclosure and call recording. The EU's AI Act, for example, includes a rule ([Article 50](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng)) that people should be told when they are interacting with an AI system, unless that is obvious. The rules differ by country and state, so check where you and your customers are. This is general guidance, not legal advice.
 
 ## Mistakes small businesses make
 
@@ -120,7 +122,7 @@ Tell callers and visitors clearly that they're talking to an automated assistant
 4. **Not testing it.** Try real and awkward questions before customers do. Our list of [25 questions to test an AI chatbot before buying](/blog/questions-to-test-ai-chatbot-before-buying) works for a voice agent too.
 5. **Expecting it to fix a weak website.** If the site is confusing, a chatbot will only paper over it. Our guide to [why your website may not be getting leads](/blog/why-is-my-website-not-getting-leads) covers that first.
 
-## What it costs
+## What does an AI receptionist or a website chatbot cost?
 
 We build website chatbots, and every one is scoped and quoted per project after a free call, because the cost depends on how much information it covers and how many languages it needs. Our guide to [what affects chatbot cost](/blog/ai-chatbot-cost-for-business-website) lists those factors without guessing a number. If you also need a site to put it on, our websites start from $499 (Starter), with a fixed written quote after a free call.
 
