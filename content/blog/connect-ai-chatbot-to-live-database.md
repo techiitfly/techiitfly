@@ -158,3 +158,5 @@ If you want a **multilingual AI chat and voice assistant** reading directly from
 ## Explore a chatbot for your business
 
 Our chatbot is in development. Explore [AI chatbot development and early-access pilots](/ai-chatbot-development) for scope, limitations and how we evaluate a project with your business information.
+
+If you are unsure whether you need a phone voice agent or a website chatbot, see [AI receptionist vs website chatbot](/blog/ai-receptionist-vs-website-chatbot-small-business).
